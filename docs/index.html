@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longtail Scout — the Solana long tail, with receipts</title>
+<style>
+  :root { --paper:#f6f4ef; --ink:#1c1917; --purple:#3b1d8f; --purple-deep:#241259; --teal:#0d7a5f; --amber:#b45309; --card:#ffffff; --line:#e7e1d3; --muted:#6b6455; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
+  .band { background:linear-gradient(135deg,var(--purple) 0%,var(--purple-deep) 100%); color:#f5f0ff; }
+  .band-inner { max-width:920px; margin:0 auto; padding:34px 20px 30px; display:flex; gap:20px; align-items:center; flex-wrap:wrap; }
+  h1 { margin:0; font-family:Georgia,'Times New Roman',serif; font-size:38px; letter-spacing:.4px; }
+  .tag { margin:6px 0 0; max-width:560px; line-height:1.5; color:#d9ccf5; font-size:15.5px; }
+  .live-pill { margin-left:auto; text-align:right; }
+  .live-pill .pill { display:inline-block; background:#14f195; color:#1c1917; font-weight:700; font-size:12px; letter-spacing:1px; padding:5px 12px; border-radius:999px; }
+  .live-pill .when { display:block; margin-top:8px; font-size:13px; color:#c9b8f0; }
+  .wrap { max-width:920px; margin:0 auto; padding:26px 20px 64px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:14px; margin:4px 0 20px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; box-shadow:0 1px 3px rgba(28,25,23,.05); }
+  .stat .n { font-family:Georgia,serif; font-size:34px; font-weight:700; color:var(--purple); line-height:1; }
+  .stat .l { margin-top:6px; font-size:13px; color:var(--muted); }
+  .panels { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:8px; }
+  @media (max-width:680px) { .panels { grid-template-columns:1fr; } h1 { font-size:30px; } }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; box-shadow:0 1px 3px rgba(28,25,23,.05); }
+  .panel h2 { margin:0 0 8px; font-family:Georgia,serif; font-size:19px; color:var(--purple); }
+  .panel p { margin:0; line-height:1.6; color:#3f3a30; }
+  h2.section { font-family:Georgia,serif; color:var(--purple); font-size:24px; margin:30px 0 4px; }
+  .section-sub { color:var(--muted); margin:0 0 8px; font-size:14.5px; }
+  .howto { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:14px 0 6px; }
+  @media (max-width:680px) { .howto { grid-template-columns:1fr; } }
+  .step { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; box-shadow:0 1px 3px rgba(28,25,23,.05); }
+  .step .sn { display:inline-block; background:var(--purple); color:#fff; font-weight:700; font-size:12px; letter-spacing:1px; padding:3px 10px; border-radius:999px; margin-bottom:8px; }
+  .step h3 { margin:0 0 6px; font-family:Georgia,serif; font-size:17px; color:var(--purple); }
+  .step p { margin:0; line-height:1.6; color:#3f3a30; font-size:14.5px; }
+  .howto-note { background:#ece6f7; border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin:6px 0 0; line-height:1.65; color:#3f3a30; font-size:14.5px; }
+  details.fold { margin:26px 0 0; }
+  details.fold > summary { cursor:pointer; font-family:Georgia,serif; color:var(--purple); font-size:22px; font-weight:700; list-style:none; display:flex; align-items:center; gap:10px; }
+  details.fold > summary::-webkit-details-marker { display:none; }
+  details.fold > summary::after { content:"+"; margin-left:auto; font-size:22px; color:var(--amber); font-weight:700; }
+  details.fold[open] > summary::after { content:"–"; }
+  details.fold .fold-body { margin-top:12px; }
+  .receipt { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; margin:16px 0; box-shadow:0 1px 3px rgba(28,25,23,.05); }
+  .receipt.is-fired { border-left:6px solid var(--teal); }
+  .receipt.is-watch { border-left:6px solid #d9a514; }
+  .receipt.is-pass { border-left:6px solid #c9bfa3; }
+  .r-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:10px; flex-wrap:wrap; }
+  .badge { font-size:11.5px; font-weight:700; letter-spacing:1px; padding:4px 11px; border-radius:999px; }
+  .badge.fired { background:var(--teal); color:#fff; }
+  .badge.watch { background:#efe3b0; color:#6b5a00; }
+  .badge.pass { background:#efe8d3; color:#6b6455; }
+  .r-status { font-size:13px; color:var(--muted); font-style:italic; }
+  .receipt h3 { margin:0 0 6px; font-family:Georgia,serif; font-size:20px; line-height:1.35; }
+  .receipt h3 a { color:var(--purple); text-decoration:none; }
+  .receipt h3 a:hover { text-decoration:underline; }
+  .r-meta { font-size:13px; color:var(--muted); margin:0 0 14px; }
+  .r-meta a { color:var(--amber); font-weight:600; text-decoration:none; }
+  .r-meta a:hover { text-decoration:underline; }
+  .r-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:10px; margin:6px 0 12px; }
+  .r-grid .k { font-size:11px; font-weight:700; letter-spacing:.8px; text-transform:uppercase; color:var(--amber); }
+  .r-safety { margin:0 0 6px; line-height:1.55; font-size:14.5px; }
+  details { margin-top:10px; border-top:1px dashed var(--line); padding-top:12px; }
+  summary { cursor:pointer; font-weight:600; color:var(--purple); font-size:14.5px; }
+  .r-detail p { line-height:1.65; margin:12px 0 4px; color:#3f3a30; }
+  .r-detail ul { margin:4px 0 10px; padding-left:20px; line-height:1.6; color:#3f3a30; font-size:14.5px; }
+  table.pass { width:100%; border-collapse:collapse; font-size:14px; margin-top:10px; }
+  table.pass th, table.pass td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); }
+  table.pass th { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.6px; }
+  table.pass a { color:var(--purple); font-weight:600; text-decoration:none; }
+  .table-wrap { overflow-x:auto; }
+  footer { margin-top:40px; font-size:13px; line-height:1.6; color:var(--muted); border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<div class="band">
+  <div class="band-inner">
+    <div>
+      <h1>Longtail Scout</h1>
+      <p class="tag">An agent that reads the Solana long tail and shows its work. Every token it flags carries the live numbers behind the call, checked against Solana itself.</p>
+      <p class="tag" style="margin-top:10px; font-weight:700; color:#14f195;">Not financial advice. No trades placed. The agent publishes what it sees; every decision stays with you.</p>
+    </div>
+    <div class="live-pill"><span class="pill">LIVE SCAN</span><span class="when">run 2026-12-07 22:09:47 UTC</span></div>
+  </div>
+</div>
+<div class="wrap">
+<section class="stats">
+  <div class="stat"><div class="n">10</div><div class="l">scouted this run</div></div>
+  <div class="stat"><div class="n">11</div><div class="l">watchlist only</div></div>
+  <div class="stat"><div class="n">39</div><div class="l">passed over</div></div>
+  <div class="stat"><div class="n">60</div><div class="l">pools scanned</div></div>
+</section>
+
+<section class="panels">
+  <div class="panel">
+    <h2>Calibration scoreboard</h2>
+    <p>Measured 2026-12-07 on 48 trending pools: a pool that spiked 20%+ on $1,000+ volume held its price 7 days later 42.9% of the time (n=7), vs 41.7% for all pools. Median 7-day return: signal -2.3% vs all -6.6%. Small sample — the signal is a filter for attention, not a predictor. The forward ledger below is the real test.</p>
+  </div>
+  <div class="panel">
+    <h2>Published discipline</h2>
+    <p>60 pools scanned, 60 scored with receipts, 10 scouted. One factor alone never scouts. A token in freefall (down more than 30% in 24h) can only reach the watchlist, never a scout.</p>
+  </div>
+</section>
+
+<details class="fold"><summary>How Longtail Scout works</summary><div class="fold-body">
+<p class="section-sub">Two independent factors must agree before the agent scouts a token. One factor alone never scouts.</p>
+<div class="howto">
+  <div class="step"><span class="sn">STEP 1</span><h3>Scan the long tail</h3><p>Each run pulls the newest and trending Solana pools from the CoinGecko API — the tokens being created and traded right now, not a hand-picked list. Every number below comes from that live pull.</p></div>
+  <div class="step"><span class="sn">STEP 2</span><h3>Factor A: traction</h3><p>Is anyone actually using it? Liquidity of $5,000 or more, 24h volume of $1,000 or more, 20 or more traders in 24h, and not down more than 30% in a day. Real activity, not a dead pool with a price.</p></div>
+  <div class="step"><span class="sn">STEP 3</span><h3>Factor B: safety</h3><p>Can it rug? The agent checks the token mint on Solana mainnet itself: mint authority and freeze authority must both be revoked, the pool must be at least an hour old, FDV under $50M, and liquidity at least 5% of FDV. A live mint authority is an instant pass, whatever the volume.</p></div>
+  <div class="step"><span class="sn">STEP 4</span><h3>Scout, watch, or pass</h3><p>Both factors pass: SCOUT, with the full receipt. Exactly one passes: WATCH, with the reason shown. Neither passes, or a safety red flag: PASS. If the Solana check cannot be verified, the token is capped at WATCH — the agent never scouts on an unverified safety claim.</p></div>
+</div>
+<p class="howto-note"><strong>How to verify any call:</strong> each receipt links the pool on GeckoTerminal and the token on Solscan. The price, liquidity, volume, trader count and the mint-authority check were all recorded at the time shown; open the links and check them yourself. The ledger is append-only across runs; nothing is retro-edited. <strong>Honest limits:</strong> a SCOUT is a liquid, non-ruggable token with real traction — it is not a prediction that the price goes up. The calibration panel above says plainly what the momentum signal did and did not do over the last week.</p>
+</div></details>
+
+<h2 class="section">Scouted — 10 tokens</h2>
+<p class="section-sub">Both factors passed. Newest pools first.</p>
+
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs" target="_blank" rel="noopener">SANTAHAT / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs" target="_blank" rel="noopener">AYzvYWV6Q2pH…</a>
+    · pumpswap · age 4.88h · checked 2026-12-07T22:09:28Z
+    · <a href="https://solscan.io/token/4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.00011048752</strong></div>
+      <div><span class="k">24h change</span><br><strong>+431.1%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$25.6k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$2.70M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$118.0k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>11214</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.2165</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL" target="_blank" rel="noopener">Poppy / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL" target="_blank" rel="noopener">GR2Fb1RPzX6x…</a>
+    · pumpswap · age 6.73h · checked 2026-12-07T22:09:31Z
+    · <a href="https://solscan.io/token/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0002965749</strong></div>
+      <div><span class="k">24h change</span><br><strong>+1143.2%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$38.9k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.96M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$287.9k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>6770</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.135</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn" target="_blank" rel="noopener">BITCOINER / WBTC</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn" target="_blank" rel="noopener">GjEKrkpqLEyW…</a>
+    · pumpswap · age 21.09h · checked 2026-12-07T22:09:27Z
+    · <a href="https://solscan.io/token/CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.00016311783</strong></div>
+      <div><span class="k">24h change</span><br><strong>+266.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$37.8k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$4.46M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$160.5k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>12159</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.2358</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN" target="_blank" rel="noopener">LAURA / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN" target="_blank" rel="noopener">bFFhKc4dHsiB…</a>
+    · pumpswap · age 21.4h · checked 2026-12-07T22:09:32Z
+    · <a href="https://solscan.io/token/HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0013449891</strong></div>
+      <div><span class="k">24h change</span><br><strong>+104.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$80.3k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$3.40M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$1.34M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>10502</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0597</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ" target="_blank" rel="noopener">Suzy / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/8J8PNi7n269rFdxzyWzKDqgdT24tfrz38LBU38okTwWQ" target="_blank" rel="noopener">8J8PNi7n269r…</a>
+    · pumpswap · age 81.65h · checked 2026-12-07T22:09:41Z
+    · <a href="https://solscan.io/token/HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.00039113765</strong></div>
+      <div><span class="k">24h change</span><br><strong>+19.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$46.1k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$235.9k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$387.9k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1271</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.1189</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6" target="_blank" rel="noopener">duh / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3iGr3kuNGVheD9HAdx4hc4y9PhhJuNCi2GawTpT2jra6" target="_blank" rel="noopener">3iGr3kuNGVhe…</a>
+    · pumpswap · age 651.82h · checked 2026-12-07T22:09:42Z
+    · <a href="https://solscan.io/token/ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.00012388161</strong></div>
+      <div><span class="k">24h change</span><br><strong>+38.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$27.9k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$320.0k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$118.8k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1682</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.2347</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz" target="_blank" rel="noopener">mihao / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz" target="_blank" rel="noopener">Ho1aSG6WGH1F…</a>
+    · pumpswap · age 1037.44h · checked 2026-12-07T22:09:36Z
+    · <a href="https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.003392306</strong></div>
+      <div><span class="k">24h change</span><br><strong>+14.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$220.5k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$668.8k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$3.19M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>2377</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0692</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn" target="_blank" rel="noopener">QI / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn" target="_blank" rel="noopener">cb4GFRgEitfu…</a>
+    · pumpswap · age 1433.36h · checked 2026-12-07T22:09:29Z
+    · <a href="https://solscan.io/token/8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.00066112542</strong></div>
+      <div><span class="k">24h change</span><br><strong>-24.3%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$88.8k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$276.4k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$629.8k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1626</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.141</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU" target="_blank" rel="noopener">Pistacio / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/22CfmLna8Bsh7xrbyvGSs6NdD31iFj1UFVnwB7EberWU" target="_blank" rel="noopener">22CfmLna8Bsh…</a>
+    · pumpswap · age 2498.79h · checked 2026-12-07T22:09:39Z
+    · <a href="https://solscan.io/token/FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.00019302142</strong></div>
+      <div><span class="k">24h change</span><br><strong>+363.4%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$49.9k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$837.8k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$188.4k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>3746</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.2647</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL" target="_blank" rel="noopener">Pois / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL" target="_blank" rel="noopener">3qCiZdvg6GeU…</a>
+    · pumpswap · age 10528.72h · checked 2026-12-07T22:09:32Z
+    · <a href="https://solscan.io/token/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0018639194</strong></div>
+      <div><span class="k">24h change</span><br><strong>+1.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$122.6k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$850.5k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$1.86M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>4081</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0659</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+
+<h2 class="section">Watchlist — 11 tokens</h2>
+<p class="section-sub">One factor passed. The reason each one stopped short is on its card.</p>
+
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/6YgKiSidK1tVUdC8CVAAuBkgqF3i73qtg1Vu79nhF6BK" target="_blank" rel="noopener">SOLANA / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/6YgKiSidK1tVUdC8CVAAuBkgqF3i73qtg1Vu79nhF6BK" target="_blank" rel="noopener">6YgKiSidK1tV…</a>
+    · meteora-damm-v2 · age 0.01h · checked 2026-12-07T22:08:44Z
+    · <a href="https://solscan.io/token/3nazP7Ab6MnHWg7svj6uSfGSuookrWgujVEXoeTmip9X" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$1.2776452e-05</strong></div>
+      <div><span class="k">24h change</span><br><strong>+3.4%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$24.4k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$7.3k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$12.4k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>42</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 1.9783</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✗ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/ArhkXJjV7EdusRnwSwX22xqdjh8ebLDgzk7T4FhkAqvi" target="_blank" rel="noopener">AMC / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/ArhkXJjV7EdusRnwSwX22xqdjh8ebLDgzk7T4FhkAqvi" target="_blank" rel="noopener">ArhkXJjV7Edu…</a>
+    · pumpswap · age 0.04h · checked 2026-12-07T22:09:23Z
+    · <a href="https://solscan.io/token/GSu6QF9rMZ9dw5uHmZ5RxXGScgxqVKBKiQATWjgfuePS" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0001184818</strong></div>
+      <div><span class="k">24h change</span><br><strong>+26.3%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$15.5k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$21.3k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$104.3k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>301</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.1488</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✗ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k" target="_blank" rel="noopener">SATINU / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/EqPDoXhYAgtupSPYUXnGxWyiGNKH1ZiFCVqCDJvQjH9k" target="_blank" rel="noopener">EqPDoXhYAgtu…</a>
+    · pumpswap · age 17.36h · checked 2026-12-07T22:09:37Z
+    · <a href="https://solscan.io/token/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0043878442</strong></div>
+      <div><span class="k">24h change</span><br><strong>+1215.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$148.3k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$2.99M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$4.40M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>10441</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0337</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✗ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa" target="_blank" rel="noopener">QBTC / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa" target="_blank" rel="noopener">8XCYgR5xjrib…</a>
+    · pumpswap · age 29.36h · checked 2026-12-07T22:09:26Z
+    · <a href="https://solscan.io/token/6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$4.7032384e-05</strong></div>
+      <div><span class="k">24h change</span><br><strong>-68.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$13.5k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$286.8k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$46.4k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>2357</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.2904</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✗ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c" target="_blank" rel="noopener">Blip / WBTC</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c" target="_blank" rel="noopener">2SsqUyn6b56C…</a>
+    · pumpswap · age 33.71h · checked 2026-12-07T22:09:25Z
+    · <a href="https://solscan.io/token/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.00029702791</strong></div>
+      <div><span class="k">24h change</span><br><strong>-40.1%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$51.4k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$958.1k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$281.1k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>4342</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.1828</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✗ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv" target="_blank" rel="noopener">BRUH / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv" target="_blank" rel="noopener">EhPzeSdXTyMv…</a>
+    · pumpswap · age 737.65h · checked 2026-12-07T22:09:46Z
+    · <a href="https://solscan.io/token/PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$7.9784853e-06</strong></div>
+      <div><span class="k">24h change</span><br><strong>-97.4%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$6.2k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$365.4k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$7.9k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>19489</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.7829</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✗ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr" target="_blank" rel="noopener">CLAUDIA / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr" target="_blank" rel="noopener">Fe7bpDYCs74G…</a>
+    · pumpswap · age 1484.42h · checked 2026-12-07T22:09:35Z
+    · <a href="https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0122</strong></div>
+      <div><span class="k">24h change</span><br><strong>+21.3%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$508.1k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.20M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$11.58M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>2437</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0439</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✗ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp" target="_blank" rel="noopener">USELESS / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp" target="_blank" rel="noopener">Q2sPHPdUWFMg…</a>
+    · raydium · age 5302.11h · checked 2026-12-07T22:09:47Z
+    · <a href="https://solscan.io/token/Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0808</strong></div>
+      <div><span class="k">24h change</span><br><strong>-0.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$2.27M</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$687.1k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$80.75M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>425</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0281</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✗ fdv&lt;=50M</li><li>✗ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9" target="_blank" rel="noopener">TRUMP / USDC</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9" target="_blank" rel="noopener">3C5YE97HADPD…</a>
+    · meteora · age 16527.26h · checked 2026-12-07T22:09:45Z
+    · <a href="https://solscan.io/token/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.7602</strong></div>
+      <div><span class="k">24h change</span><br><strong>+3.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$3.33M</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.66M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$761.86M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>408</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0044</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✗ fdv&lt;=50M</li><li>✗ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k" target="_blank" rel="noopener">AVA / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k" target="_blank" rel="noopener">GjvW8JQSpKG5…</a>
+    · raydium · age 18099.1h · checked 2026-12-07T22:09:34Z
+    · <a href="https://solscan.io/token/DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0075594994</strong></div>
+      <div><span class="k">24h change</span><br><strong>-53.6%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$928.6k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$7.02M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$7.50M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1285</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.1238</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✗ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw" target="_blank" rel="noopener">Fartcoin / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw" target="_blank" rel="noopener">Bzc9NZfMqkXR…</a>
+    · raydium · age 18736.0h · checked 2026-12-07T22:09:38Z
+    · <a href="https://solscan.io/token/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0616</strong></div>
+      <div><span class="k">24h change</span><br><strong>+2.2%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$3.73M</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$559.9k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$61.62M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>216</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0605</p>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✗ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+
+<details class="fold"><summary>Passed over — 39 tokens</summary><div class="fold-body">
+<p class="section-sub">Neither factor passed, or a safety red flag. Shown so the filter is auditable, not just its hits.</p>
+<div class="table-wrap"><table class="pass">
+<tr><th>Pool</th><th>Price</th><th>Liquidity</th><th>24h</th><th>Why it passed</th></tr>
+<tr><td><a href="https://www.geckoterminal.com/solana/pools/CJcHpr36XpsV2TS2ar3FRkcpoDFk3eToajhh8dej5eXt" target="_blank" rel="noopener">spam / PUMP</a></td><td>$3.0695482e-06</td><td>$2.6k</td><td>-7.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/656aYrXTQ9DkQA2tBDkCavs1EdxqaaAiYx5FQ9GN8BJv" target="_blank" rel="noopener">SFW / PUMP</a></td><td>$3.3187207e-06</td><td>$2.9k</td><td>-33.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/2SMihmZbAsHSCDtLmqPLXdhC6BK4ma4DFPbm7Pyt8V62" target="_blank" rel="noopener">AXOLOTL / USDC</a></td><td>$7.0469311e-07</td><td>$1.6k</td><td>-50.5%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4Jdebcc1wSNSPVsoFED1bD5Mnb4k22N3ntcGtzqRp9gj" target="_blank" rel="noopener">$LA BEAST / SOL</a></td><td>$2.4184473e-06</td><td>$1.7k</td><td>+45.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6whueAunGe8AxCo2DGB3DRrjrujDcyTVrXsHh5huqs5W" target="_blank" rel="noopener">HENRY / SOL</a></td><td>$4.5320328e-07</td><td>$823</td><td>-39.5%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/GfCpNiwASHeYavUn3K6ctnkvR9Jb1SZv3yJoMrGcBrLu" target="_blank" rel="noopener">QSOL / SOL</a></td><td>$1.6865099e-06</td><td>$1.3k</td><td>-24.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/7ui2p8wNYz7GpBT1SG8gacJjRYkBAaJaKQVY3a7Z13uU" target="_blank" rel="noopener">$HUS / SOL</a></td><td>$1.7444106e-06</td><td>$1.4k</td><td>+0.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/7nfWFQot2d8k8X73jDCBTWJNdaa6WFAb4FSfVBKUF45z" target="_blank" rel="noopener">$LAG / SOL</a></td><td>$9.2701498e-08</td><td>$63</td><td>-95.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/GngX7KQLQnPwEYhQnrEKNWffdgo8PwnrrZ1ZgF4f4LeZ" target="_blank" rel="noopener">2027 / SOL</a></td><td>$2.5338649e-05</td><td>$1.4k</td><td>+3.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/5jsc5eTjwaSYJKvPxuM9vgnA2QHeEVCzEeVq7kmQmgsD" target="_blank" rel="noopener">YO / SOL</a></td><td>$1.6651593e-06</td><td>$1.3k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/3Pbu2u93b9UtNwsbuqieGJjBvp1LhG8wAGfhDKGBXsvv" target="_blank" rel="noopener">QSOL / SOL</a></td><td>$1.6873904e-06</td><td>$1.3k</td><td>-12.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/68A14dY9A4xmmoRKXLMQ6je7FvByZ4vNxfwSwuCBeBL8" target="_blank" rel="noopener">clav / SOL</a></td><td>$2.9393538e-06</td><td>$2.0k</td><td>+59.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/75VkYcfANNqbtqG3qHYPoj717gAH6PiLHnb7yG6cQLzM" target="_blank" rel="noopener">HENRY / SOL</a></td><td>$1.834407e-07</td><td>$201</td><td>-92.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6AftiyChGNZ4a3Fq5D2aUJsSEakxb4pqPFAs5zvY4tzx" target="_blank" rel="noopener">SOL / SOL</a></td><td>$2.0905002e-06</td><td>$856</td><td>-35.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8V9TjjuZ7VcpvUfy3hwusPUuWAvsf2UcjfViQV1zuzEH" target="_blank" rel="noopener">$OTDEER / SOL</a></td><td>$1.6837317e-06</td><td>$1.3k</td><td>+1.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/FVkx6G4V7cGtgA1xDP4tqreTYy8NV5js5XrEKr9hK3Pp" target="_blank" rel="noopener">minecraft / AXOLOTL</a></td><td>$8.8857786e-07</td><td>$705</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/FSiAuQi2XN6yW738Q9HbnU9vviVk9RZ1nKKZNiQAjZ5A" target="_blank" rel="noopener">ANSEM / SOLANA</a></td><td>$8.357102e-07</td><td>$663</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/7aNfbSAzSiMTguYhvwSnD5NFNtDCqCYmrqTdtkjn3M3h" target="_blank" rel="noopener">Sexcoin / PUMP</a></td><td>$3.0630711e-06</td><td>$2.4k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6b3tqNXfL5y9iwsPQyeTk6USPMtRjnZptnd7efskaoFs" target="_blank" rel="noopener">LONGCAT / SOL</a></td><td>$1.2868946e-06</td><td>$423</td><td>+13.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BdJZhEpnadJkyM6pHA8qc17neF4dFRXH7wcxAYhwKRLJ" target="_blank" rel="noopener">Sexcoin / PUMP</a></td><td>$3.5173614e-06</td><td>$2.8k</td><td>-30.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6deXaCkrdQ9A4nYMYw82VtBhB5NNFiFQVZ7R1eHh6J5j" target="_blank" rel="noopener">ZYN / SOLANA</a></td><td>$8.7079538e-07</td><td>$691</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6EQst1pYEsTiNwNsjXd9T3L5bi5TyJ5WyLc6gKzTT3bW" target="_blank" rel="noopener">jerumy / SOL</a></td><td>$1.9846809e-06</td><td>$1.6k</td><td>-51.5%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/FDgjNaXqd1EgTa2PpvtE32uC5yam2JAnm8wngwvvLn1E" target="_blank" rel="noopener">Qracked / WBTC</a></td><td>$3.0891966e-06</td><td>$2.5k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/gKVGad47CP7VT7atdZSAbsaUiuV4E9aAUCVwW1Yeo1b" target="_blank" rel="noopener">SXSN / SOL</a></td><td>$3.3262254e-07</td><td>$253</td><td>-80.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/129KoY2J182tVupQFAWfKHjgb2H1xj2vTuRq8epiUQDG" target="_blank" rel="noopener">APPLEX / SOL</a></td><td>$2.484618e-07</td><td>$279</td><td>-83.5%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8R3RX6WufYocJSTWe5Y8s9FERYCgwtbQ1qZKXGBvCWCm" target="_blank" rel="noopener">WNRLND / SOL</a></td><td>$1.6684615e-06</td><td>$1.3k</td><td>+0.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9g9wipTgrFVGCTjmiQZzM1b4TKeQPqtvaUwzyJiW4GGd" target="_blank" rel="noopener">Decoy / SOL</a></td><td>$1.7447736e-06</td><td>$1.7k</td><td>-7.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/EyhC5BuCG2jxZcjRsWGDVdWE2c1sTBqTc9L548RDW4M4" target="_blank" rel="noopener">IDGAFSOL / SOL</a></td><td>$1.6661353e-06</td><td>$1.3k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/5u4tgsdHyfLtbghvLfsvkYd6UGpgypqK1FBdjHNyNmFs" target="_blank" rel="noopener">NSFW / PUMP</a></td><td>$3.3595451e-06</td><td>$2.7k</td><td>-8.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8LxaVz9mSop1B9EJ8bK58VBGz87UsSsvkNwoJCdFgUqp" target="_blank" rel="noopener">NSFW / PUMP</a></td><td>$3.1061281e-06</td><td>$2.5k</td><td>-0.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8XjcWPLpcHS658iPUYTEFLyV9y255HALbLQ7fLeR7ydD" target="_blank" rel="noopener">Sexcoin / PUMP</a></td><td>$3.4476911e-06</td><td>$2.7k</td><td>-24.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/RZkj4Zvhg82BVhNCrDuUpxM7WegqTWddNXsBBbN3wHD" target="_blank" rel="noopener">QSOL / SOL</a></td><td>$1.6818912e-06</td><td>$1.3k</td><td>-24.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9LEFzzk1emA6DUvBhAeRkaY5QeNJRDmuUmAsDbFhh4gv" target="_blank" rel="noopener">$RENT / SOL</a></td><td>$1.9902312e-06</td><td>$1.6k</td><td>+19.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/DZPhWRJ7os5YmTo1AY3m3JmGZTKADuX7zPaJ2Hi6pT36" target="_blank" rel="noopener">NSFW / PUMP</a></td><td>$3.3168596e-06</td><td>$2.6k</td><td>-4.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9B2GtSCDhGFoiBSPtUdFaMiCWikULYCft3xssrwU5xAa" target="_blank" rel="noopener">RICK / SOL</a></td><td>$3.0361414e-09</td><td>$3</td><td>-99.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8CZFXmZarUeiYJWw4BeHpw596kAYVEa2aKvB6F7rm3bM" target="_blank" rel="noopener">Censored / SOL</a></td><td>$1.8891445e-06</td><td>$1.5k</td><td>-25.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9DuVQuEYDDECtZP1heMw28cTdFVWBhaJtXFdJGosPUkr" target="_blank" rel="noopener">NSFW / SOL</a></td><td>$1.688838e-06</td><td>$1.3k</td><td>-8.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/DU4EhgVGSHvYTDLGcMXMCXgL77Qf94BtHnNaXAno4h2j" target="_blank" rel="noopener">HENRY / SOL</a></td><td>$3.6327709e-07</td><td>$371</td><td>-82.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C" target="_blank" rel="noopener">ZEC / SOL</a></td><td>$745.5775</td><td>$2.77M</td><td>-9.7%</td><td>mint authority still live</td></tr>
+</table></div>
+</div></details>
+
+<footer>
+<p><strong>Data from CoinGecko API.</strong> Pool and price data: CoinGecko Pro API (onchain endpoints, network solana). Safety checks: Solana mainnet public RPC (getAccountInfo). Raw receipts: <a href="ledger.json">ledger.json</a> · calibration: <a href="calibration.json">calibration.json</a> · source: <a href="https://github.com/airdropgodx24/longtail-scout">github.com/airdropgodx24/longtail-scout</a>.</p>
+<p>Built 7–15 Dec 2026 for the CoinGecko Long Tail hackathon (AI Agents track, Superteam Earn) by Edmund Abua. Run finished 2026-12-07 22:09:47 UTC. This page rebuilds every time the agent runs; the numbers above are the last run, not a live feed.</p>
+</footer>
+</div>
+</body>
+</html>
