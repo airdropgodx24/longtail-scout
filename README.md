@@ -55,9 +55,17 @@ The dashboard publishes two honest measurements:
   return: signal −2.3% vs all −6.6%. The signal is a filter for attention,
   not a predictor — and the page says so, with the sample size beside the
   number.
-- **Forward ledger:** every SCOUT is logged with its entry price and
-  re-checked on later runs. That ledger is the real test, and it grows with
-  each run.
+- **Forward settlement** (`data/settlement.json`, `agent/recheck.py`):
+  scouted pools are registered with their entry price and re-priced from
+  CoinGecko at least 24 hours later. As of 11 December 2026: 28 tracked,
+  **22 settled, 6 positive / 16 negative, median -21.77%**, mean -25.2%,
+  best +49.76%, and 3 fell 99% or more. Re-checks run daily, so actual
+  windows were 24.8 to 48.7 hours, not exactly 24h. `data/ledger.json`
+  holds only the latest scan, so a SCOUT that vanishes between scans before
+  a re-check sees it is never registered; git history and the settlement
+  file are the cross-run record. The lesson is published, not hidden:
+  revoked authorities and real traction do not make a long-tail token safe
+  to hold.
 
 ## Setup
 
@@ -67,6 +75,7 @@ cd longtail-scout
 cp .env.example .env   # then put your CoinGecko Pro API key in .env
 python3 agent/scout.py        # scan + score + write data/ledger.json
 python3 agent/calibration.py  # 7-day lookback (slow, ~2 min; run daily at most)
+python3 agent/recheck.py      # settle SCOUTs at least 24h old
 python3 agent/build_site.py   # rebuild docs/index.html from the data
 ```
 
@@ -94,6 +103,8 @@ on comes from it:
   the 7-day lookback calibration.
 - `GET /onchain/networks/solana/tokens/{address}` — token name, supply, FDV
   for receipts.
+- `GET /onchain/networks/solana/pools/{address}` — re-prices scouted pools
+  for settlement.
 
 Data from CoinGecko API. Prices and pool data are shown with attribution
 wherever they appear on the dashboard.
@@ -112,8 +123,9 @@ Solana onchain data is the safety leg, and it decides verdicts:
 
 ## Honest limits
 
-- A SCOUT is a liquid, non-ruggable token with real traction. It is **not**
-  a prediction that the price goes up. The calibration panel reports what the
+- A SCOUT passed traction checks and had mint and freeze authority revoked
+  when checked. Revoked authorities do not stop liquidity leaving. It is
+  **not** a prediction that the price goes up. The calibration panel reports what the
   momentum signal actually did over the last week: no measurable edge at this
   sample size.
 - New pools under an hour old cannot pass the safety factor (age rule), so
@@ -128,6 +140,8 @@ Solana onchain data is the safety leg, and it decides verdicts:
 
 - `agent/scout.py` — the scan/score loop (CoinGecko + Solana RPC).
 - `agent/calibration.py` — the 7-day lookback measurement.
+- `agent/recheck.py` — forward settlement of scouted pools.
+- `data/settlement.json` — every tracked SCOUT, entry and re-check price.
 - `agent/build_site.py` — renders `docs/index.html` from the data.
 - `agent/refresh.sh` — one-command rescan + rebuild.
 - `agent/coingecko_api.py` — thin CoinGecko Pro client (env-var key, no logs).
