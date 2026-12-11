@@ -8,6 +8,7 @@ static snapshot of the last run, rebuilt every time the agent runs.
 import html
 import json
 import os
+import statistics
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -92,6 +93,24 @@ def main():
         led = json.load(f)
     with open(os.path.join(DATA, "calibration.json")) as f:
         cal = json.load(f)
+    try:
+        with open(os.path.join(DATA, "settlement.json")) as f:
+            st = json.load(f)
+    except (OSError, ValueError):
+        st = {"tracked": [], "settlements": []}
+    settled = [s for s in st.get("settlements", []) if s.get("return_pct") is not None]
+    if settled:
+        rets = [s["return_pct"] for s in settled]
+        pos = sum(1 for x in rets if x > 0)
+        settlement_note = (
+            f"{len(settled)} SCOUTs settled at least 24h after scouting: "
+            f"{pos} positive, {len(rets)-pos} negative, median "
+            f"{statistics.median(rets):.2f}%, best {max(rets):+.2f}%, "
+            f"{sum(1 for x in rets if x <= -99)} fell 99% or more. "
+            "Published good or bad: revoked authorities and traction do not "
+            "make a long-tail token safe to hold. Raw file: settlement.json.")
+    else:
+        settlement_note = "No SCOUTs settled yet."
 
     recs = led["receipts_list"]
     counts = led["counts"]
@@ -218,6 +237,10 @@ def main():
     <p>{esc(cal_note)}</p>
   </div>
   <div class="panel">
+    <h2>Forward settlement — the real scoreboard</h2>
+    <p>{esc(settlement_note)}</p>
+  </div>
+  <div class="panel">
     <h2>Published discipline</h2>
     <p>{led['universe_pools']} pools scanned, {len(recs)} scored with receipts, {counts['SCOUT']} scouted. One factor alone never scouts. A token in freefall (down more than 30% in 24h) can only reach the watchlist, never a scout.</p>
   </div>
@@ -251,7 +274,7 @@ def main():
 </div></details>
 
 <footer>
-<p><strong>Data from CoinGecko API.</strong> Pool and price data: CoinGecko Pro API (onchain endpoints, network solana). Safety checks: Solana mainnet public RPC (getAccountInfo). Raw receipts: <a href="ledger.json">ledger.json</a> · calibration: <a href="calibration.json">calibration.json</a> · source: <a href="https://github.com/airdropgodx24/longtail-scout">github.com/airdropgodx24/longtail-scout</a>.</p>
+<p><strong>Data from CoinGecko API.</strong> Pool and price data: CoinGecko Pro API (onchain endpoints, network solana). Safety checks: Solana mainnet public RPC (getAccountInfo). Raw receipts: <a href="ledger.json">ledger.json</a> · calibration: <a href="calibration.json">calibration.json</a> · settlement: <a href="settlement.json">settlement.json</a> · source: <a href="https://github.com/airdropgodx24/longtail-scout">github.com/airdropgodx24/longtail-scout</a>.</p>
 <p>Built 7–15 Dec 2026 for the CoinGecko Long Tail hackathon (AI Agents track, Superteam Earn) by Edmund Abua. Run finished {esc(run_at)}. This page rebuilds every time the agent runs; the numbers above are the last run, not a live feed.</p>
 </footer>
 </div>
@@ -261,7 +284,7 @@ def main():
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, "index.html"), "w") as f:
         f.write(html_doc)
-    for name in ("ledger.json", "calibration.json"):
+    for name in ("ledger.json", "calibration.json", "settlement.json"):
         with open(os.path.join(DATA, name)) as f:
             data = json.load(f)
         with open(os.path.join(DOCS, name), "w") as f:

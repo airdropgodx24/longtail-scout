@@ -73,6 +73,7 @@ The dashboard publishes two honest measurements:
 git clone https://github.com/airdropgodx24/longtail-scout.git
 cd longtail-scout
 cp .env.example .env   # then put your CoinGecko Pro API key in .env
+set -a; . ./.env; set +a   # load it (the code reads environment variables)
 python3 agent/scout.py        # scan + score + write data/ledger.json
 python3 agent/calibration.py  # 7-day lookback (slow, ~2 min; run daily at most)
 python3 agent/recheck.py      # settle SCOUTs at least 24h old
