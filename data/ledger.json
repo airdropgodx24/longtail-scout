@@ -1,13 +1,13 @@
 {
   "agent": "Longtail Scout",
-  "run_started_at": "2026-12-10T23:14:29Z",
-  "run_finished_at": "2026-12-10T23:15:48Z",
-  "universe_pools": 60,
-  "receipts": 60,
+  "run_started_at": "2026-12-11T05:14:16Z",
+  "run_finished_at": "2026-12-11T05:17:30Z",
+  "universe_pools": 59,
+  "receipts": 59,
   "counts": {
-    "SCOUT": 11,
-    "WATCH": 8,
-    "PASS": 41
+    "SCOUT": 10,
+    "WATCH": 10,
+    "PASS": 39
   },
   "sources": {
     "pools": "CoinGecko Pro API, /onchain/networks/solana/new_pools + trending_pools",
@@ -22,26 +22,26 @@
   },
   "receipts_list": [
     {
-      "pool_address": "3c8NriE9zpjvMwLmF77dzsokKPfjq1neB2E1rHiiZ3sq",
-      "pool_name": "69 / SOL",
+      "pool_address": "CW98ZPQugtwyTenkwuHthH5MPrt1HdrvknPgWP9yj4sp",
+      "pool_name": "BILLY / SOL",
       "dex": "pump-fun",
-      "base_mint": "EXr9ofed38zhqPJsPHYsCnnbEFu5NajrpB8HL6nbpump",
+      "base_mint": "3sSaCgeBWeozMhLDdB4BQYCFYa9fEt1SfZ39dbkNpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:57Z",
-      "pool_age_hours": 0.01,
-      "price_usd": 1.7352866433347384e-06,
-      "price_change_h24_pct": 0.583,
-      "fdv_usd": 3470.573286,
-      "reserve_usd": 1367.3074,
-      "volume_h24_usd": 113.1403307491,
+      "pool_created_at": "2026-12-11T05:14:13Z",
+      "pool_age_hours": 0.0,
+      "price_usd": 4.056156512371084e-06,
+      "price_change_h24_pct": 0.0,
+      "fdv_usd": 1835.941403,
+      "reserve_usd": null,
+      "volume_h24_usd": 231.7866309381,
       "txns_h24": {
-        "buys": 3,
-        "sells": 2,
-        "buyers": 2,
-        "sellers": 1,
-        "unique_traders": 2
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
       },
-      "reserve_to_fdv": 0.394,
+      "reserve_to_fdv": null,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -61,26 +61,120 @@
           "freeze_authority_revoked": true,
           "pool_age>=1h": false,
           "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
+          "reserve/fdv>=0.05": false
         }
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:35Z"
+      "checked_at": "2026-12-11T05:14:27Z"
     },
     {
-      "pool_address": "3uir71yedgGVmxnR856iUnyQkXmYBnZpnmUZAuhSYoEA",
-      "pool_name": "Poppy / SOL",
+      "pool_address": "619MboCZFT9djLrCs5bnAHp3DJrJoJGKtUu6HWv2f6Mz",
+      "pool_name": "wind / SOL",
       "dex": "pump-fun",
-      "base_mint": "7oU16MkshtshPuBubfvotvJm7XfjXxALKyC2Pt3Spump",
+      "base_mint": "9fCsS6F6eHjvVMQngd7FjRsmKyTrz4VDES2gkQkPpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:56Z",
-      "pool_age_hours": 0.01,
-      "price_usd": 1.6282633930507877e-06,
+      "pool_created_at": "2026-12-11T05:14:13Z",
+      "pool_age_hours": 0.0,
+      "price_usd": 1.0240156084525618e-06,
       "price_change_h24_pct": 0.0,
-      "fdv_usd": 1628.263393,
-      "reserve_usd": 1291.37569702858,
-      "volume_h24_usd": 0.9887594692,
+      "fdv_usd": 3258.128652,
+      "reserve_usd": null,
+      "volume_h24_usd": 9.8075165883,
+      "txns_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "reserve_to_fdv": null,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": false
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:29Z"
+    },
+    {
+      "pool_address": "BuU4SFRDvry5tqFfUHapXuApH2Mck3cD7qdNQKBpVWAV",
+      "pool_name": "CUPBTC / SOL",
+      "dex": "pump-fun",
+      "base_mint": "64L6c4sfBRbh6x1x5vozCnxwgEkPgGi9UKp4kzwepump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:14:11Z",
+      "pool_age_hours": 0.01,
+      "price_usd": 1.1983620309112253e-06,
+      "price_change_h24_pct": 0.0,
+      "fdv_usd": 3249.238878,
+      "reserve_usd": null,
+      "volume_h24_usd": 4.9660535197,
+      "txns_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "reserve_to_fdv": null,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": false
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:31Z"
+    },
+    {
+      "pool_address": "6m2W4xbdjQTFR41rkhUst9HxJnfDrxudd1bWCz6B3EB7",
+      "pool_name": "Washington / SOL",
+      "dex": "pump-fun",
+      "base_mint": "fCad68obtFh4dUMA63hfkF5T2eYvZXFsPxawWN3pump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:14:09Z",
+      "pool_age_hours": 0.01,
+      "price_usd": 1.6465640149837489e-06,
+      "price_change_h24_pct": 0.0,
+      "fdv_usd": 1646.564015,
+      "reserve_usd": 1305.88992034155,
+      "volume_h24_usd": 28.6115494614,
       "txns_h24": {
         "buys": 1,
         "sells": 0,
@@ -113,76 +207,29 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:36Z"
+      "checked_at": "2026-12-11T05:14:37Z"
     },
     {
-      "pool_address": "DqwoohZUr6LZHcAJ7p4Uv9De53gv7QHe6wbwKXzwvpoU",
-      "pool_name": "Wilbur / SOL",
+      "pool_address": "jh437XbJstgoVcbchW3imwUafqRWTDKNA9ApByDDxUr",
+      "pool_name": "$LA BEAST / SOL",
       "dex": "pump-fun",
-      "base_mint": "6EpRu7nsZfuf1NL6mNgYZUytRH2S6SAcon8BSJ8Ypump",
+      "base_mint": "BKG2R1Py5DZkGipw96gsjihdtQBz8QR5pVy5f4CNpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:47Z",
+      "pool_created_at": "2026-12-11T05:14:04Z",
       "pool_age_hours": 0.01,
-      "price_usd": 8.475344597096592e-07,
-      "price_change_h24_pct": -61.124,
-      "fdv_usd": 1274.4464144,
-      "reserve_usd": 672.1234,
-      "volume_h24_usd": 26.9115657486,
+      "price_usd": 2.1848407035091974e-06,
+      "price_change_h24_pct": -7.567,
+      "fdv_usd": 3750.649876,
+      "reserve_usd": 1498.3936,
+      "volume_h24_usd": 322.1854187472,
       "txns_h24": {
-        "buys": 16,
-        "sells": 10,
-        "buyers": 5,
-        "sellers": 2,
-        "unique_traders": 5
+        "buys": 18,
+        "sells": 11,
+        "buyers": 6,
+        "sellers": 6,
+        "unique_traders": 7
       },
-      "reserve_to_fdv": 0.5274,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": false
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:37Z"
-    },
-    {
-      "pool_address": "9Q3oEyPghM6wBTSLbD5huL72BR7ayPSetA4SptFesVvn",
-      "pool_name": "Starknet / SOL",
-      "dex": "pump-fun",
-      "base_mint": "TRnR3MPS8Xmya2MwRC26dCjiUag1XxuFj9P4kNCpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:45Z",
-      "pool_age_hours": 0.01,
-      "price_usd": 2.9527004374690207e-06,
-      "price_change_h24_pct": 1.191,
-      "fdv_usd": 2952.700437,
-      "reserve_usd": 2131.5279,
-      "volume_h24_usd": 672.3140612899,
-      "txns_h24": {
-        "buys": 19,
-        "sells": 10,
-        "buyers": 11,
-        "sellers": 10,
-        "unique_traders": 19
-      },
-      "reserve_to_fdv": 0.7219,
+      "reserve_to_fdv": 0.3995,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -207,29 +254,170 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:38Z"
+      "checked_at": "2026-12-11T05:14:38Z"
     },
     {
-      "pool_address": "Zzt2VjcRBUa8qyCnbGumQVWAJ8n3Fb7HYewKSMrpY3X",
-      "pool_name": "NDCK / SOL",
+      "pool_address": "6N48X9FHMiLwMu3DQ4QYThP6JeEBi11weuth4rvSrUAB",
+      "pool_name": "MEIMEI / SOL",
       "dex": "pump-fun",
-      "base_mint": "7V26V51mHwV2WKw74pqAuyWQH7c8RBSAeBq2hDAvpump",
+      "base_mint": "GJ7juarmMQCsbX6skvESDjrRYhFAZhpDQ6qq5uYzT45Q",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:42Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 3.4102522006891464e-06,
-      "price_change_h24_pct": 9.721,
-      "fdv_usd": 3410.748171,
-      "reserve_usd": 2354.8124,
-      "volume_h24_usd": 4291.0184732169,
+      "pool_created_at": "2026-12-11T05:14:03Z",
+      "pool_age_hours": 0.01,
+      "price_usd": 1.8544588668801615e-06,
+      "price_change_h24_pct": 4.262,
+      "fdv_usd": 1747.202032,
+      "reserve_usd": 1382.7581,
+      "volume_h24_usd": 73.8893118496,
       "txns_h24": {
-        "buys": 88,
-        "sells": 83,
-        "buyers": 78,
-        "sellers": 65,
-        "unique_traders": 79
+        "buys": 3,
+        "sells": 0,
+        "buyers": 3,
+        "sellers": 0,
+        "unique_traders": 3
       },
-      "reserve_to_fdv": 0.6904,
+      "reserve_to_fdv": 0.7914,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:40Z"
+    },
+    {
+      "pool_address": "2MLoer129E2gnLJJTmRzAkmdou37yRJ7KSVp9yKBCgJq",
+      "pool_name": "UFO / SOL",
+      "dex": "pump-fun",
+      "base_mint": "DvBNBD7zKsBdXhEDm9SCaNCPcThoCqjFGNpyWufJpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:55Z",
+      "pool_age_hours": 0.01,
+      "price_usd": 2.0061355506364734e-06,
+      "price_change_h24_pct": 69.565,
+      "fdv_usd": 4083.803502,
+      "reserve_usd": 3004.2558,
+      "volume_h24_usd": 2057.5748165357,
+      "txns_h24": {
+        "buys": 21,
+        "sells": 20,
+        "buyers": 10,
+        "sellers": 13,
+        "unique_traders": 17
+      },
+      "reserve_to_fdv": 0.7357,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": true,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:41Z"
+    },
+    {
+      "pool_address": "2eKavvworYHh73a7y1SztoudH4Fg1AzHC7AtWhaVdhPJ",
+      "pool_name": "$NEMESIIS / SOL",
+      "dex": "pump-fun",
+      "base_mint": "HfZdfD8oJBeKKg7gzzwMscMi18Enw9Z3aJFE5XVHpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:54Z",
+      "pool_age_hours": 0.01,
+      "price_usd": 1.6680200103050938e-06,
+      "price_change_h24_pct": 0.0,
+      "fdv_usd": 1668.02001,
+      "reserve_usd": 1322.90667017297,
+      "volume_h24_usd": 49.6720362491,
+      "txns_h24": {
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
+      },
+      "reserve_to_fdv": 0.7931,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:48Z"
+    },
+    {
+      "pool_address": "47pH5A8FEmRATPLF3aYRGvA3As6pSD7P47zwMyk86aHb",
+      "pool_name": "swizard / SOL",
+      "dex": "pump-fun",
+      "base_mint": "BzdY9cW2ucNcCa8cCkebuHymztSDKhVVSuWEVwX6pump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:50Z",
+      "pool_age_hours": 0.02,
+      "price_usd": 1.7515705930365216e-06,
+      "price_change_h24_pct": -8.802,
+      "fdv_usd": 1751.570593,
+      "reserve_usd": 1466.0971,
+      "volume_h24_usd": 2422.3828160539,
+      "txns_h24": {
+        "buys": 22,
+        "sells": 27,
+        "buyers": 22,
+        "sellers": 20,
+        "unique_traders": 22
+      },
+      "reserve_to_fdv": 0.837,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -254,29 +442,76 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:39Z"
+      "checked_at": "2026-12-11T05:14:49Z"
     },
     {
-      "pool_address": "EYAmqrfXrgcvgwZ3HtqMZRF5XNM7D4XEgdj1fSTG6Jjp",
-      "pool_name": "WILBUR / SOL",
-      "dex": "meteora-dbc",
-      "base_mint": "5EbL3iNLBHCHKKizz8NhRDAW9BuXHABEgwPqUxWx3inM",
+      "pool_address": "2ii1PaKVnNfq9CuEPsdukypheTaLBwedStmrZaN63793",
+      "pool_name": "PERPS MODE / SOL",
+      "dex": "bags-fm",
+      "base_mint": "4ppiXWjXTDHqjHiJJoCMNGPgdLEBg4SVqmmfFt2DBAGS",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:38Z",
+      "pool_created_at": "2026-12-11T05:13:46Z",
       "pool_age_hours": 0.02,
-      "price_usd": 2.626276594657632e-11,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 0.02626276595,
-      "reserve_usd": 0.0,
-      "volume_h24_usd": 0.005226348229,
+      "price_usd": 2.43300113014819e-05,
+      "price_change_h24_pct": -30.774,
+      "fdv_usd": 24330.0113,
+      "reserve_usd": 24406.0992,
+      "volume_h24_usd": 452.82900838,
       "txns_h24": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "unique_traders": 1
+        "buys": 8,
+        "sells": 5,
+        "buyers": 5,
+        "sellers": 4,
+        "unique_traders": 7
       },
-      "reserve_to_fdv": 0.0,
+      "reserve_to_fdv": 1.0031,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": true,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:51Z"
+    },
+    {
+      "pool_address": "2J1U558wJ81BJQJW2zvQdHWbwFy8Etem1GzNdsxcHtft",
+      "pool_name": "BNKR / SOL",
+      "dex": "pump-fun",
+      "base_mint": "6v3roaSacjkv3mtmn22wZAi9FQSkqWQT9pe7YXbgpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:44Z",
+      "pool_age_hours": 0.02,
+      "price_usd": 1.6604141831561204e-06,
+      "price_change_h24_pct": -12.739,
+      "fdv_usd": 1660.414183,
+      "reserve_usd": 1316.8192,
+      "volume_h24_usd": 717.7588993821,
+      "txns_h24": {
+        "buys": 2,
+        "sells": 2,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "reserve_to_fdv": 0.7931,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -296,34 +531,81 @@
           "freeze_authority_revoked": true,
           "pool_age>=1h": false,
           "fdv<=50M": true,
-          "reserve/fdv>=0.05": false
+          "reserve/fdv>=0.05": true
         }
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:43Z"
+      "checked_at": "2026-12-11T05:14:52Z"
     },
     {
-      "pool_address": "Ks5nVf6x3tjppWr1C13v4N2tvfDN4D74peWkF4hcccJ",
-      "pool_name": "WILBUR / SOL",
-      "dex": "meteora-damm-v2",
-      "base_mint": "5EbL3iNLBHCHKKizz8NhRDAW9BuXHABEgwPqUxWx3inM",
+      "pool_address": "8Xm7fshnjThc3eHZJbbD5qYVNV1KEwFYn3vBRnqhs4S5",
+      "pool_name": "BITPE / SOL",
+      "dex": "pump-fun",
+      "base_mint": "21rJBNHTxHYk6Fjj99z1TmpGya7YRMKaqsEygc8Ppump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:38Z",
+      "pool_created_at": "2026-12-11T05:13:41Z",
       "pool_age_hours": 0.02,
-      "price_usd": 3.654411821229394e-05,
-      "price_change_h24_pct": 2087.904,
-      "fdv_usd": 36544.11821,
-      "reserve_usd": 0.1804,
-      "volume_h24_usd": 0.09518954302,
+      "price_usd": 1.6303259395341481e-06,
+      "price_change_h24_pct": -20.453,
+      "fdv_usd": 1633.264158,
+      "reserve_usd": 3097.2026,
+      "volume_h24_usd": 1326.9801840703,
       "txns_h24": {
-        "buys": 5,
-        "sells": 0,
-        "buyers": 4,
-        "sellers": 0,
-        "unique_traders": 4
+        "buys": 17,
+        "sells": 25,
+        "buyers": 17,
+        "sellers": 16,
+        "unique_traders": 18
       },
-      "reserve_to_fdv": 0.0,
+      "reserve_to_fdv": 1.8963,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": true,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:54Z"
+    },
+    {
+      "pool_address": "EaPL6SriCSSLzfHYjfzJUc1TqVAjUpUWEU55D1Y8Yq4K",
+      "pool_name": "$HAVOC / SOL",
+      "dex": "pump-fun",
+      "base_mint": "H1pii3ovg8Vy5hEMMag9geJ7KeYwhGSB4J6aGwJMpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:40Z",
+      "pool_age_hours": 0.02,
+      "price_usd": 4.127342810870117e-06,
+      "price_change_h24_pct": 153.67,
+      "fdv_usd": 8254.685622,
+      "reserve_usd": 1790.5456,
+      "volume_h24_usd": 237.3506982016,
+      "txns_h24": {
+        "buys": 20,
+        "sells": 10,
+        "buyers": 5,
+        "sellers": 5,
+        "unique_traders": 5
+      },
+      "reserve_to_fdv": 0.2169,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -343,34 +625,316 @@
           "freeze_authority_revoked": true,
           "pool_age>=1h": false,
           "fdv<=50M": true,
-          "reserve/fdv>=0.05": false
+          "reserve/fdv>=0.05": true
         }
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:40Z"
+      "checked_at": "2026-12-11T05:14:56Z"
     },
     {
-      "pool_address": "9REEFVJ3vWKxCvaRNSbuWZkeVhG5JjAPyiAS7YaWNZRD",
-      "pool_name": "WILBUR / SOL",
-      "dex": "pumpswap",
-      "base_mint": "5EbL3iNLBHCHKKizz8NhRDAW9BuXHABEgwPqUxWx3inM",
+      "pool_address": "4smB73ccpwD1E3KaD3QzFHx8XwtP2zumH4ErBfTvHGTf",
+      "pool_name": "JINU / SOL",
+      "dex": "pump-fun",
+      "base_mint": "FBBAX6uECQW3DVGzaj3y5Pod3WbW4HerxMc5uzRmpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:38Z",
+      "pool_created_at": "2026-12-11T05:13:37Z",
       "pool_age_hours": 0.02,
-      "price_usd": 3.7110446273099186e-05,
-      "price_change_h24_pct": 29.929,
-      "fdv_usd": 37929.20736,
-      "reserve_usd": 12613.9893,
-      "volume_h24_usd": 12144.0356508942,
+      "price_usd": 1.1418649318833648e-07,
+      "price_change_h24_pct": -92.582,
+      "fdv_usd": 244.0559644,
+      "reserve_usd": 94.5049,
+      "volume_h24_usd": 400.6769048275,
+      "txns_h24": {
+        "buys": 36,
+        "sells": 35,
+        "buyers": 11,
+        "sellers": 9,
+        "unique_traders": 11
+      },
+      "reserve_to_fdv": 0.3872,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:59Z"
+    },
+    {
+      "pool_address": "ARVdpLeBbetpMFQWbvSSgSSsdjqMZsPfjYXj8wwRxJMd",
+      "pool_name": "toshi / WBTC",
+      "dex": "pump-fun",
+      "base_mint": "E61KGXUukvUfm9Bd9eRfqfx7Svvpk8uT7Zd6qExiPCXQ",
+      "quote_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "pool_created_at": "2026-12-11T05:13:37Z",
+      "pool_age_hours": 0.02,
+      "price_usd": 3.6920669423396313e-06,
+      "price_change_h24_pct": 9.926,
+      "fdv_usd": 3692.066942,
+      "reserve_usd": 2891.8299,
+      "volume_h24_usd": 459.4497985594,
+      "txns_h24": {
+        "buys": 11,
+        "sells": 4,
+        "buyers": 11,
+        "sellers": 4,
+        "unique_traders": 11
+      },
+      "reserve_to_fdv": 0.7833,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:14:57Z"
+    },
+    {
+      "pool_address": "DJKnhbwBQBbYsTBhiYVor7PhR9Deo4bpEc8VVeLdECVJ",
+      "pool_name": "GANG / SOL",
+      "dex": "pump-fun",
+      "base_mint": "CstqTsW7GehvnwmzSHFwJkn6XnwQVourfpcM5csSpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:35Z",
+      "pool_age_hours": 0.02,
+      "price_usd": 2.5824930382060423e-07,
+      "price_change_h24_pct": -62.43,
+      "fdv_usd": 1220.9961258,
+      "reserve_usd": 328.7075,
+      "volume_h24_usd": 710.8652961125,
+      "txns_h24": {
+        "buys": 45,
+        "sells": 40,
+        "buyers": 15,
+        "sellers": 11,
+        "unique_traders": 15
+      },
+      "reserve_to_fdv": 0.2692,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:00Z"
+    },
+    {
+      "pool_address": "DqAcNSeaFRR9DJQoAExKFA5Xy44DjKKshVwtUDsSfXJr",
+      "pool_name": "ISCC / SOL",
+      "dex": "pump-fun",
+      "base_mint": "Fw7EPLKbNTFakwG9Ffi3KB68iBAiqm9K9HDbcso7pump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:31Z",
+      "pool_age_hours": 0.02,
+      "price_usd": 1.6375045204880742e-06,
+      "price_change_h24_pct": 0.911,
+      "fdv_usd": 1637.50452,
+      "reserve_usd": 1298.6617,
+      "volume_h24_usd": 15.8236928504,
+      "txns_h24": {
+        "buys": 2,
+        "sells": 0,
+        "buyers": 2,
+        "sellers": 0,
+        "unique_traders": 2
+      },
+      "reserve_to_fdv": 0.7931,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:07Z"
+    },
+    {
+      "pool_address": "AhtuekqEPMGvBftWNsC5N66C5dja3QxrUg5PQYBWjsjj",
+      "pool_name": "SOLucky / SOL",
+      "dex": "pump-fun",
+      "base_mint": "Au7GuaBoEB2guV9aWn9t3135LmVMoYVcZwXFrbUhpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:26Z",
+      "pool_age_hours": 0.03,
+      "price_usd": 1.6242715525601225e-06,
+      "price_change_h24_pct": -51.243,
+      "fdv_usd": 1627.026008,
+      "reserve_usd": 1290.3696,
+      "volume_h24_usd": 2346.7391595113,
+      "txns_h24": {
+        "buys": 23,
+        "sells": 21,
+        "buyers": 12,
+        "sellers": 15,
+        "unique_traders": 20
+      },
+      "reserve_to_fdv": 0.7931,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": true,
+          "traders_h24>=20": true,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:08Z"
+    },
+    {
+      "pool_address": "G9MAWR7axnLB773CjQWQL3GW9Ms61xzmq96Ped9kxmb8",
+      "pool_name": "$AURA / SOL",
+      "dex": "pump-fun",
+      "base_mint": "5SrvxShPM2x7aU3Yfk7VLmgA7ZcnHmHwtpu14sWqpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:20Z",
+      "pool_age_hours": 0.03,
+      "price_usd": 1.0168922303878134e-07,
+      "price_change_h24_pct": -83.861,
+      "fdv_usd": 524.6211452,
+      "reserve_usd": 196.2198,
+      "volume_h24_usd": 1178.9932229034,
       "txns_h24": {
         "buys": 76,
-        "sells": 105,
-        "buyers": 64,
-        "sellers": 33,
-        "unique_traders": 65
+        "sells": 58,
+        "buyers": 20,
+        "sellers": 14,
+        "unique_traders": 20
       },
-      "reserve_to_fdv": 0.3326,
+      "reserve_to_fdv": 0.374,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": true,
+          "traders_h24>=20": true,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:10Z"
+    },
+    {
+      "pool_address": "2aJcQchiXruDV6DB4undxCrtyiFaJtkNKmZFMFoTv6Cd",
+      "pool_name": "FTKC / SOL",
+      "dex": "pumpswap",
+      "base_mint": "8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:18Z",
+      "pool_age_hours": 0.03,
+      "price_usd": 2.355405912353667e-05,
+      "price_change_h24_pct": -2.741,
+      "fdv_usd": 23568.29328,
+      "reserve_usd": 8944.5787,
+      "volume_h24_usd": 1109.8557745023,
+      "txns_h24": {
+        "buys": 39,
+        "sells": 24,
+        "buyers": 37,
+        "sellers": 15,
+        "unique_traders": 46
+      },
+      "reserve_to_fdv": 0.3795,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -395,499 +959,29 @@
       },
       "verdict": "WATCH",
       "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:14:42Z"
+      "checked_at": "2026-12-11T05:15:12Z"
     },
     {
-      "pool_address": "GMZxLujBshuDibrsWXJ3KWoq5LhUofUwnyWEtEHLCjRV",
-      "pool_name": "cap / SOL",
+      "pool_address": "3dshrEPRT44Rheu22h8V9rnMFuFaVSS6SNPj25eCMUxa",
+      "pool_name": "bitcoin / SOL",
       "dex": "pump-fun",
-      "base_mint": "8WyenQQma7W61uThLFGx7eMj1FeYBcHbzFSiMjq8pump",
+      "base_mint": "HR42QPh4zJowDzqmDw2LfBoWVAkL9NHt9ubgNXh3pump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:35Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 8.173705650437275e-07,
-      "price_change_h24_pct": -50.438,
-      "fdv_usd": 1634.74113,
-      "reserve_usd": 655.0403,
-      "volume_h24_usd": 86.7699099653,
-      "txns_h24": {
-        "buys": 9,
-        "sells": 7,
-        "buyers": 5,
-        "sellers": 3,
-        "unique_traders": 5
-      },
-      "reserve_to_fdv": 0.4007,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": false
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:44Z"
-    },
-    {
-      "pool_address": "JCDDuNHZntxhqP2FGF3KpPGEWpj4AVCdtXGcnRV3EgqN",
-      "pool_name": "DERP / SOL",
-      "dex": "pump-fun",
-      "base_mint": "8sewmc3oi6QwBfxySkydRL53ieVhgfmsUZHqrbrkpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:35Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 1.0164846808674264e-06,
-      "price_change_h24_pct": -38.408,
-      "fdv_usd": 2032.969362,
-      "reserve_usd": 719.6765,
-      "volume_h24_usd": 122.6555002702,
-      "txns_h24": {
-        "buys": 16,
-        "sells": 6,
-        "buyers": 4,
-        "sellers": 2,
-        "unique_traders": 4
-      },
-      "reserve_to_fdv": 0.354,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": false
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:46Z"
-    },
-    {
-      "pool_address": "5GDCdyGRjATJVs2798VoS18kap6mtrhEpZUAtc2WPQZc",
-      "pool_name": "RASMR / SOL",
-      "dex": "pump-fun",
-      "base_mint": "BZvH2dvcANp85z33GeDQ8JaYzJE7V5D2iJzXavT3pump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:29Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 1.7086920939884572e-06,
-      "price_change_h24_pct": -0.005,
-      "fdv_usd": 1708.692094,
-      "reserve_usd": 1355.1776,
-      "volume_h24_usd": 174.6166796727,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 1,
-        "buyers": 1,
-        "sellers": 1,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7931,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:49Z"
-    },
-    {
-      "pool_address": "GZZ36aoM56wSesn6yhwiXn71655RXBfhuZMCWC3e6Z5K",
-      "pool_name": "MOTY / SOL",
-      "dex": "pump-fun",
-      "base_mint": "LSFC3stbVePALeTmEoiqeG9aJm1Pmm2NFe8pbytpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:29Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 7.659478019319835e-06,
-      "price_change_h24_pct": 201.556,
-      "fdv_usd": 7659.452546,
-      "reserve_usd": 3780.8425,
-      "volume_h24_usd": 8580.7731579546,
-      "txns_h24": {
-        "buys": 286,
-        "sells": 82,
-        "buyers": 172,
-        "sellers": 56,
-        "unique_traders": 173
-      },
-      "reserve_to_fdv": 0.4936,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": true,
-          "traders_h24>=20": true,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:47Z"
-    },
-    {
-      "pool_address": "NiHud1cbzH64fTewfJ4aSX5EoG1Z9KdytggU4dzgpuR",
-      "pool_name": "Fox / SOL",
-      "dex": "pump-fun",
-      "base_mint": "DEjYdWTWYVhwLppPQybQnp1PGfGGzAZbxtDjtz7Qpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:29Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 5.6906683051980305e-06,
-      "price_change_h24_pct": 248.654,
-      "fdv_usd": 11381.33661,
-      "reserve_usd": 4479.286,
-      "volume_h24_usd": 149.411155045,
-      "txns_h24": {
-        "buys": 26,
-        "sells": 17,
-        "buyers": 10,
-        "sellers": 9,
-        "unique_traders": 11
-      },
-      "reserve_to_fdv": 0.3936,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:48Z"
-    },
-    {
-      "pool_address": "55AJfo2WWgRHEVcmvfH6vQ2cYtSwqsssZhpHEAAYoHm7",
-      "pool_name": "CALLOUT / SOL",
-      "dex": "pump-fun",
-      "base_mint": "4Dux9UyjH9ZheE3YcLHH1HCGLdVnTZi4uMFrgsyypump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:28Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 1.627223108659711e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1627.223109,
-      "reserve_usd": 1290.6762,
-      "volume_h24_usd": 0.1149683298,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 1,
-        "buyers": 1,
-        "sellers": 1,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7932,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:50Z"
-    },
-    {
-      "pool_address": "BTSyhRbJKVKgcX8VJfPYYV5dZ2LittffaCDhTyoFTuHk",
-      "pool_name": "CALLOUT / SOL",
-      "dex": "pump-fun",
-      "base_mint": "F1twnZv9CdHAEJdNFi7ffT6ESA3M57zLdJQ5dvqqpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:28Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 1.627223108659711e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1627.223109,
-      "reserve_usd": 1290.6762,
-      "volume_h24_usd": 0.1149683298,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 1,
-        "buyers": 1,
-        "sellers": 1,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7932,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:51Z"
-    },
-    {
-      "pool_address": "GuQxspvdVGFvDr42bAK8QUzkUncHX9X1ZrGR1Nn95uvk",
-      "pool_name": "Poppy / SOL",
-      "dex": "pump-fun",
-      "base_mint": "4qL2E6YuAfWGcXwwL2Jn4JUYC34LL7dxLEoirUN2pump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:27Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 1.6322274821207335e-06,
-      "price_change_h24_pct": -4.93,
-      "fdv_usd": 1632.227482,
-      "reserve_usd": 1294.2557,
-      "volume_h24_usd": 151.3112223933,
-      "txns_h24": {
-        "buys": 0,
-        "sells": 4,
-        "buyers": 0,
-        "sellers": 4,
-        "unique_traders": 4
-      },
-      "reserve_to_fdv": 0.7929,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:52Z"
-    },
-    {
-      "pool_address": "7TWV5LrmpDL8jUfjdRMnnnUMUXR3zVRo1VLojMQPoNJK",
-      "pool_name": "RSI / SI",
-      "dex": "raydium-launchlab",
-      "base_mint": "8hSi9uGMC1GyUP6xJhsx3ELwFB2b1KT3x1wasNtP3omy",
-      "quote_mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-      "pool_created_at": "2026-12-10T23:13:26Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 1.745081328682331e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1745.081329,
-      "reserve_usd": 1744.48237547779,
-      "volume_h24_usd": 57.0431625016,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.9997,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:55Z"
-    },
-    {
-      "pool_address": "8CYGVnaXo6a17JAeq5gzzRJNDq5ke3A3HwisZWuCwgRW",
-      "pool_name": "$PUMP / WBTC",
-      "dex": "pump-fun",
-      "base_mint": "2RzJEBMpPj4P6uizgpGBu6Bsa2mG9s8XBNAE3enapump",
-      "quote_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-      "pool_created_at": "2026-12-10T23:13:26Z",
-      "pool_age_hours": 0.02,
-      "price_usd": 3.0520953974651576e-06,
-      "price_change_h24_pct": 0.288,
-      "fdv_usd": 3052.095397,
-      "reserve_usd": 2422.0445,
-      "volume_h24_usd": 342.0320101557,
-      "txns_h24": {
-        "buys": 6,
-        "sells": 3,
-        "buyers": 4,
-        "sellers": 3,
-        "unique_traders": 4
-      },
-      "reserve_to_fdv": 0.7936,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:54Z"
-    },
-    {
-      "pool_address": "AheLDJt2tEZgwSy61hC8XsDmKvkCYhPPrC8wfnhwazmF",
-      "pool_name": "GWOAT / SOL",
-      "dex": "pump-fun",
-      "base_mint": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:25Z",
+      "pool_created_at": "2026-12-11T05:13:16Z",
       "pool_age_hours": 0.03,
-      "price_usd": 6.626501425681334e-06,
-      "price_change_h24_pct": 206.592,
-      "fdv_usd": 6626.501426,
-      "reserve_usd": 3446.2766,
-      "volume_h24_usd": 8460.0201458203,
+      "price_usd": 1.6412277210875884e-06,
+      "price_change_h24_pct": 6.23,
+      "fdv_usd": 1722.946258,
+      "reserve_usd": 1364.5469,
+      "volume_h24_usd": 151.1285653141,
       "txns_h24": {
-        "buys": 151,
-        "sells": 88,
-        "buyers": 118,
-        "sellers": 53,
-        "unique_traders": 118
+        "buys": 14,
+        "sells": 1,
+        "buyers": 3,
+        "sellers": 1,
+        "unique_traders": 3
       },
-      "reserve_to_fdv": 0.5201,
+      "reserve_to_fdv": 0.792,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -895,8 +989,8 @@
         "pass": false,
         "checks": {
           "reserve_usd>=5000": false,
-          "volume_h24>=1000": true,
-          "traders_h24>=20": true,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
           "chg_h24>=-30%": true
         }
       },
@@ -912,86 +1006,39 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:56Z"
+      "checked_at": "2026-12-11T05:15:13Z"
     },
     {
-      "pool_address": "Ev1DTaYEXjxJRFr9f1gA588Z1JTzbAEFjP5vLf8PdDAH",
-      "pool_name": "CEO\u20ac / SOL",
+      "pool_address": "3GKuuF3JYTU93xpBK6AUxw1cd2ZQprPBDEPNhXxXSfpb",
+      "pool_name": "LOWBATT / USDC",
       "dex": "pump-fun",
-      "base_mint": "DLUgdATLJVKtfmXKodmqhfr4yJp9eUVJ3g7THeg1pump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:24Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.552165942530669e-07,
-      "price_change_h24_pct": -90.481,
-      "fdv_usd": 310.4331886,
-      "reserve_usd": 148.8466,
-      "volume_h24_usd": 100.3775958466,
-      "txns_h24": {
-        "buys": 30,
-        "sells": 33,
-        "buyers": 8,
-        "sellers": 6,
-        "unique_traders": 8
-      },
-      "reserve_to_fdv": 0.4795,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": false
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:57Z"
-    },
-    {
-      "pool_address": "69ci133mjbwZWG8EnRQfjmb4uRQx1hHHjJXAxGBH2vLc",
-      "pool_name": "RINGBIRD / USDC",
-      "dex": "raydium",
-      "base_mint": "irTpv5CHXFZJk8iA6URo8wXbSkRjTAwBU7cwaWuVXic",
+      "base_mint": "5QbC8gE3hvawKDJyNju1KN2sSsLJWP1bbUYBsyXfpump",
       "quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-      "pool_created_at": "2026-12-10T23:13:24Z",
+      "pool_created_at": "2026-12-11T05:13:10Z",
       "pool_age_hours": 0.03,
-      "price_usd": 0.00047281255472307555,
-      "price_change_h24_pct": 0.698,
-      "fdv_usd": 472812.5547,
-      "reserve_usd": 14051.5065,
-      "volume_h24_usd": 33.8031372873,
+      "price_usd": 1.2042431688432623e-06,
+      "price_change_h24_pct": -77.518,
+      "fdv_usd": 1803.7114144,
+      "reserve_usd": 714.8821,
+      "volume_h24_usd": 30.6794166619,
       "txns_h24": {
-        "buys": 6,
-        "sells": 0,
-        "buyers": 6,
-        "sellers": 0,
-        "unique_traders": 6
+        "buys": 11,
+        "sells": 16,
+        "buyers": 3,
+        "sellers": 2,
+        "unique_traders": 3
       },
-      "reserve_to_fdv": 0.0297,
+      "reserve_to_fdv": 0.3963,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
       "factor_a_traction": {
         "pass": false,
         "checks": {
-          "reserve_usd>=5000": true,
+          "reserve_usd>=5000": false,
           "volume_h24>=1000": false,
           "traders_h24>=20": false,
-          "chg_h24>=-30%": true
+          "chg_h24>=-30%": false
         }
       },
       "factor_b_safety": {
@@ -1001,34 +1048,81 @@
           "freeze_authority_revoked": true,
           "pool_age>=1h": false,
           "fdv<=50M": true,
-          "reserve/fdv>=0.05": false
+          "reserve/fdv>=0.05": true
         }
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:58Z"
+      "checked_at": "2026-12-11T05:15:20Z"
     },
     {
-      "pool_address": "DsZcG566g7ppQpKXWd77G6jRG8bYfW2UiHkhNLvBF4N8",
-      "pool_name": "PATRYK / SOL",
+      "pool_address": "7KZ2nQWJYKVMxCavfSw31oUXm421cUptq8v91U7tQ7Ro",
+      "pool_name": "JUMP / SOL",
       "dex": "pump-fun",
-      "base_mint": "7HksZTbGWhzUKC9ZCea81WQcUngCtE6nyp2aGjZ9cgHL",
+      "base_mint": "ATp6BjKd1teradGsJyewTALZm8s2WDDLx2PGTBK1pump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:22Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.6303419962482107e-06,
-      "price_change_h24_pct": 0.04,
-      "fdv_usd": 3260.683992,
-      "reserve_usd": 1292.7706,
-      "volume_h24_usd": 5.7485872422,
+      "pool_created_at": "2026-12-11T05:13:07Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 1.1867686663809959e-07,
+      "price_change_h24_pct": -92.718,
+      "fdv_usd": 237.3537332,
+      "reserve_usd": 97.2896,
+      "volume_h24_usd": 134.3724215294,
       "txns_h24": {
-        "buys": 1,
-        "sells": 1,
-        "buyers": 1,
-        "sellers": 1,
-        "unique_traders": 1
+        "buys": 28,
+        "sells": 28,
+        "buyers": 7,
+        "sellers": 6,
+        "unique_traders": 7
       },
-      "reserve_to_fdv": 0.3965,
+      "reserve_to_fdv": 0.4099,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:21Z"
+    },
+    {
+      "pool_address": "E76pxWEUf8ya7s2MCBDhgWx4XWaB9yskmUyHYFJ8dw5G",
+      "pool_name": "BPCATE / SOL",
+      "dex": "pump-fun",
+      "base_mint": "6hRS9bCutfGTgvtGiryFrgtZhkU8mscjXhj6CoPepump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:05Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 1.912084841328054e-06,
+      "price_change_h24_pct": 16.962,
+      "fdv_usd": 3824.169682,
+      "reserve_usd": 762.7309,
+      "volume_h24_usd": 57.2305402552,
+      "txns_h24": {
+        "buys": 7,
+        "sells": 5,
+        "buyers": 2,
+        "sellers": 2,
+        "unique_traders": 2
+      },
+      "reserve_to_fdv": 0.1995,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1053,170 +1147,29 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:00Z"
+      "checked_at": "2026-12-11T05:15:23Z"
     },
     {
-      "pool_address": "F6thXu6Hdmme28v4B91t4N13yQC4kX3sW4uR5rBNzndK",
-      "pool_name": "WILBUR / SOL",
+      "pool_address": "6di6R9Ky5SkvmewQf9tWbQco9Xu1Ffa6GjbB7jPoWp8v",
+      "pool_name": "blueboy / SOL",
       "dex": "pump-fun",
-      "base_mint": "28gkfQ61TWPuLvpknY71u7PNhYhQ3RgyKfKCsCHupump",
+      "base_mint": "CVMeuV91NuirkGusPPxiboDK74BqbtKQbRgJxaMCpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:22Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.6451243550518012e-06,
-      "price_change_h24_pct": -26.125,
-      "fdv_usd": 1645.124355,
-      "reserve_usd": 1304.6967,
-      "volume_h24_usd": 917.5351350644,
+      "pool_created_at": "2026-12-11T05:13:04Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 1.6906758751074857e-06,
+      "price_change_h24_pct": -14.069,
+      "fdv_usd": 1690.675875,
+      "reserve_usd": 1340.0844,
+      "volume_h24_usd": 857.3777618657,
       "txns_h24": {
-        "buys": 13,
-        "sells": 11,
-        "buyers": 12,
-        "sellers": 10,
-        "unique_traders": 12
-      },
-      "reserve_to_fdv": 0.7931,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:14:59Z"
-    },
-    {
-      "pool_address": "4BqTVeVrvxXVJ1PJtdmVZfaEhX8ncYFoPzyCDQDYKS3u",
-      "pool_name": "SHT / PUMP",
-      "dex": "pump-fun",
-      "base_mint": "42Yqk5tuHo6LntyNySKjpNqGuKvdU4xnbiDKGUrhpump",
-      "quote_mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-      "pool_created_at": "2026-12-10T23:13:20Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 3.279174549857537e-06,
-      "price_change_h24_pct": -17.801,
-      "fdv_usd": 3279.17455,
-      "reserve_usd": 2731.1523,
-      "volume_h24_usd": 1348.4428801398,
-      "txns_h24": {
-        "buys": 17,
-        "sells": 13,
-        "buyers": 14,
-        "sellers": 8,
-        "unique_traders": 14
-      },
-      "reserve_to_fdv": 0.8329,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": true,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:02Z"
-    },
-    {
-      "pool_address": "D5v31UMVJmKBB2zW2q4mdDEisydfRJQSQEsFjJaaUQcG",
-      "pool_name": "TDTMD / SOL",
-      "dex": "pump-fun",
-      "base_mint": "CaLY2WCNL7XCtnAGPNR2ofz5WFYvwNk8FZPQPTWWpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:18Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.6262443363983148e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1626.2443350099,
-      "reserve_usd": 1289.7743835448,
-      "volume_h24_usd": 0.5733983063,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7931,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:03Z"
-    },
-    {
-      "pool_address": "HarZ62DPhfDJvUzQw1VfGTBRTy9XWcpRPfcwf49sojmr",
-      "pool_name": "PATRYK / SOL",
-      "dex": "pump-fun",
-      "base_mint": "2xi2CMgcHFCQgcbdKZjNNCCdgdm3MuFTesAGsSeHpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:16Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 2.8826856887364864e-06,
-      "price_change_h24_pct": 9.23,
-      "fdv_usd": 2882.685689,
-      "reserve_usd": 2093.8271,
-      "volume_h24_usd": 1083.0286508339,
-      "txns_h24": {
-        "buys": 26,
-        "sells": 12,
-        "buyers": 20,
-        "sellers": 5,
+        "buys": 33,
+        "sells": 21,
+        "buyers": 19,
+        "sellers": 17,
         "unique_traders": 20
       },
-      "reserve_to_fdv": 0.7263,
+      "reserve_to_fdv": 0.7926,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1224,7 +1177,7 @@
         "pass": false,
         "checks": {
           "reserve_usd>=5000": false,
-          "volume_h24>=1000": true,
+          "volume_h24>=1000": false,
           "traders_h24>=20": true,
           "chg_h24>=-30%": true
         }
@@ -1241,29 +1194,29 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:04Z"
+      "checked_at": "2026-12-11T05:15:29Z"
     },
     {
-      "pool_address": "AWNBzwW4QXeQ1hp4SRuWwgDR4N3iTYgg2poEQFNPi3rF",
-      "pool_name": "CALL / NTRNDM",
+      "pool_address": "6yCJsGW4n19f4XS6NGvNiTgprbmJP58Pk38omoGd1R4q",
+      "pool_name": "Bellu / SOL",
       "dex": "pump-fun",
-      "base_mint": "6GUn3nEwFVpYhvrgKGm9fcys42hQJ5qa1gBNSFN3nrdm",
-      "quote_mint": "NTRNDMqQSiwEC2jJs3wJiZS6bpGYQJtMNQJgiX3WyV6",
-      "pool_created_at": "2026-12-10T23:13:13Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.0492252991692304e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1049.225299,
-      "reserve_usd": 832.140584771115,
-      "volume_h24_usd": 5.7340949059,
+      "base_mint": "7nf5kSCB2xRbKva5zrt6TZiqxgtWv44MGCcmZaH8pump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:13:03Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 2.4832134200232335e-08,
+      "price_change_h24_pct": -98.609,
+      "fdv_usd": 45.1492911,
+      "reserve_usd": 18.2103,
+      "volume_h24_usd": 566.1908176324,
       "txns_h24": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "unique_traders": 1
+        "buys": 90,
+        "sells": 99,
+        "buyers": 26,
+        "sellers": 23,
+        "unique_traders": 26
       },
-      "reserve_to_fdv": 0.7931,
+      "reserve_to_fdv": 0.4033,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1272,8 +1225,8 @@
         "checks": {
           "reserve_usd>=5000": false,
           "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
+          "traders_h24>=20": true,
+          "chg_h24>=-30%": false
         }
       },
       "factor_b_safety": {
@@ -1288,29 +1241,29 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:09Z"
+      "checked_at": "2026-12-11T05:15:31Z"
     },
     {
-      "pool_address": "9YM6mT6V7wF7PF9q8xWrBcu3JNyV3kAAoyzVYVAFCrbk",
-      "pool_name": "Poppy / SOL",
+      "pool_address": "DySA6Uok8ZxQ9uYHtihga6N4x4iz4zj8dJFzmhfmuiDN",
+      "pool_name": "dogbaton / SOL",
       "dex": "pump-fun",
-      "base_mint": "H4wH5j6P1moiuS3eSY616NwWsfgCs91BghfMxSixpump",
+      "base_mint": "CUt7tpeEhD5wFqCfZX6NP7mV3FBQhG5wykYsJYHWpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:13Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.6298062144794631e-06,
-      "price_change_h24_pct": 0.173,
-      "fdv_usd": 1629.806214,
-      "reserve_usd": 1290.6125,
-      "volume_h24_usd": 4.2768394423,
+      "pool_created_at": "2026-12-11T05:13:01Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 1.142314334573413e-06,
+      "price_change_h24_pct": -45.404,
+      "fdv_usd": 1797.9240878,
+      "reserve_usd": 717.2716,
+      "volume_h24_usd": 84.091224751,
       "txns_h24": {
-        "buys": 2,
-        "sells": 1,
+        "buys": 5,
+        "sells": 8,
         "buyers": 2,
         "sellers": 1,
         "unique_traders": 2
       },
-      "reserve_to_fdv": 0.7919,
+      "reserve_to_fdv": 0.3989,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1320,7 +1273,7 @@
           "reserve_usd>=5000": false,
           "volume_h24>=1000": false,
           "traders_h24>=20": false,
-          "chg_h24>=-30%": true
+          "chg_h24>=-30%": false
         }
       },
       "factor_b_safety": {
@@ -1335,29 +1288,29 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:06Z"
+      "checked_at": "2026-12-11T05:15:32Z"
     },
     {
-      "pool_address": "9mniGurukjQ7h9YjyENJET43VE1AokuUB9ZCK1dCTuft",
-      "pool_name": "Poppy / SOL",
+      "pool_address": "7fqEjHckF3cN1vhXTKMSzdeiRhBHGQgQo7a8Amv6zUe4",
+      "pool_name": "RZLR / SOL",
       "dex": "pump-fun",
-      "base_mint": "5FhuYznqnZuRCujkocVpF7PRB6L4zyKUUp5z8dxYpump",
+      "base_mint": "CfRVPSKWK5HqQ9kaQPeMJaYm2ErdxN1FJcukbZFwpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:13Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.8285684965058335e-06,
-      "price_change_h24_pct": -5.969,
-      "fdv_usd": 1828.568497,
-      "reserve_usd": 1444.4515,
-      "volume_h24_usd": 273.1568693297,
+      "pool_created_at": "2026-12-11T05:12:59Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 1.6963648587714575e-06,
+      "price_change_h24_pct": -10.037,
+      "fdv_usd": 2923.619116,
+      "reserve_usd": 1158.1042,
+      "volume_h24_usd": 20.9659248747,
       "txns_h24": {
-        "buys": 3,
-        "sells": 2,
+        "buys": 17,
+        "sells": 8,
         "buyers": 3,
         "sellers": 2,
         "unique_traders": 3
       },
-      "reserve_to_fdv": 0.7899,
+      "reserve_to_fdv": 0.3961,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1382,29 +1335,311 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:08Z"
+      "checked_at": "2026-12-11T05:15:34Z"
     },
     {
-      "pool_address": "BgsoCATj16ibfvES48sU3XMce8VcADMgfrwnGxSsoYmX",
-      "pool_name": "Dylan / SOL",
+      "pool_address": "7CgUV5tUTvxuGLbCvCskfHFdXixVDJ9b6cc7EZhyD2KZ",
+      "pool_name": "FLAPBIRD / SOL",
       "dex": "pump-fun",
-      "base_mint": "CQ1FZvBWRE4xjU3as95igHByL9aH9mDf6tRcxRwDpump",
+      "base_mint": "Go8dc2UGURriGXVsfzEv5y6vDRvUaZHr7P5Dp11ppump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:13Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.9074358652915603e-06,
-      "price_change_h24_pct": -30.956,
-      "fdv_usd": 1907.435865,
-      "reserve_usd": 1694.0447,
-      "volume_h24_usd": 4494.4948363293,
+      "pool_created_at": "2026-12-11T05:12:58Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 1.7083599365635507e-06,
+      "price_change_h24_pct": 0.0,
+      "fdv_usd": 1708.359937,
+      "reserve_usd": 1354.90026568855,
+      "volume_h24_usd": 94.4438984175,
       "txns_h24": {
-        "buys": 62,
-        "sells": 56,
-        "buyers": 39,
-        "sellers": 38,
-        "unique_traders": 40
+        "buys": 1,
+        "sells": 0,
+        "buyers": 1,
+        "sellers": 0,
+        "unique_traders": 1
       },
-      "reserve_to_fdv": 0.8881,
+      "reserve_to_fdv": 0.7931,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:35Z"
+    },
+    {
+      "pool_address": "AFrgnCAVfxv7sGaKoUeZQkjLTrG2KB1754aY8vkB1X2k",
+      "pool_name": "GANG / SOL",
+      "dex": "pumpswap",
+      "base_mint": "BuD9AfiPnW5PcRDtyUYSojDh85UXSYp6RhfqprNHpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:12:56Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 1.0472740526517379e-09,
+      "price_change_h24_pct": -91.635,
+      "fdv_usd": 1.7473362872,
+      "reserve_usd": 3.0416,
+      "volume_h24_usd": 90.0999934615,
+      "txns_h24": {
+        "buys": 108,
+        "sells": 88,
+        "buyers": 36,
+        "sellers": 24,
+        "unique_traders": 37
+      },
+      "reserve_to_fdv": 1.7407,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": true,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:37Z"
+    },
+    {
+      "pool_address": "7kyLr3qkHhHPnVQeUPAeTaL54yaWomw3QVoGwNbrvxNU",
+      "pool_name": "GTA6 Coin / SOL",
+      "dex": "pump-fun",
+      "base_mint": "CdBr8vzp6viXfobfuNHtJs4cNVwhnKUhh6KGV9RSpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:12:56Z",
+      "pool_age_hours": 0.04,
+      "price_usd": 2.2405092545196952e-06,
+      "price_change_h24_pct": 1.365,
+      "fdv_usd": 2239.816756,
+      "reserve_usd": 1723.2022,
+      "volume_h24_usd": 311.4060970813,
+      "txns_h24": {
+        "buys": 14,
+        "sells": 1,
+        "buyers": 13,
+        "sellers": 1,
+        "unique_traders": 13
+      },
+      "reserve_to_fdv": 0.7693,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:39Z"
+    },
+    {
+      "pool_address": "7crvrRXawhCYTfYbLR97PELNhgERsp1hBtNhP3tf4qoF",
+      "pool_name": "CAGE / SOL",
+      "dex": "pump-fun",
+      "base_mint": "CBBegQdJSu2kLT9uJYaX2YASYZPBD7HU7b148YBSpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:12:52Z",
+      "pool_age_hours": 0.05,
+      "price_usd": 1.6272307877624502e-06,
+      "price_change_h24_pct": -4.603,
+      "fdv_usd": 1627.230788,
+      "reserve_usd": 1290.5354,
+      "volume_h24_usd": 148.3847980474,
+      "txns_h24": {
+        "buys": 10,
+        "sells": 4,
+        "buyers": 3,
+        "sellers": 3,
+        "unique_traders": 3
+      },
+      "reserve_to_fdv": 0.7931,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:45Z"
+    },
+    {
+      "pool_address": "68DGZyKGQrUPxq1bHkCcGDdjwEzHaXg5fbZh8PK5PLXZ",
+      "pool_name": "$HAVOC / SOL",
+      "dex": "pump-fun",
+      "base_mint": "3KzEHQR5RzgSU8JCVz4UAMEJVX5f2AhzqRMHn9gApump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:12:50Z",
+      "pool_age_hours": 0.05,
+      "price_usd": 1.728866845776973e-07,
+      "price_change_h24_pct": -89.365,
+      "fdv_usd": 345.7733692,
+      "reserve_usd": 134.2236,
+      "volume_h24_usd": 491.702632678,
+      "txns_h24": {
+        "buys": 71,
+        "sells": 49,
+        "buyers": 6,
+        "sellers": 5,
+        "unique_traders": 6
+      },
+      "reserve_to_fdv": 0.3882,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:57Z"
+    },
+    {
+      "pool_address": "9mRu2zqNYd9LLxo2o9tH81xTmdXWa4M5prLf4pkZ6KD7",
+      "pool_name": "BetOnBlak / SOL",
+      "dex": "pump-fun",
+      "base_mint": "6dzFwy1gNfruJnQudF1TpfSWv5rGP2NNKxH7Xuqtpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:12:50Z",
+      "pool_age_hours": 0.05,
+      "price_usd": 1.6837843628152295e-06,
+      "price_change_h24_pct": 3.245,
+      "fdv_usd": 3367.568726,
+      "reserve_usd": 1087.0759,
+      "volume_h24_usd": 297.7681957114,
+      "txns_h24": {
+        "buys": 27,
+        "sells": 20,
+        "buyers": 8,
+        "sellers": 7,
+        "unique_traders": 8
+      },
+      "reserve_to_fdv": 0.3228,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:15:49Z"
+    },
+    {
+      "pool_address": "5xAAkdXYaZNSPhGdtrShXmqEckFyoCGVaeN1HSidQNcB",
+      "pool_name": "BITPE / SOL",
+      "dex": "pump-fun",
+      "base_mint": "HTKnxBDH3HVUqqf2wuVDrgpeYuHkVU2we5zvikAjpump",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:12:50Z",
+      "pool_age_hours": 0.05,
+      "price_usd": 1.6408965922284888e-06,
+      "price_change_h24_pct": -63.888,
+      "fdv_usd": 1640.896592,
+      "reserve_usd": 1301.4343,
+      "volume_h24_usd": 2468.1656518326,
+      "txns_h24": {
+        "buys": 26,
+        "sells": 35,
+        "buyers": 18,
+        "sellers": 26,
+        "unique_traders": 27
+      },
+      "reserve_to_fdv": 0.7931,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1429,76 +1664,29 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:05Z"
+      "checked_at": "2026-12-11T05:15:47Z"
     },
     {
-      "pool_address": "6wVD8WcQySZEZZiyVm7MCc6TGKv1z41HfGvUHgtAsr4m",
-      "pool_name": "Jeff / GOOGLx",
+      "pool_address": "3F26TFvsDiZXkrCXBWCBALHcNVqpY2bdi2qf37G94krW",
+      "pool_name": "BREAST / SOL",
       "dex": "pump-fun",
-      "base_mint": "BtTDeTSjWxaRZTLwvmBSAMEQgSC6sTznLHfZNdNJpump",
-      "quote_mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
-      "pool_created_at": "2026-12-10T23:13:09Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 3.065609035831369e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 3065.609036,
-      "reserve_usd": 2431.34291276618,
-      "volume_h24_usd": 0.9851438173,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7931,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:10Z"
-    },
-    {
-      "pool_address": "ATae8ndjQSK9ZHTAr785h7x2taniMCStRDsWNFeNuVwy",
-      "pool_name": "\ud83d\udcb5\ud83d\udcde / SOL",
-      "dex": "pump-fun",
-      "base_mint": "2ZwYTbSgxfinZEXd2cG7UEXVpZhhvqDWbA7aVuYjpump",
+      "base_mint": "G1KMMy8VgixBHKPukypQYZgYpwJuaynssy25P6fRpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:07Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 5.072881570730616e-07,
-      "price_change_h24_pct": -68.905,
-      "fdv_usd": 1014.5763142,
-      "reserve_usd": 383.8418,
-      "volume_h24_usd": 227.4467908789,
+      "pool_created_at": "2026-12-11T05:12:47Z",
+      "pool_age_hours": 0.05,
+      "price_usd": 1.2777894799010115e-08,
+      "price_change_h24_pct": -99.215,
+      "fdv_usd": 25.5557896,
+      "reserve_usd": 11.3223,
+      "volume_h24_usd": 459.5829523758,
       "txns_h24": {
-        "buys": 34,
-        "sells": 30,
-        "buyers": 7,
-        "sellers": 4,
-        "unique_traders": 7
+        "buys": 63,
+        "sells": 62,
+        "buyers": 19,
+        "sellers": 18,
+        "unique_traders": 19
       },
-      "reserve_to_fdv": 0.3783,
+      "reserve_to_fdv": 0.443,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1523,29 +1711,29 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:11Z"
+      "checked_at": "2026-12-11T05:16:11Z"
     },
     {
-      "pool_address": "4VjoEfJMDj8LeDk6BVjpihMEz8SuaPZi9cSivxtZbyz1",
-      "pool_name": "Mogged / SOL",
+      "pool_address": "3Qw4hTgtjgLWius5VQmMpTyQidfedxhUW2qxrwDmANUD",
+      "pool_name": "JEWCOIN / SOL",
       "dex": "pump-fun",
-      "base_mint": "5GpdHAi46T4WX2SuM7wF491pK5yjw3n1k5WnoZtgpump",
+      "base_mint": "5FNAfCkPkQhLucPSFQj7435nv9zUjKKobw4bQfMTpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:07Z",
-      "pool_age_hours": 0.03,
-      "price_usd": 1.8379776334123971e-06,
-      "price_change_h24_pct": 12.809,
-      "fdv_usd": 3675.955266,
-      "reserve_usd": 1455.5456,
-      "volume_h24_usd": 32.4424073613,
+      "pool_created_at": "2026-12-11T05:12:44Z",
+      "pool_age_hours": 0.06,
+      "price_usd": 1.6236693287957308e-06,
+      "price_change_h24_pct": -49.473,
+      "fdv_usd": 1624.214876,
+      "reserve_usd": 1288.5947,
+      "volume_h24_usd": 4040.579134423,
       "txns_h24": {
-        "buys": 7,
-        "sells": 5,
-        "buyers": 4,
-        "sellers": 3,
-        "unique_traders": 4
+        "buys": 71,
+        "sells": 89,
+        "buyers": 58,
+        "sellers": 43,
+        "unique_traders": 66
       },
-      "reserve_to_fdv": 0.396,
+      "reserve_to_fdv": 0.7934,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1553,9 +1741,9 @@
         "pass": false,
         "checks": {
           "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
+          "volume_h24>=1000": true,
+          "traders_h24>=20": true,
+          "chg_h24>=-30%": false
         }
       },
       "factor_b_safety": {
@@ -1570,38 +1758,85 @@
       },
       "verdict": "PASS",
       "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:12Z"
+      "checked_at": "2026-12-11T05:16:13Z"
     },
     {
-      "pool_address": "71VPvXSk2Nquo9RY6R8MTeUjhPwaG2BVZbUQhNw28r6R",
-      "pool_name": "RTRD / SOL",
+      "pool_address": "4XC2cnyzdYwRgALMsjhyzeRt3Ew9n25NL24LhxyCt3eX",
+      "pool_name": "$LA BEAST / SOL",
       "dex": "pump-fun",
-      "base_mint": "5GvKvMr7DABZwLmwdw8CTsXHQG1XPsrJV1Xht13spump",
+      "base_mint": "8YQPFpREmE6qzx2jijwsJqT2w2bhXiJcGrqt3hAfpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:06Z",
-      "pool_age_hours": 0.04,
-      "price_usd": 1.3981797932417298e-05,
-      "price_change_h24_pct": 757.4,
-      "fdv_usd": 27963.59586,
-      "reserve_usd": 10935.7937,
-      "volume_h24_usd": 140.2647648823,
+      "pool_created_at": "2026-12-11T05:12:42Z",
+      "pool_age_hours": 0.06,
+      "price_usd": 5.450278778506079e-09,
+      "price_change_h24_pct": -99.665,
+      "fdv_usd": 10.900557558,
+      "reserve_usd": 5.3479,
+      "volume_h24_usd": 393.8798112173,
       "txns_h24": {
-        "buys": 30,
-        "sells": 17,
-        "buyers": 3,
-        "sellers": 2,
-        "unique_traders": 3
+        "buys": 90,
+        "sells": 105,
+        "buyers": 17,
+        "sellers": 16,
+        "unique_traders": 17
       },
-      "reserve_to_fdv": 0.3911,
+      "reserve_to_fdv": 0.4906,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
       "factor_a_traction": {
         "pass": false,
+        "checks": {
+          "reserve_usd>=5000": false,
+          "volume_h24>=1000": false,
+          "traders_h24>=20": false,
+          "chg_h24>=-30%": false
+        }
+      },
+      "factor_b_safety": {
+        "pass": false,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": false,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "PASS",
+      "reason": "neither factor passes",
+      "checked_at": "2026-12-11T05:16:14Z"
+    },
+    {
+      "pool_address": "4GPNsCPAMRSoJMgoX4wWgguWPwXUTCPnDnQkE2bhwBLf",
+      "pool_name": "R9KOIN / SOL",
+      "dex": "meteora-damm-v2",
+      "base_mint": "E2K8rf3RLzMJbtN63mKdsXwnt2ZGRkcVFchK5QzuczHG",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-11T05:12:39Z",
+      "pool_age_hours": 0.06,
+      "price_usd": 1.3805510179066556e-05,
+      "price_change_h24_pct": 7.027,
+      "fdv_usd": 13784.6662,
+      "reserve_usd": 25336.7069,
+      "volume_h24_usd": 11048.674972482,
+      "txns_h24": {
+        "buys": 342,
+        "sells": 188,
+        "buyers": 228,
+        "sellers": 68,
+        "unique_traders": 228
+      },
+      "reserve_to_fdv": 1.838,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": true,
         "checks": {
           "reserve_usd>=5000": true,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
+          "volume_h24>=1000": true,
+          "traders_h24>=20": true,
           "chg_h24>=-30%": true
         }
       },
@@ -1615,291 +1850,56 @@
           "reserve/fdv>=0.05": true
         }
       },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:14Z"
+      "verdict": "WATCH",
+      "reason": "only one factor passes",
+      "checked_at": "2026-12-11T05:16:16Z"
     },
     {
-      "pool_address": "5jxKvJPJiM7gpGFBhYr77LqiB9Ue6d99kHNxQtqD4nEb",
-      "pool_name": "CALLOUT / SOL",
-      "dex": "pump-fun",
-      "base_mint": "JAttPYy895b4MiNpD7eXMnMa8vEArXhgVV9g393Ypump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:03Z",
-      "pool_age_hours": 0.04,
-      "price_usd": 1.626153459333596e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1626.153459,
-      "reserve_usd": 1289.6835,
-      "volume_h24_usd": 0.1148841988,
+      "pool_address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+      "pool_name": "MOONCAT / WBTC",
+      "dex": "pumpswap",
+      "base_mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "quote_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "pool_created_at": "2026-12-11T01:02:09Z",
+      "pool_age_hours": 4.25,
+      "price_usd": 0.000597798307797296,
+      "price_change_h24_pct": 1273.934,
+      "fdv_usd": 587128.041690539,
+      "reserve_usd": 76878.3773,
+      "volume_h24_usd": 3804257.26772185,
       "txns_h24": {
-        "buys": 1,
-        "sells": 1,
-        "buyers": 1,
-        "sellers": 1,
-        "unique_traders": 1
+        "buys": 39684,
+        "sells": 31168,
+        "buyers": 8842,
+        "sellers": 7088,
+        "unique_traders": 9934
       },
-      "reserve_to_fdv": 0.7931,
+      "reserve_to_fdv": 0.1309,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
       "factor_a_traction": {
-        "pass": false,
+        "pass": true,
         "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
+          "reserve_usd>=5000": true,
+          "volume_h24>=1000": true,
+          "traders_h24>=20": true,
           "chg_h24>=-30%": true
         }
       },
       "factor_b_safety": {
-        "pass": false,
+        "pass": true,
         "checks": {
           "mint_authority_revoked": true,
           "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
+          "pool_age>=1h": true,
           "fdv<=50M": true,
           "reserve/fdv>=0.05": true
         }
       },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:15Z"
-    },
-    {
-      "pool_address": "41qJgTTGs2zQaytxnoRJt2ftEN2Zc1XP9vSvJ3nK95Mr",
-      "pool_name": "CALLOUT / SOL",
-      "dex": "pump-fun",
-      "base_mint": "KPBVv2yzppRUV7NhyX7hFw6Gv1s2uBqMFz8AKSWpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:03Z",
-      "pool_age_hours": 0.04,
-      "price_usd": 1.6261532131953745e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1626.155106,
-      "reserve_usd": 1289.6835,
-      "volume_h24_usd": 0.1148841901,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 1,
-        "buyers": 1,
-        "sellers": 1,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7931,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:20Z"
-    },
-    {
-      "pool_address": "HQuxvfFsdbgn5bD7wjoXQ2NuKCsDMSWk4VVyRNwRx1tH",
-      "pool_name": "Callouts / SOL",
-      "dex": "pump-fun",
-      "base_mint": "DyWRFkyNRMr84KmVPJFrUJT4ZJ1MY7pLTDhDb8hnpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:02Z",
-      "pool_age_hours": 0.04,
-      "price_usd": 3.4673027514572684e-06,
-      "price_change_h24_pct": 113.179,
-      "fdv_usd": 6934.605502,
-      "reserve_usd": 2739.7485,
-      "volume_h24_usd": 30.3022521521,
-      "txns_h24": {
-        "buys": 19,
-        "sells": 19,
-        "buyers": 3,
-        "sellers": 3,
-        "unique_traders": 3
-      },
-      "reserve_to_fdv": 0.3951,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:21Z"
-    },
-    {
-      "pool_address": "9dHXYX8qo94PiHXfJKyN9cfa4QKFzvUCLzQYm7d7GuGG",
-      "pool_name": "song / SOL",
-      "dex": "pump-fun",
-      "base_mint": "6gsg61j8P9YUhm4rmot6DScDkt7VNHXNuWr9Jv2rpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:13:00Z",
-      "pool_age_hours": 0.04,
-      "price_usd": 2.8065476893475274e-07,
-      "price_change_h24_pct": -85.09,
-      "fdv_usd": 486.6769608,
-      "reserve_usd": 153.9162,
-      "volume_h24_usd": 589.5324356161,
-      "txns_h24": {
-        "buys": 53,
-        "sells": 39,
-        "buyers": 6,
-        "sellers": 5,
-        "unique_traders": 6
-      },
-      "reserve_to_fdv": 0.3163,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": false
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:23Z"
-    },
-    {
-      "pool_address": "3zn2cGwEnKh526SZXENgG1qwy8iJHnd1s7mSJGbMvaVo",
-      "pool_name": "Poppy / SOL",
-      "dex": "pump-fun",
-      "base_mint": "7LS1eRYXPA46vS1Ck2kgCoZD9ug5YT5sLRbLnvrgpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:12:59Z",
-      "pool_age_hours": 0.04,
-      "price_usd": 1.6267189023615134e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1626.718902,
-      "reserve_usd": 1290.15076146292,
-      "volume_h24_usd": 0.005818211879,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7931,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:24Z"
-    },
-    {
-      "pool_address": "Fgk56zp7CQBxzaZns7mkvJ22VmFftMEwTw6wjNdG5KB1",
-      "pool_name": "Poppy / SOL",
-      "dex": "pump-fun",
-      "base_mint": "Ge6wioQMyTuiV5mQwUDHLGxwzCG5JM3AmNQNw3ACpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T23:12:58Z",
-      "pool_age_hours": 0.04,
-      "price_usd": 1.6267129006436796e-06,
-      "price_change_h24_pct": 0.0,
-      "fdv_usd": 1626.712901,
-      "reserve_usd": 1290.1460015005,
-      "volume_h24_usd": 0.005818190413,
-      "txns_h24": {
-        "buys": 1,
-        "sells": 0,
-        "buyers": 1,
-        "sellers": 0,
-        "unique_traders": 1
-      },
-      "reserve_to_fdv": 0.7931,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": false,
-        "checks": {
-          "reserve_usd>=5000": false,
-          "volume_h24>=1000": false,
-          "traders_h24>=20": false,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": false,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "PASS",
-      "reason": "neither factor passes",
-      "checked_at": "2026-12-10T23:15:25Z"
+      "verdict": "SCOUT",
+      "reason": "traction and safety both pass",
+      "checked_at": "2026-12-11T05:17:04Z"
     },
     {
       "pool_address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
@@ -1908,20 +1908,20 @@
       "base_mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-12-10T16:28:18Z",
-      "pool_age_hours": 6.79,
-      "price_usd": 0.00013984967333800224,
-      "price_change_h24_pct": 516.262,
-      "fdv_usd": 136753.884845013,
-      "reserve_usd": 37714.7269,
-      "volume_h24_usd": 2164786.87178464,
+      "pool_age_hours": 12.8,
+      "price_usd": 0.00013483189791865598,
+      "price_change_h24_pct": 494.507,
+      "fdv_usd": 131926.08397747,
+      "reserve_usd": 26059.7854,
+      "volume_h24_usd": 2367793.15485614,
       "txns_h24": {
-        "buys": 29201,
-        "sells": 24354,
-        "buyers": 6981,
-        "sellers": 6095,
-        "unique_traders": 7860
+        "buys": 31780,
+        "sells": 26623,
+        "buyers": 7562,
+        "sellers": 6726,
+        "unique_traders": 8562
       },
-      "reserve_to_fdv": 0.2758,
+      "reserve_to_fdv": 0.1975,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -1946,54 +1946,7 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:30Z"
-    },
-    {
-      "pool_address": "5KgcZKZhJomKQsiDE6F8C7sGHyqyiDHUnjtQxPNTn41V",
-      "pool_name": "DEADFRESH / SOL",
-      "dex": "pumpswap",
-      "base_mint": "D8rYGZiiBEtNuzGNRDTP2mToAvKPUZV7BFUhpDgxpump",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2026-12-10T01:10:54Z",
-      "pool_age_hours": 22.08,
-      "price_usd": 2.175361225907742e-05,
-      "price_change_h24_pct": -10.259,
-      "fdv_usd": 20721.1033634304,
-      "reserve_usd": 10264.3829,
-      "volume_h24_usd": 1169907.9175752,
-      "txns_h24": {
-        "buys": 23841,
-        "sells": 14814,
-        "buyers": 4729,
-        "sellers": 4003,
-        "unique_traders": 5064
-      },
-      "reserve_to_fdv": 0.4954,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": true,
-        "checks": {
-          "reserve_usd>=5000": true,
-          "volume_h24>=1000": true,
-          "traders_h24>=20": true,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": true,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": true,
-          "fdv<=50M": true,
-          "reserve/fdv>=0.05": true
-        }
-      },
-      "verdict": "SCOUT",
-      "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:45Z"
+      "checked_at": "2026-12-11T05:16:25Z"
     },
     {
       "pool_address": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
@@ -2002,30 +1955,30 @@
       "base_mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
       "quote_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "pool_created_at": "2026-12-10T01:02:41Z",
-      "pool_age_hours": 22.22,
-      "price_usd": 4.973483866661753e-05,
-      "price_change_h24_pct": 14.245,
-      "fdv_usd": 48045.617628909,
-      "reserve_usd": 20350.2822,
-      "volume_h24_usd": 2257589.41446683,
+      "pool_age_hours": 28.24,
+      "price_usd": 6.712863174327234e-05,
+      "price_change_h24_pct": -69.531,
+      "fdv_usd": 64848.638475173,
+      "reserve_usd": 23578.9136,
+      "volume_h24_usd": 1186984.8977779,
       "txns_h24": {
-        "buys": 22418,
-        "sells": 16612,
-        "buyers": 5940,
-        "sellers": 5131,
-        "unique_traders": 6782
+        "buys": 11344,
+        "sells": 8767,
+        "buyers": 3461,
+        "sellers": 3311,
+        "unique_traders": 4466
       },
-      "reserve_to_fdv": 0.4236,
+      "reserve_to_fdv": 0.3636,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
       "factor_a_traction": {
-        "pass": true,
+        "pass": false,
         "checks": {
           "reserve_usd>=5000": true,
           "volume_h24>=1000": true,
           "traders_h24>=20": true,
-          "chg_h24>=-30%": true
+          "chg_h24>=-30%": false
         }
       },
       "factor_b_safety": {
@@ -2038,9 +1991,9 @@
           "reserve/fdv>=0.05": true
         }
       },
-      "verdict": "SCOUT",
-      "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:40Z"
+      "verdict": "WATCH",
+      "reason": "only one factor passes",
+      "checked_at": "2026-12-11T05:17:15Z"
     },
     {
       "pool_address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
@@ -2049,30 +2002,30 @@
       "base_mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
       "quote_mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "pool_created_at": "2026-12-09T23:20:45Z",
-      "pool_age_hours": 23.91,
-      "price_usd": 0.00035099726308763536,
-      "price_change_h24_pct": 790.479,
-      "fdv_usd": 339086.556832195,
-      "reserve_usd": 77253.2948,
-      "volume_h24_usd": 6363630.74391551,
+      "pool_age_hours": 29.93,
+      "price_usd": 0.00018664574643349115,
+      "price_change_h24_pct": -72.438,
+      "fdv_usd": 180312.12817782,
+      "reserve_usd": 44734.2661,
+      "volume_h24_usd": 2307205.80106385,
       "txns_h24": {
-        "buys": 70759,
-        "sells": 48816,
-        "buyers": 13370,
-        "sellers": 11507,
-        "unique_traders": 15148
+        "buys": 24384,
+        "sells": 17367,
+        "buyers": 5890,
+        "sellers": 6016,
+        "unique_traders": 8103
       },
-      "reserve_to_fdv": 0.2278,
+      "reserve_to_fdv": 0.2481,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
       "factor_a_traction": {
-        "pass": true,
+        "pass": false,
         "checks": {
           "reserve_usd>=5000": true,
           "volume_h24>=1000": true,
           "traders_h24>=20": true,
-          "chg_h24>=-30%": true
+          "chg_h24>=-30%": false
         }
       },
       "factor_b_safety": {
@@ -2085,9 +2038,9 @@
           "reserve/fdv>=0.05": true
         }
       },
-      "verdict": "SCOUT",
-      "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:27Z"
+      "verdict": "WATCH",
+      "reason": "only one factor passes",
+      "checked_at": "2026-12-11T05:16:24Z"
     },
     {
       "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
@@ -2096,20 +2049,20 @@
       "base_mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-12-09T12:10:13Z",
-      "pool_age_hours": 35.09,
-      "price_usd": 0.0013247051581429874,
-      "price_change_h24_pct": 68.022,
-      "fdv_usd": 1270334.62864547,
-      "reserve_usd": 90938.4931,
-      "volume_h24_usd": 3369315.5048479,
+      "pool_age_hours": 41.1,
+      "price_usd": 0.0014512866886982612,
+      "price_change_h24_pct": 25.448,
+      "fdv_usd": 1389675.91583722,
+      "reserve_usd": 95953.7338,
+      "volume_h24_usd": 3169499.78671005,
       "txns_h24": {
-        "buys": 28908,
-        "sells": 24099,
-        "buyers": 7604,
-        "sellers": 7090,
-        "unique_traders": 10432
+        "buys": 25344,
+        "sells": 20939,
+        "buyers": 6792,
+        "sellers": 6147,
+        "unique_traders": 9333
       },
-      "reserve_to_fdv": 0.0716,
+      "reserve_to_fdv": 0.069,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2134,7 +2087,7 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:26Z"
+      "checked_at": "2026-12-11T05:16:22Z"
     },
     {
       "pool_address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
@@ -2143,20 +2096,20 @@
       "base_mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-12-09T05:45:26Z",
-      "pool_age_hours": 41.5,
-      "price_usd": 0.00013622129706791517,
-      "price_change_h24_pct": 9.982,
-      "fdv_usd": 129440.351300953,
-      "reserve_usd": 25822.463,
-      "volume_h24_usd": 272261.766011667,
+      "pool_age_hours": 47.52,
+      "price_usd": 0.00010769555349790564,
+      "price_change_h24_pct": 12.489,
+      "fdv_usd": 102334.587679014,
+      "reserve_usd": 22128.1357,
+      "volume_h24_usd": 211913.642590914,
       "txns_h24": {
-        "buys": 3215,
-        "sells": 2819,
-        "buyers": 1076,
-        "sellers": 1157,
-        "unique_traders": 1478
+        "buys": 2647,
+        "sells": 2303,
+        "buyers": 939,
+        "sellers": 932,
+        "unique_traders": 1261
       },
-      "reserve_to_fdv": 0.1995,
+      "reserve_to_fdv": 0.2162,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2181,7 +2134,54 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:39Z"
+      "checked_at": "2026-12-11T05:16:56Z"
+    },
+    {
+      "pool_address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "pool_name": "Poppy / SOL",
+      "dex": "pumpswap",
+      "base_mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "quote_mint": "So11111111111111111111111111111111111111112",
+      "pool_created_at": "2026-12-07T15:25:48Z",
+      "pool_age_hours": 85.85,
+      "price_usd": 0.00035874524809665465,
+      "price_change_h24_pct": 128.74,
+      "fdv_usd": 345423.69500398,
+      "reserve_usd": 47893.2012,
+      "volume_h24_usd": 931303.703476227,
+      "txns_h24": {
+        "buys": 11337,
+        "sells": 8101,
+        "buyers": 2556,
+        "sellers": 2426,
+        "unique_traders": 3241
+      },
+      "reserve_to_fdv": 0.1387,
+      "mint_authority": null,
+      "freeze_authority": null,
+      "safety_verified_onchain": true,
+      "factor_a_traction": {
+        "pass": true,
+        "checks": {
+          "reserve_usd>=5000": true,
+          "volume_h24>=1000": true,
+          "traders_h24>=20": true,
+          "chg_h24>=-30%": true
+        }
+      },
+      "factor_b_safety": {
+        "pass": true,
+        "checks": {
+          "mint_authority_revoked": true,
+          "freeze_authority_revoked": true,
+          "pool_age>=1h": true,
+          "fdv<=50M": true,
+          "reserve/fdv>=0.05": true
+        }
+      },
+      "verdict": "SCOUT",
+      "reason": "traction and safety both pass",
+      "checked_at": "2026-12-11T05:16:51Z"
     },
     {
       "pool_address": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
@@ -2190,20 +2190,20 @@
       "base_mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-12-01T14:40:19Z",
-      "pool_age_hours": 224.59,
-      "price_usd": 0.0005883740781673498,
-      "price_change_h24_pct": 46.534,
-      "fdv_usd": 567925.619078391,
-      "reserve_usd": 49235.9133,
-      "volume_h24_usd": 72504.9245932251,
+      "pool_age_hours": 230.6,
+      "price_usd": 0.0004525799323403082,
+      "price_change_h24_pct": 16.406,
+      "fdv_usd": 436796.8130312,
+      "reserve_usd": 42845.4391,
+      "volume_h24_usd": 79855.067896859,
       "txns_h24": {
-        "buys": 32590,
-        "sells": 31772,
-        "buyers": 32476,
-        "sellers": 31293,
-        "unique_traders": 33134
+        "buys": 35337,
+        "sells": 34699,
+        "buyers": 35175,
+        "sellers": 34035,
+        "unique_traders": 35899
       },
-      "reserve_to_fdv": 0.0867,
+      "reserve_to_fdv": 0.0981,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2228,7 +2228,7 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:38Z"
+      "checked_at": "2026-12-11T05:16:27Z"
     },
     {
       "pool_address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
@@ -2237,20 +2237,20 @@
       "base_mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-11-20T20:35:34Z",
-      "pool_age_hours": 482.67,
-      "price_usd": 0.0049849238398756305,
-      "price_change_h24_pct": 63.681,
-      "fdv_usd": 4390200.97622376,
-      "reserve_usd": 185218.2152,
-      "volume_h24_usd": 872928.857627364,
+      "pool_age_hours": 488.68,
+      "price_usd": 0.006059520219887371,
+      "price_change_h24_pct": 66.023,
+      "fdv_usd": 5329062.39052837,
+      "reserve_usd": 214296.6891,
+      "volume_h24_usd": 971455.070022985,
       "txns_h24": {
-        "buys": 4050,
-        "sells": 3288,
-        "buyers": 1446,
-        "sellers": 1371,
-        "unique_traders": 1959
+        "buys": 4408,
+        "sells": 3716,
+        "buyers": 1597,
+        "sellers": 1566,
+        "unique_traders": 2182
       },
-      "reserve_to_fdv": 0.0422,
+      "reserve_to_fdv": 0.0402,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2275,7 +2275,7 @@
       },
       "verdict": "WATCH",
       "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:15:47Z"
+      "checked_at": "2026-12-11T05:16:34Z"
     },
     {
       "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
@@ -2284,20 +2284,20 @@
       "base_mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-10-25T16:43:15Z",
-      "pool_age_hours": 1110.54,
-      "price_usd": 0.0024440681713982343,
-      "price_change_h24_pct": -10.598,
-      "fdv_usd": 2299361.38672859,
-      "reserve_usd": 187141.5803,
-      "volume_h24_usd": 211166.164926278,
+      "pool_age_hours": 1116.57,
+      "price_usd": 0.002625360775689569,
+      "price_change_h24_pct": 7.238,
+      "fdv_usd": 2468837.07258826,
+      "reserve_usd": 193483.3675,
+      "volume_h24_usd": 189583.210448426,
       "txns_h24": {
-        "buys": 1889,
-        "sells": 1055,
-        "buyers": 612,
-        "sellers": 538,
-        "unique_traders": 928
+        "buys": 1767,
+        "sells": 898,
+        "buyers": 555,
+        "sellers": 489,
+        "unique_traders": 866
       },
-      "reserve_to_fdv": 0.0814,
+      "reserve_to_fdv": 0.0784,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2322,7 +2322,7 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:46Z"
+      "checked_at": "2026-12-11T05:17:29Z"
     },
     {
       "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
@@ -2331,20 +2331,20 @@
       "base_mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-10-07T01:44:30Z",
-      "pool_age_hours": 1557.52,
-      "price_usd": 0.012522940314226216,
-      "price_change_h24_pct": -8.255,
-      "fdv_usd": 11849347.7513204,
-      "reserve_usd": 513494.0217,
-      "volume_h24_usd": 853696.493255306,
+      "pool_age_hours": 1563.53,
+      "price_usd": 0.011227972010357702,
+      "price_change_h24_pct": -15.327,
+      "fdv_usd": 10597357.7088183,
+      "reserve_usd": 484256.2554,
+      "volume_h24_usd": 797861.293530529,
       "txns_h24": {
-        "buys": 3720,
-        "sells": 3856,
-        "buyers": 1162,
-        "sellers": 1416,
-        "unique_traders": 2005
+        "buys": 3716,
+        "sells": 3483,
+        "buyers": 1125,
+        "sellers": 1300,
+        "unique_traders": 1877
       },
-      "reserve_to_fdv": 0.0433,
+      "reserve_to_fdv": 0.0457,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2369,7 +2369,7 @@
       },
       "verdict": "WATCH",
       "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:15:31Z"
+      "checked_at": "2026-12-11T05:16:36Z"
     },
     {
       "pool_address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
@@ -2378,20 +2378,20 @@
       "base_mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-09-29T20:03:28Z",
-      "pool_age_hours": 1731.2,
-      "price_usd": 0.0014416256720508958,
-      "price_change_h24_pct": 27.127,
-      "fdv_usd": 1332075.38104871,
-      "reserve_usd": 92161.0108,
-      "volume_h24_usd": 519179.473083707,
+      "pool_age_hours": 1737.22,
+      "price_usd": 0.0015062747459290292,
+      "price_change_h24_pct": -18.872,
+      "fdv_usd": 1391811.72006903,
+      "reserve_usd": 91001.8119,
+      "volume_h24_usd": 356998.989612667,
       "txns_h24": {
-        "buys": 3308,
-        "sells": 4669,
-        "buyers": 1239,
-        "sellers": 1167,
-        "unique_traders": 1606
+        "buys": 3243,
+        "sells": 6208,
+        "buyers": 1197,
+        "sellers": 1172,
+        "unique_traders": 1567
       },
-      "reserve_to_fdv": 0.0692,
+      "reserve_to_fdv": 0.0654,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2416,7 +2416,7 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:34Z"
+      "checked_at": "2026-12-11T05:16:33Z"
     },
     {
       "pool_address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
@@ -2425,20 +2425,20 @@
       "base_mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
       "quote_mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "pool_created_at": "2026-09-21T15:45:01Z",
-      "pool_age_hours": 1927.51,
-      "price_usd": 0.014182266008170769,
-      "price_change_h24_pct": -20.198,
-      "fdv_usd": 14093538.9773873,
-      "reserve_usd": 441704.2671,
-      "volume_h24_usd": 227269.240671928,
+      "pool_age_hours": 1933.53,
+      "price_usd": 0.013056981183938833,
+      "price_change_h24_pct": -21.459,
+      "fdv_usd": 12975228.33833,
+      "reserve_usd": 422511.8852,
+      "volume_h24_usd": 157729.325651036,
       "txns_h24": {
-        "buys": 570,
-        "sells": 458,
-        "buyers": 242,
-        "sellers": 137,
-        "unique_traders": 355
+        "buys": 271,
+        "sells": 329,
+        "buyers": 154,
+        "sellers": 141,
+        "unique_traders": 278
       },
-      "reserve_to_fdv": 0.0313,
+      "reserve_to_fdv": 0.0326,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2463,7 +2463,7 @@
       },
       "verdict": "WATCH",
       "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:15:37Z"
+      "checked_at": "2026-12-11T05:17:07Z"
     },
     {
       "pool_address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
@@ -2472,20 +2472,20 @@
       "base_mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-08-05T03:58:13Z",
-      "pool_age_hours": 3067.29,
-      "price_usd": 0.05795167080247899,
-      "price_change_h24_pct": -10.135,
-      "fdv_usd": 43930339.8052206,
-      "reserve_usd": 1007892.9588,
-      "volume_h24_usd": 1284549.89351853,
+      "pool_age_hours": 3073.31,
+      "price_usd": 0.05666729975541277,
+      "price_change_h24_pct": -11.609,
+      "fdv_usd": 42949975.1867777,
+      "reserve_usd": 986034.2384,
+      "volume_h24_usd": 1047266.61000755,
       "txns_h24": {
-        "buys": 5154,
-        "sells": 5327,
-        "buyers": 1997,
-        "sellers": 2173,
-        "unique_traders": 2458
+        "buys": 5263,
+        "sells": 4839,
+        "buyers": 2128,
+        "sellers": 2107,
+        "unique_traders": 2478
       },
-      "reserve_to_fdv": 0.0229,
+      "reserve_to_fdv": 0.023,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2510,7 +2510,7 @@
       },
       "verdict": "WATCH",
       "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:15:29Z"
+      "checked_at": "2026-12-11T05:16:53Z"
     },
     {
       "pool_address": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
@@ -2519,20 +2519,20 @@
       "base_mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
       "quote_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "pool_created_at": "2026-05-01T00:07:21Z",
-      "pool_age_hours": 5375.14,
-      "price_usd": 0.9976262872468482,
-      "price_change_h24_pct": -0.354,
-      "fdv_usd": 137170203.817774,
-      "reserve_usd": 2673195.221,
-      "volume_h24_usd": 4181651.26005164,
+      "pool_age_hours": 5381.16,
+      "price_usd": 1.0026372349411856,
+      "price_change_h24_pct": -0.128,
+      "fdv_usd": 137900112.619851,
+      "reserve_usd": 2674311.3035,
+      "volume_h24_usd": 3889946.22401197,
       "txns_h24": {
-        "buys": 15583,
-        "sells": 20932,
-        "buyers": 8272,
-        "sellers": 9433,
-        "unique_traders": 15491
+        "buys": 15147,
+        "sells": 20263,
+        "buyers": 8021,
+        "sellers": 9157,
+        "unique_traders": 15022
       },
-      "reserve_to_fdv": 0.0195,
+      "reserve_to_fdv": 0.0194,
       "mint_authority": "HJT2TXrhbWta2ax7V86vcnmX7ZmAVzua4v2yrGwchXB7",
       "freeze_authority": "DtE4jDNfrKXmPs3ghBbdtZpP5CmYA5vaVDkZyZzgbr5f",
       "safety_verified_onchain": true,
@@ -2557,7 +2557,7 @@
       },
       "verdict": "PASS",
       "reason": "mint authority still live",
-      "checked_at": "2026-12-10T23:15:35Z"
+      "checked_at": "2026-12-11T05:16:54Z"
     },
     {
       "pool_address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
@@ -2566,20 +2566,20 @@
       "base_mint": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-05-01T00:03:14Z",
-      "pool_age_hours": 5375.21,
-      "price_usd": 0.07803184886135531,
-      "price_change_h24_pct": -3.827,
-      "fdv_usd": 77959806.6180694,
-      "reserve_usd": 2203334.1793,
-      "volume_h24_usd": 376909.514270709,
+      "pool_age_hours": 5381.23,
+      "price_usd": 0.07710713516125499,
+      "price_change_h24_pct": -6.289,
+      "fdv_usd": 77048622.285925,
+      "reserve_usd": 2195957.9744,
+      "volume_h24_usd": 339207.212487966,
       "txns_h24": {
-        "buys": 1335,
-        "sells": 1458,
-        "buyers": 86,
-        "sellers": 178,
-        "unique_traders": 231
+        "buys": 1081,
+        "sells": 1167,
+        "buyers": 88,
+        "sellers": 154,
+        "unique_traders": 208
       },
-      "reserve_to_fdv": 0.0283,
+      "reserve_to_fdv": 0.0285,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2604,7 +2604,7 @@
       },
       "verdict": "WATCH",
       "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:15:42Z"
+      "checked_at": "2026-12-11T05:17:13Z"
     },
     {
       "pool_address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
@@ -2613,20 +2613,20 @@
       "base_mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-05-01T00:00:04Z",
-      "pool_age_hours": 5375.26,
-      "price_usd": 1447.6412613304635,
-      "price_change_h24_pct": -4.011,
-      "fdv_usd": 71712252.0042931,
-      "reserve_usd": 3488753.9947,
-      "volume_h24_usd": 6647207.5948396,
+      "pool_age_hours": 5381.28,
+      "price_usd": 1452.3846222759496,
+      "price_change_h24_pct": -2.143,
+      "fdv_usd": 71981142.2133842,
+      "reserve_usd": 3510902.4557,
+      "volume_h24_usd": 5897027.10938976,
       "txns_h24": {
-        "buys": 10357,
-        "sells": 8742,
-        "buyers": 2345,
-        "sellers": 2281,
-        "unique_traders": 3593
+        "buys": 8805,
+        "sells": 8092,
+        "buyers": 1812,
+        "sellers": 2080,
+        "unique_traders": 3143
       },
-      "reserve_to_fdv": 0.0486,
+      "reserve_to_fdv": 0.0488,
       "mint_authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2651,7 +2651,7 @@
       },
       "verdict": "PASS",
       "reason": "mint authority still live",
-      "checked_at": "2026-12-10T23:15:41Z"
+      "checked_at": "2026-12-11T05:17:06Z"
     },
     {
       "pool_address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
@@ -2660,20 +2660,20 @@
       "base_mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-02-24T08:43:46Z",
-      "pool_age_hours": 6950.53,
-      "price_usd": 0.0019755978265951174,
-      "price_change_h24_pct": -27.653,
-      "fdv_usd": 1975330.36627926,
-      "reserve_usd": 252663.8373,
-      "volume_h24_usd": 451860.267202888,
+      "pool_age_hours": 6956.55,
+      "price_usd": 0.0021571866196110523,
+      "price_change_h24_pct": -8.461,
+      "fdv_usd": 2156893.87788664,
+      "reserve_usd": 260086.6446,
+      "volume_h24_usd": 245721.550784441,
       "txns_h24": {
-        "buys": 3174,
-        "sells": 2633,
-        "buyers": 1195,
-        "sellers": 1253,
-        "unique_traders": 1793
+        "buys": 1782,
+        "sells": 1552,
+        "buyers": 725,
+        "sellers": 824,
+        "unique_traders": 1162
       },
-      "reserve_to_fdv": 0.1279,
+      "reserve_to_fdv": 0.1206,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2698,7 +2698,7 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:28Z"
+      "checked_at": "2026-12-11T05:16:58Z"
     },
     {
       "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
@@ -2707,20 +2707,20 @@
       "base_mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2026-02-05T09:01:05Z",
-      "pool_age_hours": 7406.24,
-      "price_usd": 0.0004810836751129209,
-      "price_change_h24_pct": 55.294,
-      "fdv_usd": 480941.135624933,
-      "reserve_usd": 140679.2731,
-      "volume_h24_usd": 315763.33055019,
+      "pool_age_hours": 7412.26,
+      "price_usd": 0.0005009638919174264,
+      "price_change_h24_pct": 47.794,
+      "fdv_usd": 500815.462022614,
+      "reserve_usd": 143945.1286,
+      "volume_h24_usd": 320632.82001635,
       "txns_h24": {
-        "buys": 2272,
-        "sells": 2288,
-        "buyers": 965,
-        "sellers": 985,
-        "unique_traders": 1280
+        "buys": 2336,
+        "sells": 2308,
+        "buyers": 989,
+        "sellers": 974,
+        "unique_traders": 1283
       },
-      "reserve_to_fdv": 0.2925,
+      "reserve_to_fdv": 0.2874,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2745,7 +2745,7 @@
       },
       "verdict": "SCOUT",
       "reason": "traction and safety both pass",
-      "checked_at": "2026-12-10T23:15:33Z"
+      "checked_at": "2026-12-11T05:16:38Z"
     },
     {
       "pool_address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
@@ -2754,20 +2754,20 @@
       "base_mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
       "quote_mint": "So11111111111111111111111111111111111111112",
       "pool_created_at": "2024-10-18T06:09:47Z",
-      "pool_age_hours": 18809.1,
-      "price_usd": 0.05702584902981008,
-      "price_change_h24_pct": -0.214,
-      "fdv_usd": 57020913.3022158,
-      "reserve_usd": 3550673.4083,
-      "volume_h24_usd": 381737.408710402,
+      "pool_age_hours": 18815.13,
+      "price_usd": 0.05617670728221714,
+      "price_change_h24_pct": -4.96,
+      "fdv_usd": 56171844.9082123,
+      "reserve_usd": 3528513.9136,
+      "volume_h24_usd": 294731.501827675,
       "txns_h24": {
-        "buys": 888,
-        "sells": 745,
-        "buyers": 115,
-        "sellers": 160,
-        "unique_traders": 224
+        "buys": 610,
+        "sells": 676,
+        "buyers": 78,
+        "sellers": 129,
+        "unique_traders": 181
       },
-      "reserve_to_fdv": 0.0623,
+      "reserve_to_fdv": 0.0628,
       "mint_authority": null,
       "freeze_authority": null,
       "safety_verified_onchain": true,
@@ -2792,54 +2792,7 @@
       },
       "verdict": "WATCH",
       "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:15:48Z"
-    },
-    {
-      "pool_address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
-      "pool_name": "$WIF / SOL",
-      "dex": "raydium",
-      "base_mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-      "quote_mint": "So11111111111111111111111111111111111111112",
-      "pool_created_at": "2023-11-20T20:10:04Z",
-      "pool_age_hours": 26787.09,
-      "price_usd": 0.1155889999508058,
-      "price_change_h24_pct": 0.904,
-      "fdv_usd": 115454480.650074,
-      "reserve_usd": 3278186.6305,
-      "volume_h24_usd": 367880.47643439,
-      "txns_h24": {
-        "buys": 1480,
-        "sells": 1047,
-        "buyers": 47,
-        "sellers": 64,
-        "unique_traders": 95
-      },
-      "reserve_to_fdv": 0.0284,
-      "mint_authority": null,
-      "freeze_authority": null,
-      "safety_verified_onchain": true,
-      "factor_a_traction": {
-        "pass": true,
-        "checks": {
-          "reserve_usd>=5000": true,
-          "volume_h24>=1000": true,
-          "traders_h24>=20": true,
-          "chg_h24>=-30%": true
-        }
-      },
-      "factor_b_safety": {
-        "pass": false,
-        "checks": {
-          "mint_authority_revoked": true,
-          "freeze_authority_revoked": true,
-          "pool_age>=1h": true,
-          "fdv<=50M": false,
-          "reserve/fdv>=0.05": false
-        }
-      },
-      "verdict": "WATCH",
-      "reason": "only one factor passes",
-      "checked_at": "2026-12-10T23:15:44Z"
+      "checked_at": "2026-12-11T05:17:30Z"
     }
   ]
 }
