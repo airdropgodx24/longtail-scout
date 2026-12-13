@@ -1,21 +1,51 @@
 {
-  "generated_at": "2026-12-13T16:16:28Z",
-  "previous_scan_pools": 51,
+  "generated_at": "2026-12-13T19:15:29Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "scout_dropped",
-      "pool": "CALYPSO / ANT",
-      "pool_address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+      "pool": "Krillion / SOL",
+      "pool_address": "2rMnUMMGYj6FH8mSgMYsN4v59mWNaponiFB6ePQfhRFU",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "FAUCAT / SOL",
+      "pool_address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "Punch / SOL",
-      "pool_address": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-      "price_usd": 0.0007922371944001882,
-      "risk_score": 89,
+      "pool": "ADAM / WBTC",
+      "pool_address": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
+      "price_usd": 0.00015854533901967223,
+      "risk_score": 96,
       "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "BEAT / SOL",
+      "pool_address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "XMAS / AMZNx",
+      "pool_address": "CmNhLREBrAe4h5AjXqmq9uYgX4nAcoGwiwA9GSdLpuL6",
+      "price_usd": 0.000855431311999484,
+      "risk_score": 80,
+      "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "Punch / SOL",
+      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "price_usd": 0.0034116011743881764,
+      "risk_score": 85,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
