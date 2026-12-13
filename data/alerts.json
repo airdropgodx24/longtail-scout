@@ -1,50 +1,13 @@
 {
-  "generated_at": "2026-12-13T19:15:29Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-13T22:16:22Z",
+  "previous_scan_pools": 59,
   "alerts": [
     {
-      "type": "scout_dropped",
-      "pool": "Krillion / SOL",
-      "pool_address": "2rMnUMMGYj6FH8mSgMYsN4v59mWNaponiFB6ePQfhRFU",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "FAUCAT / SOL",
-      "pool_address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
       "type": "new_scout",
-      "pool": "ADAM / WBTC",
-      "pool_address": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
-      "price_usd": 0.00015854533901967223,
-      "risk_score": 96,
-      "paper_eligible": true
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "BEAT / SOL",
-      "pool_address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "XMAS / AMZNx",
-      "pool_address": "CmNhLREBrAe4h5AjXqmq9uYgX4nAcoGwiwA9GSdLpuL6",
-      "price_usd": 0.000855431311999484,
-      "risk_score": 80,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "Punch / SOL",
-      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-      "price_usd": 0.0034116011743881764,
-      "risk_score": 85,
+      "pool": "snowball / SOL",
+      "pool_address": "4KfHWqcSJWsrTq19FLzFYm3cGN4oASAj7ZCiUoFx16KS",
+      "price_usd": 0.0007551578552149695,
+      "risk_score": 30,
       "paper_eligible": false
     }
   ],
