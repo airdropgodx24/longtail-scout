@@ -5,6 +5,7 @@ Reads data/ledger.json and data/calibration.json (written by the agent runs)
 and writes docs/index.html. No API keys, no live fetches: the page is a
 static snapshot of the last run, rebuilt every time the agent runs.
 """
+import csv
 import html
 import json
 import os
@@ -47,6 +48,66 @@ def esc(s):
     return html.escape(str(s)) if s is not None else ""
 
 
+def trader_html(r):
+    t = r.get("trader")
+    if not t:
+        return ""
+    h = t.get("holders") or {}
+    risk = t.get("risk") or {}
+    plan = t.get("paper_plan") or {}
+    lp = t.get("lp") or {}
+    dev = t.get("developer") or {}
+    def pct(v): return f"{v:.1f}%" if isinstance(v, (int, float)) else "unverified"
+    rows = ""
+    for w in ("m5", "m15", "h1", "h6", "h24"):
+        f = (t.get("flow") or {}).get(w) or {}
+        rows += (f"<tr><td>{w}</td><td>{fmt_pct(f.get('price_change_pct'))}</td>"
+                 f"<td>{fmt_usd(f.get('volume_usd'))}</td>"
+                 f"<td>{f.get('buys') if f.get('buys') is not None else '—'} / "
+                 f"{f.get('sells') if f.get('sells') is not None else '—'}</td>"
+                 f"<td>{pct(f.get('buy_share_pct'))}</td></tr>")
+    tops = "".join(
+        f"<li>#{x.get('rank')} {esc((x.get('address') or '')[:10])}… "
+        f"{pct(x.get('percentage'))}{' · ' + esc(x['label']) if x.get('label') else ''}</li>"
+        for x in (h.get("top") or []))
+    ded = "".join(f"<li>{esc(x)}</li>" for x in risk.get("deductions", [])) or "<li>none</li>"
+    checks = "".join(f"<li>{'✓' if ok else '✗'} {esc(k)}</li>"
+                     for k, ok in (plan.get("entry_checks") or {}).items())
+    slip = plan.get("est_slippage_pct") or {}
+    return f"""
+    <div class="trader">
+      <p class="r-safety"><strong>Risk score {risk.get('score')}/100 — {esc(risk.get('grade'))}</strong>
+      · LP: {esc(lp.get('status'))} · GT {f"{t['gt_score']:.0f}" if t.get('gt_score') is not None else '—'}
+      · honeypot: {esc(t.get('is_honeypot') or 'unverified')}</p>
+      <div class="r-grid">
+        <div><span class="k">Holders</span><br><strong>{h.get('count') if h.get('count') is not None else 'unverified'}</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>{pct(h.get('top10_non_lp_pct'))}</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>{pct(h.get('largest_non_lp_pct'))}</strong></div>
+        <div><span class="k">Developer</span><br><strong>{pct(dev.get('holding_pct'))}</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>{t.get('volume_to_liquidity_24h') if t.get('volume_to_liquidity_24h') is not None else '—'}x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>{t.get('volume_velocity') if t.get('volume_velocity') is not None else '—'}x</strong></div>
+      </div>
+      <p class="r-safety"><strong>Paper plan:</strong> {'eligible' if plan.get('paper_eligible') else 'not eligible'}
+      · size ${plan.get('paper_size_usd')} ({esc(plan.get('size_rule'))})
+      · est. slippage $100 {slip.get('$100')}% / $500 {slip.get('$500')}%<br>
+      Invalidation: {esc(plan.get('invalidation'))}. Scale out: {esc(plan.get('scale_out'))}.
+      Time stop: {esc(plan.get('time_stop'))}. Simulation only — no trade placed.</p>
+      <details><summary>Trader memo — flow, holders, risk deductions</summary>
+        <div class="r-detail">
+        <div class="table-wrap"><table class="pass">
+        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
+        {rows}</table></div>
+        <p><strong>LP:</strong> {esc(lp.get('detail'))}
+        · creator onchain {esc((t.get('creator_onchain') or 'unverified')[:12])}
+        · developer {esc((dev.get('address') or 'unverified')[:12])}</p>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul>{tops or '<li>unverified</li>'}</ul>
+        <p><strong>Risk deductions</strong></p><ul>{ded}</ul>
+        <p><strong>Paper entry checks</strong></p><ul>{checks}</ul>
+        </div>
+      </details>
+    </div>"""
+
+
 def receipt_card(r):
     badge = {"SCOUT": "fired", "WATCH": "watch", "PASS": "pass"}[r["verdict"]]
     pool_url = f"https://www.geckoterminal.com/solana/pools/{r['pool_address']}"
@@ -81,6 +142,7 @@ def receipt_card(r):
     </div>
     <p class="r-safety"><strong>Safety:</strong> {esc(safety)}
     · reserve/FDV {r['reserve_to_fdv'] if r['reserve_to_fdv'] is not None else '—'}</p>
+    {trader_html(r)}
     <details><summary>Factor checks</summary>
       <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul>{a_list}</ul>
       <p><strong>Factor B — safety</strong></p><ul>{b_list}</ul></div>
@@ -111,6 +173,33 @@ def main():
             "make a long-tail token safe to hold. Raw file: settlement.json.")
     else:
         settlement_note = "No SCOUTs settled yet."
+
+    # Paper portfolio: $100 into every settled SCOUT, held to settlement.
+    # Stops are NOT back-simulated: only entry and settlement prices were
+    # recorded, so pretending to know the path between them would be fiction.
+    paper_rows = [{"pool": x["pool_name"], "pool_address": x["pool_address"],
+                   "scouted_at": x["scouted_at"], "return_pct": x["return_pct"],
+                   "paper_in_usd": 100,
+                   "paper_out_usd": round(100 * (1 + x["return_pct"] / 100), 2)}
+                  for x in settled]
+    invested = 100 * len(paper_rows)
+    value = round(sum(x["paper_out_usd"] for x in paper_rows), 2)
+    pending = [x for x in st.get("tracked", []) if x.get("status") == "pending"]
+    paper = {"rule": "$100 paper into every SCOUT, held to 24h+ settlement; "
+                     "no stops back-simulated (path between prices unknown); "
+                     "fees, slippage and MEV excluded, so real results would be worse",
+             "settled_positions": len(paper_rows), "invested_usd": invested,
+             "value_usd": value,
+             "pnl_usd": round(value - invested, 2) if invested else 0,
+             "pnl_pct": round(100 * (value - invested) / invested, 2) if invested else None,
+             "open_tracked": len(pending), "positions": paper_rows}
+    paper_note = (f"$100 paper into every settled SCOUT: {len(paper_rows)} positions, "
+                  f"${invested:,} in, ${value:,.2f} out ({paper['pnl_pct']:+.1f}%), "
+                  f"{len(pending)} still tracked. Fees, slippage and MEV excluded, "
+                  "so real trading would be worse. Stops are not back-simulated: "
+                  "only entry and settlement prices were recorded. This is the "
+                  "honest base rate the trader memo has to beat, not a sales pitch."
+                  if invested else "No settled paper positions yet.")
 
     recs = led["receipts_list"]
     counts = led["counts"]
@@ -241,6 +330,14 @@ def main():
     <p>{esc(settlement_note)}</p>
   </div>
   <div class="panel">
+    <h2>Paper portfolio — $100 per SCOUT</h2>
+    <p>{esc(paper_note)}</p>
+  </div>
+  <div class="panel">
+    <h2>Trader memo, every SCOUT and WATCH</h2>
+    <p>Holder count and top-10 concentration with LP excluded, developer holding, GT and honeypot flags from CoinGecko; LP burn read from the Solana pool account and LP mint supply where the layout is known, unverified where it is not; 5m to 24h buy/sell flow, volume velocity, slippage estimates, a 0-100 risk score with every deduction named, and paper entry, invalidation, scale-out and time-stop rules. Exports: <a href="scouts.csv">scouts.csv</a>, <a href="alerts.json">alerts.json</a>, <a href="paper.json">paper.json</a>. A memo is not a prediction and nothing here promises profit.</p>
+  </div>
+  <div class="panel">
     <h2>Published discipline</h2>
     <p>{led['universe_pools']} pools scanned, {len(recs)} scored with receipts, {counts['SCOUT']} scouted. One factor alone never scouts. A token in freefall (down more than 30% in 24h) can only reach the watchlist, never a scout.</p>
   </div>
@@ -284,7 +381,29 @@ def main():
     os.makedirs(DOCS, exist_ok=True)
     with open(os.path.join(DOCS, "index.html"), "w") as f:
         f.write(html_doc)
-    for name in ("ledger.json", "calibration.json", "settlement.json"):
+    with open(os.path.join(DOCS, "paper.json"), "w") as f:
+        json.dump(paper, f, indent=2)
+    with open(os.path.join(DOCS, "scouts.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["verdict", "pool", "pool_address", "mint", "price_usd",
+                    "liquidity_usd", "volume_h24_usd", "holders",
+                    "top10_non_lp_pct", "developer_pct", "lp_status",
+                    "risk_score", "paper_eligible", "paper_size_usd"])
+        for r in scouts + watches:
+            t = r.get("trader") or {}
+            h = t.get("holders") or {}
+            w.writerow([r["verdict"], r["pool_name"], r["pool_address"],
+                        r.get("base_mint"), r["price_usd"], r["reserve_usd"],
+                        r["volume_h24_usd"], h.get("count"),
+                        h.get("top10_non_lp_pct"),
+                        (t.get("developer") or {}).get("holding_pct"),
+                        (t.get("lp") or {}).get("status"),
+                        (t.get("risk") or {}).get("score"),
+                        (t.get("paper_plan") or {}).get("paper_eligible"),
+                        (t.get("paper_plan") or {}).get("paper_size_usd")])
+    for name in ("ledger.json", "calibration.json", "settlement.json", "alerts.json"):
+        if not os.path.exists(os.path.join(DATA, name)):
+            continue
         with open(os.path.join(DATA, name)) as f:
             data = json.load(f)
         with open(os.path.join(DOCS, name), "w") as f:

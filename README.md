@@ -45,6 +45,43 @@ FDV, trader count, pool age, the mint/freeze authority result, and both
 factor checklists, with the pool linked on GeckoTerminal and the token on
 Solscan.
 
+## The trader memo (added 13 December 2026)
+
+A shortlist alone leaves a trader to redo the due diligence by hand, so every
+SCOUT and WATCH now carries a full memo (`agent/trader.py`):
+
+- **Holders:** count and distribution from CoinGecko Token Info, plus the ten
+  largest holders with LP labels from `top_holders` — concentration is
+  measured with liquidity pools **excluded**, so a big LP cannot flatter it.
+- **Developer and creator:** developer address and holding % from CoinGecko,
+  and the pool creator decoded from the Solana pool account itself.
+- **LP burn/lock, verified or labelled:** PumpSwap pool accounts are decoded
+  (layout trusted only when the mints inside match the pool) and the LP mint
+  supply is read from mainnet — supply 0 on a live pool means LP burned,
+  read from chain, not assumed. Bonding curves have no LP token yet and say
+  so. Raydium, Meteora and anything else: **unverified**, never guessed.
+- **Flow:** 5m/15m/1h/6h/24h price, volume, buys, sells and buy share,
+  volume-to-liquidity and volume velocity (1h volume annualised against 24h).
+- **Risk score 0-100** with every deduction named on the card — concentration,
+  developer holding, holder count, liquidity, LP state, sell-heavy flow,
+  chase risk, honeypot flag, GT score, pool age. No black box.
+- **Paper plan:** entry checks, size capped at min($100, 0.5% of liquidity),
+  constant-product slippage estimates for $100/$500, invalidation (-25%, or
+  liquidity -30%, or 1h buy share under 40%), scale-out at +50%/+100%, 24h
+  time stop. Simulation rules only; no trade is placed.
+- **Paper portfolio:** $100 into every settled SCOUT, held to settlement —
+  28 positions, $2,800 in, $1,911.34 out (-31.7%) at the 13 December run,
+  fees/slippage/MEV excluded so real trading would be worse. Stops are not
+  back-simulated, because only entry and settlement prices were recorded and
+  inventing the path between them would be fiction.
+- **Alerts and exports:** `alerts.json` diffs each scan against the previous
+  one (new SCOUTs, dropped SCOUTs), `scouts.csv` and `paper.json` are
+  published beside the dashboard for a trader's own tools.
+
+The memo does not change the SCOUT rules and does not claim an edge. It makes
+the risk visible before anyone touches a pool, and the losing paper portfolio
+stays on the front page as the base rate to beat. Nothing here promises profit.
+
 ## Calibration scoreboard
 
 The dashboard publishes two honest measurements:
@@ -59,7 +96,8 @@ The dashboard publishes two honest measurements:
   scouted pools are registered with their entry price and re-priced from
   CoinGecko at least 24 hours later. As of 11 December 2026: 28 tracked,
   **22 settled, 6 positive / 16 negative, median -21.77%**, mean -25.2%,
-  best +49.76%, and 3 fell 99% or more. Re-checks run daily, so actual
+  best +49.76%, and 3 fell 99% or more. By 13 December: 28 settled,
+  6 positive, median -24.66%, 4 fell 99% or more. Re-checks run daily, so actual
   windows were 24.8 to 48.7 hours, not exactly 24h. `data/ledger.json`
   holds only the latest scan, so a SCOUT that vanishes between scans before
   a re-check sees it is never registered; git history and the settlement
@@ -106,6 +144,14 @@ on comes from it:
   for receipts.
 - `GET /onchain/networks/solana/pools/{address}` — re-prices scouted pools
   for settlement.
+- `GET /onchain/networks/solana/tokens/{address}/info` — holder count and
+  distribution, GT score, honeypot flag, developer address and holding.
+- `GET /onchain/networks/solana/tokens/{address}/top_holders` — the ten
+  largest holders with LP labels, for non-LP concentration.
+- The pool payload's 5m-24h transactions and volume windows drive the flow
+  and velocity numbers. Analyst access (500k calls, 500 RPM) leaves the
+  scheduled refresh far inside quota; the binding limit is the public
+  Solana RPC, which the agent backs off on.
 
 Data from CoinGecko API. Prices and pool data are shown with attribution
 wherever they appear on the dashboard.
@@ -121,6 +167,9 @@ Solana onchain data is the safety leg, and it decides verdicts:
   Solscan, so any verdict can be checked against the chain.
 - All scanned pools are Solana DEX pools (quote SOL, USDC, or WBTC pairs on
   Solana DEXes).
+- The pool account itself is decoded where the layout is known and validated
+  against the pool's mints (PumpSwap, pump.fun bonding curve), and the LP
+  mint supply is read with `getTokenSupply` to verify LP burn onchain.
 
 ## Honest limits
 
@@ -135,7 +184,10 @@ Solana onchain data is the safety leg, and it decides verdicts:
   unverified and the verdict is capped at WATCH. The agent never invents a
   holder count, a safety result, or a price.
 - Paper only: the agent publishes what it sees. It places no trades, holds no
-  funds, and asks for no wallet connection.
+  funds, and asks for no wallet connection. Holder labels are CoinGecko's;
+  an unlabelled exchange wallet counts as a normal wallet. LP lock is only
+  ever claimed when the chain proves burn; everything else is unverified.
+  The risk score is a transparent heuristic, not a calibrated probability.
 
 ## Files
 
@@ -143,7 +195,12 @@ Solana onchain data is the safety leg, and it decides verdicts:
 - `agent/calibration.py` — the 7-day lookback measurement.
 - `agent/recheck.py` — forward settlement of scouted pools.
 - `data/settlement.json` — every tracked SCOUT, entry and re-check price.
-- `agent/build_site.py` — renders `docs/index.html` from the data.
+- `agent/trader.py` — the trader memo: holders, developer, LP verification,
+  flow, risk score, paper plan.
+- `tests/test_trader.py` — unit tests (flow, layout validation, LP burn,
+  risk and paper rules). Run: `python3 tests/test_trader.py`.
+- `agent/build_site.py` — renders `docs/index.html` from the data, plus
+  `paper.json`, `scouts.csv` and `alerts.json` exports.
 - `agent/refresh.sh` — one-command rescan + rebuild.
 - `agent/coingecko_api.py` — thin CoinGecko Pro client (env-var key, no logs).
 - `data/ledger.json` — the latest run's receipts. `data/calibration.json` —

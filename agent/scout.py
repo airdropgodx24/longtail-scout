@@ -26,10 +26,13 @@ import json
 import os
 import subprocess
 import time
+import sys
 import urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "agent"))
+import trader  # noqa: E402
 DATA = os.path.join(ROOT, "data")
 # CoinGecko helper resolution: COINGECKO_HELPER env var wins; else the
 # repo-local client (needs COINGECKO_PRO_API_KEY); else the author's
@@ -266,6 +269,12 @@ def main():
         except Exception as e:  # noqa: BLE001 - one bad pool must not kill the run
             print(f"  pool {addr}: scoring error {e}", flush=True)
             continue
+        if verdict in ("SCOUT", "WATCH"):
+            try:
+                trader.enrich(receipt, pool["attributes"], cg_get, rpc_call)
+            except Exception as e:  # noqa: BLE001 - memo must not kill the run
+                print(f"  pool {addr}: trader package error {e}", flush=True)
+                receipt["trader"] = None
         receipts.append(receipt)
         counts[verdict] += 1
         if i % 10 == 0:
@@ -285,6 +294,7 @@ def main():
         "sources": {
             "pools": "CoinGecko Pro API, /onchain/networks/solana/new_pools + trending_pools",
             "safety": "Solana mainnet public RPC, getAccountInfo (jsonParsed)",
+            "trader": "CoinGecko tokens/{mint}/info + top_holders; Solana pool account decode + LP mint supply",
             "attribution": "Data from CoinGecko API",
         },
         "rules": {
@@ -295,6 +305,31 @@ def main():
         },
         "receipts_list": receipts,
     }
+    # Alerts export: what changed since the previous scan on disk.
+    prev = {}
+    try:
+        with open(os.path.join(DATA, "ledger.json")) as f:
+            prev = {r["pool_address"]: r for r in json.load(f)["receipts_list"]}
+    except (OSError, ValueError, KeyError):
+        pass
+    alerts = []
+    for r in receipts:
+        old = prev.get(r["pool_address"])
+        if r["verdict"] == "SCOUT" and (not old or old["verdict"] != "SCOUT"):
+            alerts.append({"type": "new_scout", "pool": r["pool_name"],
+                           "pool_address": r["pool_address"],
+                           "price_usd": r["price_usd"],
+                           "risk_score": ((r.get("trader") or {}).get("risk") or {}).get("score"),
+                           "paper_eligible": ((r.get("trader") or {}).get("paper_plan") or {}).get("paper_eligible")})
+        elif old and old["verdict"] == "SCOUT" and r["verdict"] != "SCOUT":
+            alerts.append({"type": "scout_dropped", "pool": r["pool_name"],
+                           "pool_address": r["pool_address"],
+                           "now": r["verdict"], "reason": r["reason"]})
+    with open(os.path.join(DATA, "alerts.json"), "w") as f:
+        json.dump({"generated_at": finished, "previous_scan_pools": len(prev),
+                   "alerts": alerts,
+                   "note": "Diff against the previous ledger on disk. "
+                           "Paper only, not financial advice."}, f, indent=2)
     path = os.path.join(DATA, "ledger.json")
     with open(path, "w") as f:
         json.dump(ledger, f, indent=2)

@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-13T12:23:07Z",
+  "previous_scan_pools": 59,
+  "alerts": [
+    {
+      "type": "scout_dropped",
+      "pool": "TA / SOL",
+      "pool_address": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "MERKLE / SOL",
+      "pool_address": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "TWO / SOL",
+      "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "price_usd": 0.0012349487320522817,
+      "risk_score": 90,
+      "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "ACT / SOL",
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "price_usd": 0.008810528090777349,
+      "risk_score": 30,
+      "paper_eligible": false
+    }
+  ],
+  "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
+}
