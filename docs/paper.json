@@ -1,10 +1,10 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 28,
-  "invested_usd": 2800,
-  "value_usd": 1911.34,
-  "pnl_usd": -888.66,
-  "pnl_pct": -31.74,
+  "settled_positions": 39,
+  "invested_usd": 3900,
+  "value_usd": 2674.77,
+  "pnl_usd": -1225.23,
+  "pnl_pct": -31.42,
   "open_tracked": 11,
   "positions": [
     {
@@ -230,6 +230,94 @@
       "return_pct": -63.72,
       "paper_in_usd": 100,
       "paper_out_usd": 36.28
+    },
+    {
+      "pool": "ZK256 / SOL",
+      "pool_address": "5GrAJNKmA76uMqZJw1Sw8LAQ9T6h5pjJABCGYe6Jsvtc",
+      "scouted_at": "2026-12-13T11:15:30Z",
+      "return_pct": -64.72,
+      "paper_in_usd": 100,
+      "paper_out_usd": 35.28
+    },
+    {
+      "pool": "CONCENTRIC / SOL",
+      "pool_address": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+      "scouted_at": "2026-12-13T11:15:11Z",
+      "return_pct": -72.42,
+      "paper_in_usd": 100,
+      "paper_out_usd": 27.58
+    },
+    {
+      "pool": "Krillion / SOL",
+      "pool_address": "2rMnUMMGYj6FH8mSgMYsN4v59mWNaponiFB6ePQfhRFU",
+      "scouted_at": "2026-12-13T11:15:27Z",
+      "return_pct": -49.45,
+      "paper_in_usd": 100,
+      "paper_out_usd": 50.55
+    },
+    {
+      "pool": "FAUCAT / SOL",
+      "pool_address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+      "scouted_at": "2026-12-13T11:15:12Z",
+      "return_pct": -79.68,
+      "paper_in_usd": 100,
+      "paper_out_usd": 20.32
+    },
+    {
+      "pool": "ADAM / WBTC",
+      "pool_address": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
+      "scouted_at": "2026-12-13T11:15:23Z",
+      "return_pct": -16.85,
+      "paper_in_usd": 100,
+      "paper_out_usd": 83.15
+    },
+    {
+      "pool": "BEAT / SOL",
+      "pool_address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "scouted_at": "2026-12-13T11:15:10Z",
+      "return_pct": -69.13,
+      "paper_in_usd": 100,
+      "paper_out_usd": 30.87
+    },
+    {
+      "pool": "TA / SOL",
+      "pool_address": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
+      "scouted_at": "2026-12-13T11:15:22Z",
+      "return_pct": -13.52,
+      "paper_in_usd": 100,
+      "paper_out_usd": 86.48
+    },
+    {
+      "pool": "CALYPSO / ANT",
+      "pool_address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+      "scouted_at": "2026-12-13T11:15:13Z",
+      "return_pct": -44.44,
+      "paper_in_usd": 100,
+      "paper_out_usd": 55.56
+    },
+    {
+      "pool": "MERKLE / SOL",
+      "pool_address": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
+      "scouted_at": "2026-12-13T11:15:18Z",
+      "return_pct": -41.07,
+      "paper_in_usd": 100,
+      "paper_out_usd": 58.93
+    },
+    {
+      "pool": "AgenC / SOL",
+      "pool_address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "scouted_at": "2026-12-13T11:15:26Z",
+      "return_pct": 37.83,
+      "paper_in_usd": 100,
+      "paper_out_usd": 137.83
+    },
+    {
+      "pool": "PENGUIN / SOL",
+      "pool_address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+      "scouted_at": "2026-12-13T11:15:21Z",
+      "return_pct": 76.88,
+      "paper_in_usd": 100,
+      "paper_out_usd": 176.88
     }
   ]
 }
