@@ -1,28 +1,13 @@
 {
-  "generated_at": "2026-12-14T01:15:38Z",
-  "previous_scan_pools": 59,
+  "generated_at": "2026-12-14T04:15:25Z",
+  "previous_scan_pools": 56,
   "alerts": [
     {
-      "type": "scout_dropped",
-      "pool": "CONCENTRIC / SOL",
-      "pool_address": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
       "type": "new_scout",
-      "pool": "PUNCH / STONK",
-      "pool_address": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
-      "price_usd": 0.0002681772000823093,
-      "risk_score": 40,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "FLOAT / SOL",
-      "pool_address": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
-      "price_usd": 0.001154331166428976,
-      "risk_score": 74,
+      "pool": "BROK / WBTC",
+      "pool_address": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4",
+      "price_usd": 0.0010294072442981934,
+      "risk_score": 94,
       "paper_eligible": true
     }
   ],
