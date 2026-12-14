@@ -1,37 +1,22 @@
 {
-  "generated_at": "2026-12-14T07:15:59Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-14T10:15:28Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "WEIGHTS / SOL",
-      "pool_address": "54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs",
-      "price_usd": 0.00034098957781522886,
-      "risk_score": 88,
+      "pool": "SI-01 / SOL",
+      "pool_address": "4jZBS3pB4ZcUBtp43cZBP6P1ZF2cdowKK32vEd83mJTf",
+      "price_usd": 0.000794898672179321,
+      "risk_score": 86,
       "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "ORDILINK / WBTC",
-      "pool_address": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
-      "price_usd": 0.00022233412667516382,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "ZK256 / SOL",
-      "pool_address": "5GrAJNKmA76uMqZJw1Sw8LAQ9T6h5pjJABCGYe6Jsvtc",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "BCAT / WBTC",
-      "pool_address": "D7CrHftnEq3JtXpjYy3LecWYaDp514vEEH7NUUnpxay9",
-      "price_usd": 0.00027887666708621375,
-      "risk_score": 92,
-      "paper_eligible": true
+      "pool": "PUNCH / STONK",
+      "pool_address": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
+      "price_usd": 0.0002681772000823093,
+      "risk_score": 40,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
