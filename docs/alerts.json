@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-14T13:15:36Z",
-  "previous_scan_pools": 50,
+  "generated_at": "2026-12-14T16:15:33Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
-      "type": "scout_dropped",
-      "pool": "BRUME / SOL",
-      "pool_address": "A98T6KbEJwYEdeQu9D5xr8nXraRRhR8PrivxSZiTssFm",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "CALYPSO / ANT",
+      "pool_address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+      "price_usd": 0.0008716116794606918,
+      "risk_score": 100,
+      "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "MANIFEST / SOL",
-      "pool_address": "2DVbU5h8JCd37gaXAJUZ4t77HsjJW22LLduTZk7GSa43",
-      "price_usd": 0.002528358211842853,
-      "risk_score": 90,
+      "pool": "Rizzmas / SOL",
+      "pool_address": "HGRvEZF83Hm2x5HoVx9ec2cBiAjTmWFHK6VCUPLH4yDY",
+      "price_usd": 1.1274405544096856e-06,
+      "risk_score": 85,
       "paper_eligible": true
     }
   ],
