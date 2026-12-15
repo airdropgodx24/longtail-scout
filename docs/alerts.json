@@ -1,21 +1,46 @@
 {
-  "generated_at": "2026-12-15T07:18:17Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-15T10:16:32Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "BEIGHTS / SOL",
-      "pool_address": "6g2xFqrfHWJ8rXRG6vDhUey6vSzZryPuLELzZfDc2CHa",
-      "price_usd": 0.0013513477447523118,
-      "risk_score": 96,
+      "pool": "BDOG / WBTC",
+      "pool_address": "37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B",
+      "price_usd": 0.00012885047086503413,
+      "risk_score": 92,
       "paper_eligible": true
     },
     {
-      "type": "scout_dropped",
-      "pool": "TWO / SOL",
-      "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "BCAT / WBTC",
+      "pool_address": "D7CrHftnEq3JtXpjYy3LecWYaDp514vEEH7NUUnpxay9",
+      "price_usd": 0.00013192448329819783,
+      "risk_score": 82,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "JOB / SOL",
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "price_usd": 0.0014473277044582606,
+      "risk_score": 100,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "Punch / SOL",
+      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "price_usd": 0.00123090763783941,
+      "risk_score": 85,
+      "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "ACT / SOL",
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "price_usd": 0.007789774824578495,
+      "risk_score": 40,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
