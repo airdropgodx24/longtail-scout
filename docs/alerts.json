@@ -1,44 +1,34 @@
 {
-  "generated_at": "2026-12-15T01:15:33Z",
-  "previous_scan_pools": 44,
+  "generated_at": "2026-12-15T04:15:18Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
-      "type": "new_scout",
-      "pool": "BDOG / WBTC",
-      "pool_address": "37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B",
-      "price_usd": 0.00014350746853520425,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
       "type": "scout_dropped",
-      "pool": "Inscribe / SOL",
-      "pool_address": "CxrtoiaJSfZTzMHh41VkjprgYZFhegiiJ4chCEdXYP7q",
+      "pool": "WEIGHTS / SOL",
+      "pool_address": "54NzyRGco2qrCMkXEvMDeNwprTPGfTL1bn8xN532tcWs",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
-      "type": "new_scout",
-      "pool": "Vibed / GLDx",
-      "pool_address": "7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf",
-      "price_usd": 0.00021901419016700618,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
       "type": "scout_dropped",
-      "pool": "Punch / SOL",
-      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "pool": "BCAT / WBTC",
+      "pool_address": "D7CrHftnEq3JtXpjYy3LecWYaDp514vEEH7NUUnpxay9",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
-      "type": "new_scout",
+      "type": "scout_dropped",
       "pool": "PENGUIN / SOL",
       "pool_address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
-      "price_usd": 0.0009954394223694422,
-      "risk_score": 63,
-      "paper_eligible": false
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "ACT / SOL",
+      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
