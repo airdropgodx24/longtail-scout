@@ -1,59 +1,29 @@
 {
-  "generated_at": "2026-12-15T16:19:57Z",
-  "previous_scan_pools": 54,
+  "generated_at": "2026-12-15T19:15:22Z",
+  "previous_scan_pools": 56,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "LUCI / SOL",
-      "pool_address": "8Q4s2VBJRrQYkDhVyCQKpW6xu8kydoY7Hcn6bnWKjoT4",
-      "price_usd": 0.00010911261092036793,
-      "risk_score": 78,
+      "pool": "ORDILINK / WBTC",
+      "pool_address": "52Kh39tk2Y6vSEg4L74vM67gBuh1ox2jp4MnPhrzcvPW",
+      "price_usd": 7.370564791972385e-05,
+      "risk_score": 82,
       "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "LAST / SOL",
-      "pool_address": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-      "price_usd": 0.00039828694760034566,
+      "pool": "mihao / SOL",
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "price_usd": 0.003459157908537244,
       "risk_score": 88,
       "paper_eligible": true
     },
     {
-      "type": "scout_dropped",
-      "pool": "ORDYNALS / SOL",
-      "pool_address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
       "type": "new_scout",
-      "pool": "NOVA / SOL",
-      "pool_address": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
-      "price_usd": 0.0003570216356719763,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "Pikku / SOL",
-      "pool_address": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
-      "price_usd": 0.0005923758086207364,
-      "risk_score": 85,
-      "paper_eligible": false
-    },
-    {
-      "type": "scout_dropped",
       "pool": "Punch / SOL",
       "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "ACT / SOL",
-      "pool_address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
-      "price_usd": 0.007526520793813752,
-      "risk_score": 40,
+      "price_usd": 0.0012931448840570229,
+      "risk_score": 85,
       "paper_eligible": false
     }
   ],
