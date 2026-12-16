@@ -1,30 +1,37 @@
 {
-  "generated_at": "2026-12-16T04:15:42Z",
-  "previous_scan_pools": 55,
+  "generated_at": "2026-12-16T07:15:44Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "KESTREL / SOL",
-      "pool_address": "6jXbmsD4uvMXige5vRGVJdMJTF5LhvH2ssmnpc8Eh7Pk",
-      "price_usd": 5.508255158794881e-05,
-      "risk_score": 24,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "jobcat / SOL",
-      "pool_address": "GUyeFj3BFBfrL8EdzhqEVR2Hsk6vQR7K84Tw3PpeRb5u",
-      "price_usd": 2.2884341516505075e-05,
-      "risk_score": 47,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "SKYNET / ANTHRP",
-      "pool_address": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
-      "price_usd": 0.0011767795932369528,
-      "risk_score": 80,
+      "pool": "ULTIMA / SOL",
+      "pool_address": "GiNYgHNpx3YdfeDsv64dTtQuBf2mjxYgRm8EiZRPXdaE",
+      "price_usd": 0.00018278629478701326,
+      "risk_score": 62,
       "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "HAMX / SOL",
+      "pool_address": "H9kmtgWJ8h9dJ4SXwfvhYbHMWc9SZmUNRvuRgLuKAPhS",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "CLANKER / SOL",
+      "pool_address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+      "price_usd": 0.00026415068364122755,
+      "risk_score": 46,
+      "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "PENGUIN / SOL",
+      "pool_address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+      "price_usd": 0.0006237878816337739,
+      "risk_score": 53,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
