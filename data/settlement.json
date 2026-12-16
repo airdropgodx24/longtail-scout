@@ -1,6 +1,6 @@
 {
   "agent": "Longtail Scout 24h re-check",
-  "updated_at": "2026-12-15T12:01:34Z",
+  "updated_at": "2026-12-16T12:01:21Z",
   "tracked": [
     {
       "pool_address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
@@ -459,7 +459,7 @@
       "scouted_price_usd": 0.00012885047086503413,
       "scouted_at": "2026-12-15T10:15:20Z",
       "run_finished_at": "2026-12-15T10:16:32Z",
-      "status": "pending"
+      "status": "settled"
     },
     {
       "pool_address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
@@ -468,7 +468,7 @@
       "scouted_price_usd": 0.00012482140299302822,
       "scouted_at": "2026-12-15T10:14:38Z",
       "run_finished_at": "2026-12-15T10:16:32Z",
-      "status": "pending"
+      "status": "settled"
     },
     {
       "pool_address": "7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf",
@@ -477,7 +477,7 @@
       "scouted_price_usd": 0.00023056772716331385,
       "scouted_at": "2026-12-15T10:15:53Z",
       "run_finished_at": "2026-12-15T10:16:32Z",
-      "status": "pending"
+      "status": "settled"
     },
     {
       "pool_address": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
@@ -486,6 +486,78 @@
       "scouted_price_usd": 0.0007814185467711743,
       "scouted_at": "2026-12-15T10:13:13Z",
       "run_finished_at": "2026-12-15T10:16:32Z",
+      "status": "settled"
+    },
+    {
+      "pool_address": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
+      "pool_name": "Achi / SOL",
+      "base_mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+      "scouted_price_usd": 0.0006594841433775654,
+      "scouted_at": "2026-12-16T10:13:57Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "GiNYgHNpx3YdfeDsv64dTtQuBf2mjxYgRm8EiZRPXdaE",
+      "pool_name": "ULTIMA / SOL",
+      "base_mint": "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7",
+      "scouted_price_usd": 0.0001925038396903368,
+      "scouted_at": "2026-12-16T10:14:34Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7",
+      "pool_name": "DMR / SOL",
+      "base_mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+      "scouted_price_usd": 0.0011615762614735404,
+      "scouted_at": "2026-12-16T10:12:31Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
+      "pool_name": "LAST / SOL",
+      "base_mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
+      "scouted_price_usd": 0.00025785026836502357,
+      "scouted_at": "2026-12-16T10:13:00Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
+      "pool_name": "CLANKER / SOL",
+      "base_mint": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+      "scouted_price_usd": 0.00023017865889508033,
+      "scouted_at": "2026-12-16T10:15:25Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "6HBK5YMfFKVDSK2TYwUu2wXdKiZp5eHitpVbpT79t9gQ",
+      "pool_name": "RUNE / WBTC",
+      "base_mint": "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump",
+      "scouted_price_usd": 0.00010358519674111313,
+      "scouted_at": "2026-12-16T10:14:15Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv",
+      "pool_name": "NOVA / SOL",
+      "base_mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+      "scouted_price_usd": 0.0003836465498788524,
+      "scouted_at": "2026-12-16T10:13:11Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "7HwiP9EB6URn4t7LXu9KFbKB6KwmM9GxTGaruBJtd5sg",
+      "pool_name": "Pikku / SOL",
+      "base_mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "scouted_price_usd": 0.0005609999408849218,
+      "scouted_at": "2026-12-16T10:13:48Z",
+      "run_finished_at": "2026-12-16T10:15:32Z",
       "status": "pending"
     }
   ],
@@ -988,6 +1060,46 @@
       "scouted_price_usd": 0.0007432727720717643,
       "price_usd_now": 0.0006729430283258927,
       "return_pct": -9.46,
+      "note": null
+    },
+    {
+      "pool_address": "37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B",
+      "pool_name": "BDOG / WBTC",
+      "scouted_at": "2026-12-15T10:15:20Z",
+      "rechecked_at": "2026-12-16T12:01:16Z",
+      "scouted_price_usd": 0.00012885047086503413,
+      "price_usd_now": 1.3099887634579307e-05,
+      "return_pct": -89.83,
+      "note": null
+    },
+    {
+      "pool_address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
+      "pool_name": "ORDYNALS / SOL",
+      "scouted_at": "2026-12-15T10:14:38Z",
+      "rechecked_at": "2026-12-16T12:01:17Z",
+      "scouted_price_usd": 0.00012482140299302822,
+      "price_usd_now": 3.623686649978117e-05,
+      "return_pct": -70.97,
+      "note": null
+    },
+    {
+      "pool_address": "7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf",
+      "pool_name": "Vibed / GLDx",
+      "scouted_at": "2026-12-15T10:15:53Z",
+      "rechecked_at": "2026-12-16T12:01:19Z",
+      "scouted_price_usd": 0.00023056772716331385,
+      "price_usd_now": 4.0713346326145016e-05,
+      "return_pct": -82.34,
+      "note": null
+    },
+    {
+      "pool_address": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
+      "pool_name": "SKYNET / ANTHRP",
+      "scouted_at": "2026-12-15T10:13:13Z",
+      "rechecked_at": "2026-12-16T12:01:21Z",
+      "scouted_price_usd": 0.0007814185467711743,
+      "price_usd_now": 0.0014721882463363154,
+      "return_pct": 88.4,
       "note": null
     }
   ]

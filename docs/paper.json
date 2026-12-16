@@ -1,11 +1,11 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 50,
-  "invested_usd": 5000,
-  "value_usd": 3562.11,
-  "pnl_usd": -1437.89,
-  "pnl_pct": -28.76,
-  "open_tracked": 4,
+  "settled_positions": 54,
+  "invested_usd": 5400,
+  "value_usd": 3807.37,
+  "pnl_usd": -1592.63,
+  "pnl_pct": -29.49,
+  "open_tracked": 8,
   "positions": [
     {
       "pool": "SANTAHAT / SOL",
@@ -406,6 +406,38 @@
       "return_pct": -9.46,
       "paper_in_usd": 100,
       "paper_out_usd": 90.54
+    },
+    {
+      "pool": "BDOG / WBTC",
+      "pool_address": "37s7buoxFucBkXhBUVAkmQsHbeFWr89prKguytrRnb1B",
+      "scouted_at": "2026-12-15T10:15:20Z",
+      "return_pct": -89.83,
+      "paper_in_usd": 100,
+      "paper_out_usd": 10.17
+    },
+    {
+      "pool": "ORDYNALS / SOL",
+      "pool_address": "F7X3U5Ado4NUaU6shMQLbx8VsRX8zPaJw4ADrVZMN11",
+      "scouted_at": "2026-12-15T10:14:38Z",
+      "return_pct": -70.97,
+      "paper_in_usd": 100,
+      "paper_out_usd": 29.03
+    },
+    {
+      "pool": "Vibed / GLDx",
+      "pool_address": "7QGTzqKL5R8F1z8iiN9YgCPBfv6pMxP8SxF74y5Sj3Xf",
+      "scouted_at": "2026-12-15T10:15:53Z",
+      "return_pct": -82.34,
+      "paper_in_usd": 100,
+      "paper_out_usd": 17.66
+    },
+    {
+      "pool": "SKYNET / ANTHRP",
+      "pool_address": "FVGTd1d9B14Pru6siQvPaHtAp1qmDKjthZgK6aBoU5r9",
+      "scouted_at": "2026-12-15T10:13:13Z",
+      "return_pct": 88.4,
+      "paper_in_usd": 100,
+      "paper_out_usd": 188.4
     }
   ]
 }
