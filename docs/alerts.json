@@ -1,14 +1,29 @@
 {
-  "generated_at": "2026-12-17T07:18:23Z",
-  "previous_scan_pools": 50,
+  "generated_at": "2026-12-17T10:18:05Z",
+  "previous_scan_pools": 54,
   "alerts": [
     {
+      "type": "scout_dropped",
+      "pool": "Achi / SOL",
+      "pool_address": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
       "type": "new_scout",
-      "pool": "LAURA / WBTC",
-      "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-      "price_usd": 0.0006563892014742338,
-      "risk_score": 100,
+      "pool": "DRKT / SOL",
+      "pool_address": "4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj",
+      "price_usd": 7.031682350043936e-05,
+      "risk_score": 88,
       "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "Pnut / SOL",
+      "pool_address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+      "price_usd": 0.006845724675406159,
+      "risk_score": 40,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
