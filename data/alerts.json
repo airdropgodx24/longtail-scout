@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-17T19:15:56Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-17T22:16:01Z",
+  "previous_scan_pools": 46,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "ALPHA / SOL",
-      "pool_address": "F2Wk8Hf57Nfnd6tN1fDwqBTudkoRicR5VyCHpuv38o61",
-      "price_usd": 1.8423615311631687e-05,
-      "risk_score": 77,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "BROK / AgenC",
-      "pool_address": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
-      "price_usd": 0.0006782352429595347,
-      "risk_score": 90,
+      "pool": "George / SOL",
+      "pool_address": "4KPp17mfkhnyoSV7r1D2Lw76519k5Zmzz2Mdmfr3XCXM",
+      "price_usd": 1.6877122758146402e-05,
+      "risk_score": 67,
       "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "TETSUO / SOL",
-      "pool_address": "2KB3i5uLKhUcjUwq3poxHpuGGqBWYwtTk5eG9E5WnLG6",
+      "pool": "ALPHA / SOL",
+      "pool_address": "F2Wk8Hf57Nfnd6tN1fDwqBTudkoRicR5VyCHpuv38o61",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "Pnut / SOL",
-      "pool_address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
-      "price_usd": 0.006945259978510544,
-      "risk_score": 30,
+      "pool": "SKYNET / SOL",
+      "pool_address": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
+      "price_usd": 0.0020349998717628325,
+      "risk_score": 80,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "LAURA / WBTC",
+      "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "price_usd": 0.001160164890046598,
+      "risk_score": 95,
       "paper_eligible": false
     }
   ],
