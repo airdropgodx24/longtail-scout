@@ -1,36 +1,37 @@
 {
-  "generated_at": "2026-12-17T16:20:06Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-17T19:15:56Z",
+  "previous_scan_pools": 56,
   "alerts": [
     {
-      "type": "scout_dropped",
+      "type": "new_scout",
+      "pool": "ALPHA / SOL",
+      "pool_address": "F2Wk8Hf57Nfnd6tN1fDwqBTudkoRicR5VyCHpuv38o61",
+      "price_usd": 1.8423615311631687e-05,
+      "risk_score": 77,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
       "pool": "BROK / AgenC",
       "pool_address": "GzD1bgpX6H94AEvU1o9TNiZikxbxntJeax3vayXckQep",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "JOB / SOL",
-      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-      "price_usd": 0.00206534641484993,
-      "risk_score": 100,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "TETSUO / SOL",
-      "pool_address": "2KB3i5uLKhUcjUwq3poxHpuGGqBWYwtTk5eG9E5WnLG6",
-      "price_usd": 0.00014777331997773197,
+      "price_usd": 0.0006782352429595347,
       "risk_score": 90,
-      "paper_eligible": true
+      "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "Pnut / SOL",
-      "pool_address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+      "pool": "TETSUO / SOL",
+      "pool_address": "2KB3i5uLKhUcjUwq3poxHpuGGqBWYwtTk5eG9E5WnLG6",
       "now": "WATCH",
       "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "Pnut / SOL",
+      "pool_address": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i",
+      "price_usd": 0.006945259978510544,
+      "risk_score": 30,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
