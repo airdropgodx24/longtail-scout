@@ -1,22 +1,6 @@
 {
-  "generated_at": "2026-12-17T01:19:52Z",
-  "previous_scan_pools": 58,
-  "alerts": [
-    {
-      "type": "new_scout",
-      "pool": "NOAH / SOL",
-      "pool_address": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
-      "price_usd": 0.0017581416150346549,
-      "risk_score": 71,
-      "paper_eligible": true
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "TWO / SOL",
-      "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    }
-  ],
+  "generated_at": "2026-12-17T04:18:13Z",
+  "previous_scan_pools": 56,
+  "alerts": [],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
 }
