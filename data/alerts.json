@@ -1,45 +1,21 @@
 {
-  "generated_at": "2026-12-18T16:16:33Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-18T19:13:36Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "pixel / SOL",
-      "pool_address": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
-      "price_usd": 0.0002913696869501053,
-      "risk_score": 92,
+      "pool": "Achi / SOL",
+      "pool_address": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
+      "price_usd": 0.00015194665151661873,
+      "risk_score": 96,
       "paper_eligible": true
     },
     {
       "type": "scout_dropped",
-      "pool": "Achi / SOL",
-      "pool_address": "FXKT46S6or8Y9UgFoEBCHNfRZZH5rqGzFcWmgcMEwthw",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "SKYNET / SOL",
-      "pool_address": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo",
-      "price_usd": 0.0020650487162862676,
-      "risk_score": 64,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
       "pool": "DRKT / SOL",
       "pool_address": "4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj",
-      "price_usd": 4.115083976373042e-05,
-      "risk_score": 83,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "CatFi / SOL",
-      "pool_address": "4CdF2c9ospY2dKKuonv7qgL1iUNMyujVJhcWZmWVz238",
-      "price_usd": 0.00023147439685552648,
-      "risk_score": 86,
-      "paper_eligible": true
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
