@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T13:14:07Z",
-  "previous_scan_pools": 58,
+  "generated_at": "2026-12-19T16:13:50Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
+      "type": "new_scout",
+      "pool": "RATTLE / SOL",
+      "pool_address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+      "price_usd": 0.0003540102936686526,
+      "risk_score": 92,
+      "paper_eligible": true
+    },
+    {
       "type": "scout_dropped",
-      "pool": "EARTH / SOL",
-      "pool_address": "3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa",
+      "pool": "SAKURA / SOL",
+      "pool_address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "PINO / SOL",
-      "pool_address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
-      "price_usd": 0.0029237847965302537,
-      "risk_score": 94,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "SAKURA / SOL",
-      "pool_address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
-      "price_usd": 0.0005312002741036372,
-      "risk_score": 63,
+      "pool": "TROLL / SOL",
+      "pool_address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "price_usd": 0.020702506323306728,
+      "risk_score": 59,
       "paper_eligible": false
     }
   ],
