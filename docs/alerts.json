@@ -1,35 +1,28 @@
 {
-  "generated_at": "2026-12-18T22:18:31Z",
+  "generated_at": "2026-12-19T01:13:40Z",
   "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "EARTH / SOL",
-      "pool_address": "3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa",
-      "price_usd": 0.00020999741227989565,
-      "risk_score": 74,
+      "pool": "CHEPE / SOL",
+      "pool_address": "hLby9hPzHjBbWYZQbhnpeJ1yozV1iL7jCX2UvcQushy",
+      "price_usd": 4.104146543079808e-05,
+      "risk_score": 84,
       "paper_eligible": true
     },
     {
       "type": "scout_dropped",
-      "pool": "katakana / SOL",
-      "pool_address": "9A5Uk6wwzNtHYqjzSFwiSgjemGQAKj3A3dK5e4g497fv",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "KATAKANA / SOL",
-      "pool_address": "5EK7Gf8sjuPFT1U3ZfbN5Q8boffmdJHU9rhdc6sDJLCr",
+      "pool": "Ollie / SOL",
+      "pool_address": "AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "DRKT / SOL",
-      "pool_address": "4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj",
-      "price_usd": 3.262010293147901e-05,
-      "risk_score": 83,
+      "pool": "JIMMY / SOL",
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "price_usd": 0.00028602719353331335,
+      "risk_score": 100,
       "paper_eligible": true
     }
   ],
