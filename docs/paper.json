@@ -1,11 +1,11 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 68,
-  "invested_usd": 6800,
-  "value_usd": 4558.5,
-  "pnl_usd": -2241.5,
-  "pnl_pct": -32.96,
-  "open_tracked": 4,
+  "settled_positions": 72,
+  "invested_usd": 7200,
+  "value_usd": 4713.51,
+  "pnl_usd": -2486.49,
+  "pnl_pct": -34.53,
+  "open_tracked": 6,
   "positions": [
     {
       "pool": "SANTAHAT / SOL",
@@ -550,6 +550,38 @@
       "return_pct": -7.6,
       "paper_in_usd": 100,
       "paper_out_usd": 92.4
+    },
+    {
+      "pool": "Ollie / SOL",
+      "pool_address": "AtSa88jubpmpBWzq31RrdNgMJSbiGxSv7MZXX68y14yu",
+      "scouted_at": "2026-12-18T10:14:50Z",
+      "return_pct": -71.25,
+      "paper_in_usd": 100,
+      "paper_out_usd": 28.75
+    },
+    {
+      "pool": "katakana / SOL",
+      "pool_address": "9A5Uk6wwzNtHYqjzSFwiSgjemGQAKj3A3dK5e4g497fv",
+      "scouted_at": "2026-12-18T10:15:27Z",
+      "return_pct": -81.41,
+      "paper_in_usd": 100,
+      "paper_out_usd": 18.59
+    },
+    {
+      "pool": "KATAKANA / SOL",
+      "pool_address": "5EK7Gf8sjuPFT1U3ZfbN5Q8boffmdJHU9rhdc6sDJLCr",
+      "scouted_at": "2026-12-18T10:15:47Z",
+      "return_pct": -49.33,
+      "paper_in_usd": 100,
+      "paper_out_usd": 50.67
+    },
+    {
+      "pool": "SAKURA / SOL",
+      "pool_address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+      "scouted_at": "2026-12-18T10:13:29Z",
+      "return_pct": -43.0,
+      "paper_in_usd": 100,
+      "paper_out_usd": 57.0
     }
   ]
 }
