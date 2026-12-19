@@ -1,30 +1,35 @@
 {
-  "generated_at": "2026-12-19T04:13:47Z",
-  "previous_scan_pools": 59,
+  "generated_at": "2026-12-19T07:17:33Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
-      "type": "new_scout",
+      "type": "scout_dropped",
       "pool": "gitworth / SOL",
       "pool_address": "CcgoMSsHTwewmdvC8cwfcjT1GB5JQ1v8cPWvFu7PDXkk",
-      "price_usd": 1.9465835149507954e-05,
-      "risk_score": 77,
-      "paper_eligible": true
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
-      "type": "new_scout",
-      "pool": "JOB / SOL",
-      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-      "price_usd": 0.0020751920709215165,
-      "risk_score": 100,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
+      "type": "scout_dropped",
       "pool": "PINO / SOL",
       "pool_address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
-      "price_usd": 0.0028268545919911997,
-      "risk_score": 94,
-      "paper_eligible": true
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "CATE / SOL",
+      "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "price_usd": 0.019893843675164613,
+      "risk_score": 85,
+      "paper_eligible": false
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "SAKURA / SOL",
+      "pool_address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
