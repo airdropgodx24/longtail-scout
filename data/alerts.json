@@ -1,30 +1,22 @@
 {
-  "generated_at": "2026-12-19T19:13:55Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-19T22:13:45Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "Banthropic / SOL",
-      "pool_address": "CzGu3WootvgmcWvABbeqPWydzrQNbBXw9mt8rW7SWKvX",
-      "price_usd": 4.788620576971181e-05,
-      "risk_score": 75,
-      "paper_eligible": true
+      "pool": "NOAH / SOL",
+      "pool_address": "CbKy3PzQogvsYe5TyBPd2edUYVJrtXf1KXmQE2WGzK9n",
+      "price_usd": 0.0011928456711840642,
+      "risk_score": 50,
+      "paper_eligible": false
     },
     {
       "type": "new_scout",
-      "pool": "WHOSRIGHT / SOL",
-      "pool_address": "FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn",
-      "price_usd": 0.00015706903089957527,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "BAWK / SOL",
-      "pool_address": "6W2rCGgHgS9XDFP6p3UWcjk2Q5zvceysvJj8kq9keEi2",
-      "price_usd": 0.0002267408651296869,
-      "risk_score": 92,
-      "paper_eligible": true
+      "pool": "LAMPORT / SOL",
+      "pool_address": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
+      "price_usd": 0.00024399266305417187,
+      "risk_score": 50,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
