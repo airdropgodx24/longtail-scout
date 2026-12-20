@@ -1,11 +1,11 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 72,
-  "invested_usd": 7200,
-  "value_usd": 4713.51,
-  "pnl_usd": -2486.49,
-  "pnl_pct": -34.53,
-  "open_tracked": 6,
+  "settled_positions": 78,
+  "invested_usd": 7800,
+  "value_usd": 5158.71,
+  "pnl_usd": -2641.29,
+  "pnl_pct": -33.86,
+  "open_tracked": 8,
   "positions": [
     {
       "pool": "SANTAHAT / SOL",
@@ -582,6 +582,54 @@
       "return_pct": -43.0,
       "paper_in_usd": 100,
       "paper_out_usd": 57.0
+    },
+    {
+      "pool": "Santa / SOL",
+      "pool_address": "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od",
+      "scouted_at": "2026-12-19T10:13:25Z",
+      "return_pct": -30.64,
+      "paper_in_usd": 100,
+      "paper_out_usd": 69.36
+    },
+    {
+      "pool": "CHEPE / SOL",
+      "pool_address": "hLby9hPzHjBbWYZQbhnpeJ1yozV1iL7jCX2UvcQushy",
+      "scouted_at": "2026-12-19T10:12:54Z",
+      "return_pct": -86.26,
+      "paper_in_usd": 100,
+      "paper_out_usd": 13.74
+    },
+    {
+      "pool": "EARTH / SOL",
+      "pool_address": "3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa",
+      "scouted_at": "2026-12-19T10:12:33Z",
+      "return_pct": 8.55,
+      "paper_in_usd": 100,
+      "paper_out_usd": 108.55
+    },
+    {
+      "pool": "pixel / SOL",
+      "pool_address": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT",
+      "scouted_at": "2026-12-19T10:11:47Z",
+      "return_pct": -26.76,
+      "paper_in_usd": 100,
+      "paper_out_usd": 73.24
+    },
+    {
+      "pool": "JIMMY / SOL",
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "scouted_at": "2026-12-19T10:13:13Z",
+      "return_pct": -31.4,
+      "paper_in_usd": 100,
+      "paper_out_usd": 68.6
+    },
+    {
+      "pool": "three / SOL",
+      "pool_address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
+      "scouted_at": "2026-12-19T10:13:33Z",
+      "return_pct": 11.71,
+      "paper_in_usd": 100,
+      "paper_out_usd": 111.71
     }
   ]
 }

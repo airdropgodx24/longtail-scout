@@ -1,14 +1,29 @@
 {
-  "generated_at": "2026-12-20T10:14:00Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-20T13:16:30Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "WAVE / SOL",
-      "pool_address": "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
-      "price_usd": 0.0015010748070146823,
-      "risk_score": 81,
-      "paper_eligible": false
+      "pool": "LOLCOIN / WBTC",
+      "pool_address": "BabcnE15JW3yhbn9FhaNc3pbi88r73N29Bvz7Pcpn98U",
+      "price_usd": 3.8565180426225014e-05,
+      "risk_score": 74,
+      "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "RATTLE / SOL",
+      "pool_address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "LAURA / WBTC",
+      "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "price_usd": 0.0012881740361793865,
+      "risk_score": 100,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
