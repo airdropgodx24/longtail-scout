@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-20T07:13:57Z",
+  "generated_at": "2026-12-20T10:14:00Z",
   "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "OSTR / SOL",
-      "pool_address": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
-      "price_usd": 0.00017034345275610135,
-      "risk_score": 86,
-      "paper_eligible": true
+      "pool": "WAVE / SOL",
+      "pool_address": "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
+      "price_usd": 0.0015010748070146823,
+      "risk_score": 81,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
