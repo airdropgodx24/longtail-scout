@@ -1,28 +1,13 @@
 {
-  "generated_at": "2026-12-20T04:15:25Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-20T07:13:57Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
-      "type": "scout_dropped",
-      "pool": "Santa / SOL",
-      "pool_address": "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
       "type": "new_scout",
-      "pool": "PEPEMAS / SOL",
-      "pool_address": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
-      "price_usd": 0.00027274342761091325,
-      "risk_score": 30,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "JOB / SOL",
-      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
-      "price_usd": 0.0015385870859758724,
-      "risk_score": 95,
+      "pool": "OSTR / SOL",
+      "pool_address": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
+      "price_usd": 0.00017034345275610135,
+      "risk_score": 86,
       "paper_eligible": true
     }
   ],
