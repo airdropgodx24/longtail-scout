@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-20T16:16:20Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-20T19:17:32Z",
+  "previous_scan_pools": 59,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "NIKUMARU / SOL",
-      "pool_address": "6eMaUrWY1afBLtTy399MaKKLx9CfTKaESy8eZJwNxQZa",
-      "price_usd": 3.674759444586519e-05,
-      "risk_score": 70,
-      "paper_eligible": true
+      "pool": "e/opt / SOL",
+      "pool_address": "EpZ1PtJzqCVD9d2REGBEm4TP8C9V7yK9ifBt1U2XawSp",
+      "price_usd": 0.00020844404470861703,
+      "risk_score": 81,
+      "paper_eligible": false
     },
     {
-      "type": "scout_dropped",
-      "pool": "LOLCOIN / WBTC",
-      "pool_address": "BabcnE15JW3yhbn9FhaNc3pbi88r73N29Bvz7Pcpn98U",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "SAKURA / SOL",
+      "pool_address": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp",
+      "price_usd": 0.0006148441379572036,
+      "risk_score": 78,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
