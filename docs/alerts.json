@@ -1,29 +1,22 @@
 {
-  "generated_at": "2026-12-20T22:14:25Z",
-  "previous_scan_pools": 50,
+  "generated_at": "2026-12-21T01:13:43Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "KIN3TIQ / SOL",
-      "pool_address": "H1vVuZV4z3Hr1gV7yu8zBBeZBXpgU4sYoRzHFghtxDdM",
-      "price_usd": 0.00012975527819770118,
-      "risk_score": 62,
+      "pool": "FLOAT / SOL",
+      "pool_address": "FJk9sajdc2Q4heRPPu3yLzkmf2ZByZkpiHQLv9e2bn5A",
+      "price_usd": 0.0018841532272519058,
+      "risk_score": 74,
       "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "jellyjelly / SOL",
-      "pool_address": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
-      "price_usd": 0.024217161005106496,
-      "risk_score": 35,
+      "pool": "67 / SOL",
+      "pool_address": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
+      "price_usd": 0.0007391945415391931,
+      "risk_score": 85,
       "paper_eligible": false
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "three / SOL",
-      "pool_address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
-      "now": "WATCH",
-      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
