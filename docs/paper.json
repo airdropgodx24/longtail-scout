@@ -1,10 +1,10 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 78,
-  "invested_usd": 7800,
-  "value_usd": 5158.71,
-  "pnl_usd": -2641.29,
-  "pnl_pct": -33.86,
+  "settled_positions": 86,
+  "invested_usd": 8600,
+  "value_usd": 5400.84,
+  "pnl_usd": -3199.16,
+  "pnl_pct": -37.2,
   "open_tracked": 8,
   "positions": [
     {
@@ -630,6 +630,70 @@
       "return_pct": 11.71,
       "paper_in_usd": 100,
       "paper_out_usd": 111.71
+    },
+    {
+      "pool": "WAVE / SOL",
+      "pool_address": "HPMhFDxQHt8CEJi6RGUmBBzb9W97nDZZusrbijCz6Tn9",
+      "scouted_at": "2026-12-20T10:13:54Z",
+      "return_pct": -99.92,
+      "paper_in_usd": 100,
+      "paper_out_usd": 0.08
+    },
+    {
+      "pool": "OSTR / SOL",
+      "pool_address": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc",
+      "scouted_at": "2026-12-20T10:13:15Z",
+      "return_pct": -62.01,
+      "paper_in_usd": 100,
+      "paper_out_usd": 37.99
+    },
+    {
+      "pool": "INSTAR / SOL",
+      "pool_address": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
+      "scouted_at": "2026-12-20T10:12:15Z",
+      "return_pct": -52.05,
+      "paper_in_usd": 100,
+      "paper_out_usd": 47.95
+    },
+    {
+      "pool": "Banthropic / SOL",
+      "pool_address": "CzGu3WootvgmcWvABbeqPWydzrQNbBXw9mt8rW7SWKvX",
+      "scouted_at": "2026-12-20T10:12:55Z",
+      "return_pct": -84.31,
+      "paper_in_usd": 100,
+      "paper_out_usd": 15.69
+    },
+    {
+      "pool": "WHOSRIGHT / SOL",
+      "pool_address": "FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn",
+      "scouted_at": "2026-12-20T10:13:01Z",
+      "return_pct": -62.99,
+      "paper_in_usd": 100,
+      "paper_out_usd": 37.01
+    },
+    {
+      "pool": "RATTLE / SOL",
+      "pool_address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
+      "scouted_at": "2026-12-20T10:12:48Z",
+      "return_pct": -59.16,
+      "paper_in_usd": 100,
+      "paper_out_usd": 40.84
+    },
+    {
+      "pool": "PEPEMAS / SOL",
+      "pool_address": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
+      "scouted_at": "2026-12-20T10:13:09Z",
+      "return_pct": -87.04,
+      "paper_in_usd": 100,
+      "paper_out_usd": 12.96
+    },
+    {
+      "pool": "LAMPORT / SOL",
+      "pool_address": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
+      "scouted_at": "2026-12-20T10:11:57Z",
+      "return_pct": -50.39,
+      "paper_in_usd": 100,
+      "paper_out_usd": 49.61
     }
   ]
 }
