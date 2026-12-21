@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-21T07:14:29Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-21T10:13:54Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "Cheese / SOL",
-      "pool_address": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a",
-      "price_usd": 0.0007170977085043476,
-      "risk_score": 96,
+      "pool": "SLOP / SOL",
+      "pool_address": "CMTGTyBMsny6sxCXsSFmXsL2v4E591xPZRND9uvmXcAu",
+      "price_usd": 9.346968412474342e-05,
+      "risk_score": 84,
       "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "SANTAMOUSE / SOL",
-      "pool_address": "CWx1sTWpgkKzLuHfBYo6zVYcq52LC2Z7QpuUdeYDc5SH",
-      "price_usd": 6.0746384808072245e-05,
-      "risk_score": 56,
-      "paper_eligible": true
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "price_usd": 0.0005595473663932291,
+      "risk_score": 65,
+      "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "LAMPORT / SOL",
-      "pool_address": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7",
+      "pool": "INSTAR / SOL",
+      "pool_address": "EpqFnqfWKbn2d3knHJAHSCi5do8t2pcYHXTHtjRXWGfw",
       "now": "WATCH",
       "reason": "only one factor passes"
     }
