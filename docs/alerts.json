@@ -1,51 +1,36 @@
 {
-  "generated_at": "2026-12-21T22:13:56Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-22T01:16:56Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
-      "type": "scout_dropped",
+      "type": "new_scout",
       "pool": "SOLC / SOL",
       "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "FROGBOY / SOL",
-      "pool_address": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "CLANKER / SOL",
-      "pool_address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
-      "price_usd": 0.0010226418929598833,
-      "risk_score": 45,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "PEARL / SOL",
-      "pool_address": "GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14",
-      "price_usd": 0.00048686541904189033,
-      "risk_score": 74,
+      "price_usd": 0.0018583913824608842,
+      "risk_score": 84,
       "paper_eligible": true
     },
     {
       "type": "new_scout",
+      "pool": "ZOL / SOL",
+      "pool_address": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
+      "price_usd": 9.301272090484183e-05,
+      "risk_score": 92,
+      "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
       "pool": "Rings / SOL",
       "pool_address": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
-      "price_usd": 0.0038243867254895095,
-      "risk_score": 80,
-      "paper_eligible": false
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "CLAUDIA / SOL",
-      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-      "price_usd": 0.009882137137820124,
-      "risk_score": 80,
+      "pool": "testicle / SOL",
+      "pool_address": "E616WShkSjxnyToCExYLhNWxyYraFqs1RTQz1gZ9ZDUk",
+      "price_usd": 0.0004942807718943347,
+      "risk_score": 85,
       "paper_eligible": false
     }
   ],
