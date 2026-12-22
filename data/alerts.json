@@ -1,13 +1,37 @@
 {
-  "generated_at": "2026-12-22T13:14:12Z",
+  "generated_at": "2026-12-22T16:15:43Z",
   "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "oli / SOL",
-      "pool_address": "8D4rwR74ZX6WrAfj4TdRrGnjmAK3XZtJiUAyjTPkxiDP",
-      "price_usd": 3.766859197647705e-05,
-      "risk_score": 74,
+      "pool": "Grinch / SOL",
+      "pool_address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+      "price_usd": 0.0006875764816215724,
+      "risk_score": 82,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "RYOSHI / SOL",
+      "pool_address": "C3Kosf4wtCryGXnUuD2JAVdHzTBesGVN1r684hSon9Cf",
+      "price_usd": 0.0001585209605274092,
+      "risk_score": 64,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "SPILLY / SOL",
+      "pool_address": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo",
+      "price_usd": 0.0010467817544308159,
+      "risk_score": 86,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "BANTHROPIC / SOL",
+      "pool_address": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
+      "price_usd": 0.0012110142079686352,
+      "risk_score": 100,
       "paper_eligible": true
     }
   ],
