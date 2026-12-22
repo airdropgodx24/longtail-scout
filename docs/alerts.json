@@ -1,37 +1,28 @@
 {
-  "generated_at": "2026-12-22T07:13:55Z",
-  "previous_scan_pools": 59,
+  "generated_at": "2026-12-22T10:13:51Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
-      "type": "new_scout",
-      "pool": "OBLIT / SOL",
-      "pool_address": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
-      "price_usd": 0.00018501833637099923,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "BANTHROPIC / SOL",
-      "pool_address": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
-      "price_usd": 0.0010792185712851672,
-      "risk_score": 100,
-      "paper_eligible": true
+      "type": "scout_dropped",
+      "pool": "MIRIN / SOL",
+      "pool_address": "5mShhnaiwna5kbQvStXnq3SrHmjhRnXdQdvwFTarLQ8X",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
       "type": "scout_dropped",
-      "pool": "LAURA / WBTC",
-      "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "pool": "BANTHROPIC / SOL",
+      "pool_address": "H6R7SCiasX8j79AVCy3sLK7PnWvjnSN889qZhVoQUPqt",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "CLAUDIA / SOL",
-      "pool_address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-      "price_usd": 0.009641649032632017,
-      "risk_score": 85,
-      "paper_eligible": false
+      "pool": "mihao / SOL",
+      "pool_address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "price_usd": 0.004428272500053237,
+      "risk_score": 88,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
