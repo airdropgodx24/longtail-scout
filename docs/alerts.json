@@ -1,38 +1,27 @@
 {
-  "generated_at": "2026-12-23T19:14:54Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-23T22:16:18Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
-      "type": "new_scout",
+      "type": "scout_dropped",
       "pool": "Parker / SOL",
       "pool_address": "E8hb42XqQLcQSQgHLfLmZUi4MtEkFmMrbEL6tRf9aRvz",
-      "price_usd": 3.208349099340471e-05,
-      "risk_score": 74,
-      "paper_eligible": true
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
-      "type": "new_scout",
-      "pool": "Pilly / PUMP",
-      "pool_address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
-      "price_usd": 0.0006219228590741249,
-      "risk_score": 100,
-      "paper_eligible": true
+      "type": "scout_dropped",
+      "pool": "SAPLING / ZEC",
+      "pool_address": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
-      "type": "new_scout",
-      "pool": "SOLC / SOL",
-      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "price_usd": 0.002046396813306954,
-      "risk_score": 94,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "GUAC / USDC",
-      "pool_address": "FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo",
-      "price_usd": 9.623074583550794e-09,
-      "risk_score": 50,
-      "paper_eligible": false
+      "type": "scout_dropped",
+      "pool": "GRIFFAIN / SOL",
+      "pool_address": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
