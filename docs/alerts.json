@@ -1,30 +1,36 @@
 {
-  "generated_at": "2026-12-23T13:13:46Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-23T16:15:59Z",
+  "previous_scan_pools": 52,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "GRINCH / SOL",
-      "pool_address": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
-      "price_usd": 0.0001244572434712624,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "SAPLING / ZEC",
-      "pool_address": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G",
-      "price_usd": 0.0013280953221762105,
-      "risk_score": 100,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "67 / SOL",
-      "pool_address": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6",
-      "price_usd": 0.001526616558467076,
-      "risk_score": 85,
+      "pool": "ZSHIB / ZEC",
+      "pool_address": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy",
+      "price_usd": 0.00015364904826671574,
+      "risk_score": 52,
       "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "ROBO / SOL",
+      "pool_address": "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4",
+      "price_usd": 8.89377917072579e-05,
+      "risk_score": 77,
+      "paper_eligible": false
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "Grinch / SOL",
+      "pool_address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
