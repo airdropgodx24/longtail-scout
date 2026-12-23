@@ -1,43 +1,37 @@
 {
-  "generated_at": "2026-12-22T22:17:21Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-23T01:14:10Z",
+  "previous_scan_pools": 59,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "Light / SOL",
-      "pool_address": "Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u",
-      "price_usd": 3.576752554771204e-05,
-      "risk_score": 84,
-      "paper_eligible": true
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "SOLC / SOL",
-      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "pool": "Qavvi / SOL",
+      "pool_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+      "price_usd": 0.00014589579275956519,
+      "risk_score": 92,
+      "paper_eligible": false
     },
     {
       "type": "new_scout",
-      "pool": "RATTLE / SOL",
-      "pool_address": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA",
-      "price_usd": 0.0001909672475490868,
-      "risk_score": 86,
+      "pool": "L2E / SOL",
+      "pool_address": "2MwKJFDMozyYN9amTj8wm9nxa5FiL79vfBcmXNCt4pRB",
+      "price_usd": 2.233877744915758e-05,
+      "risk_score": 0,
       "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "ZOL / SOL",
-      "pool_address": "58nMz19coFNTJWghuemQhTq84PE5xbVDZmBFdArmXrsU",
+      "pool": "Pilly / PUMP",
+      "pool_address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
-      "type": "scout_dropped",
-      "pool": "testicle / SOL",
-      "pool_address": "E616WShkSjxnyToCExYLhNWxyYraFqs1RTQz1gZ9ZDUk",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "price_usd": 0.001804379839745263,
+      "risk_score": 79,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
