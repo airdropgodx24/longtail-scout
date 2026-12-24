@@ -1,45 +1,27 @@
 {
-  "generated_at": "2026-12-24T01:14:09Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-24T04:16:18Z",
+  "previous_scan_pools": 59,
   "alerts": [
     {
-      "type": "new_scout",
+      "type": "scout_dropped",
       "pool": "Parker / SOL",
       "pool_address": "E8hb42XqQLcQSQgHLfLmZUi4MtEkFmMrbEL6tRf9aRvz",
-      "price_usd": 1.857472437089993e-05,
-      "risk_score": 62,
-      "paper_eligible": false
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "SOLG / SOL",
+      "pool_address": "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "PLAY / SOL",
-      "pool_address": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
-      "price_usd": 0.0004907955753185793,
-      "risk_score": 72,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "Monkey / SOL",
-      "pool_address": "CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe",
-      "price_usd": 0.00012468956437415202,
-      "risk_score": 76,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "AgenC / SOL",
-      "pool_address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
-      "price_usd": 0.002487078265498506,
-      "risk_score": 38,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "GRIFFAIN / SOL",
-      "pool_address": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
-      "price_usd": 0.007840449545320517,
-      "risk_score": 40,
+      "pool": "KM / SOL",
+      "pool_address": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X",
+      "price_usd": 0.00011977511516220295,
+      "risk_score": 85,
       "paper_eligible": false
     }
   ],
