@@ -1,29 +1,21 @@
 {
-  "generated_at": "2026-12-24T07:14:15Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-24T10:14:06Z",
+  "previous_scan_pools": 56,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "GPRO / GPRO",
-      "pool_address": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
-      "price_usd": 0.00019991446039312253,
+      "pool": "LEAR / OPENAI",
+      "pool_address": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
+      "price_usd": 0.00020219290668531764,
       "risk_score": 92,
       "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "ELONIUS / SOL",
-      "pool_address": "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7",
-      "price_usd": 0.00010522701968962923,
-      "risk_score": 67,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "Ladder / SOL",
-      "pool_address": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
-      "price_usd": 9.921012032532432e-05,
-      "risk_score": 84,
+      "pool": "LAURA / WBTC",
+      "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "price_usd": 0.0008780860334764666,
+      "risk_score": 100,
       "paper_eligible": true
     }
   ],
