@@ -1,21 +1,28 @@
 {
-  "generated_at": "2026-12-24T16:19:10Z",
+  "generated_at": "2026-12-24T19:14:01Z",
   "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "QSOLC / SOL",
-      "pool_address": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
-      "price_usd": 0.0007366079523132735,
-      "risk_score": 71,
-      "paper_eligible": false
+      "pool": "PAIR / SOL",
+      "pool_address": "DLmcggCMbDhkTk7SgQBbvnXMwNboFDXVdWhazzSXNG67",
+      "price_usd": 4.7077985764627014e-05,
+      "risk_score": 88,
+      "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "LEAR / OPENAI",
+      "pool_address": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "Grinch / SOL",
-      "pool_address": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
-      "price_usd": 0.00022130601043454496,
-      "risk_score": 96,
+      "pool": "JOB / SOL",
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "price_usd": 0.000961899851750375,
+      "risk_score": 100,
       "paper_eligible": true
     }
   ],
