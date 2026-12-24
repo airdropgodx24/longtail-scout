@@ -1,22 +1,13 @@
 {
-  "generated_at": "2026-12-24T10:14:06Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-24T13:16:40Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
-      "type": "new_scout",
-      "pool": "LEAR / OPENAI",
-      "pool_address": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
-      "price_usd": 0.00020219290668531764,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "LAURA / WBTC",
-      "pool_address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
-      "price_usd": 0.0008780860334764666,
-      "risk_score": 100,
-      "paper_eligible": true
+      "type": "scout_dropped",
+      "pool": "Qavvi / SOL",
+      "pool_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
