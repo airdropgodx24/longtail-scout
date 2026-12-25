@@ -1,11 +1,11 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 110,
-  "invested_usd": 11000,
-  "value_usd": 7355.71,
-  "pnl_usd": -3644.29,
-  "pnl_pct": -33.13,
-  "open_tracked": 6,
+  "settled_positions": 116,
+  "invested_usd": 11600,
+  "value_usd": 8074.74,
+  "pnl_usd": -3525.26,
+  "pnl_pct": -30.39,
+  "open_tracked": 5,
   "positions": [
     {
       "pool": "SANTAHAT / SOL",
@@ -886,6 +886,54 @@
       "return_pct": -29.36,
       "paper_in_usd": 100,
       "paper_out_usd": 70.64
+    },
+    {
+      "pool": "LEAR / OPENAI",
+      "pool_address": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
+      "scouted_at": "2026-12-24T10:13:48Z",
+      "return_pct": -68.57,
+      "paper_in_usd": 100,
+      "paper_out_usd": 31.43
+    },
+    {
+      "pool": "GPRO / GPRO",
+      "pool_address": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
+      "scouted_at": "2026-12-24T10:13:32Z",
+      "return_pct": -58.19,
+      "paper_in_usd": 100,
+      "paper_out_usd": 41.81
+    },
+    {
+      "pool": "Ladder / SOL",
+      "pool_address": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
+      "scouted_at": "2026-12-24T10:12:41Z",
+      "return_pct": -37.77,
+      "paper_in_usd": 100,
+      "paper_out_usd": 62.23
+    },
+    {
+      "pool": "PLAY / SOL",
+      "pool_address": "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS",
+      "scouted_at": "2026-12-24T10:12:57Z",
+      "return_pct": -7.26,
+      "paper_in_usd": 100,
+      "paper_out_usd": 92.74
+    },
+    {
+      "pool": "KM / SOL",
+      "pool_address": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X",
+      "scouted_at": "2026-12-24T10:13:55Z",
+      "return_pct": 313.74,
+      "paper_in_usd": 100,
+      "paper_out_usd": 413.74
+    },
+    {
+      "pool": "GUAC / USDC",
+      "pool_address": "FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo",
+      "scouted_at": "2026-12-24T10:13:03Z",
+      "return_pct": -22.92,
+      "paper_in_usd": 100,
+      "paper_out_usd": 77.08
     }
   ]
 }
