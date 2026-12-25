@@ -1,37 +1,29 @@
 {
-  "generated_at": "2026-12-25T13:14:07Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-25T16:16:37Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "STAMP / SOL",
-      "pool_address": "A9o3GM22HHXydbpJa1XKkXqMHnSH2qFScK1ut3LJTSTS",
-      "price_usd": 3.2625249764289275e-05,
-      "risk_score": 80,
-      "paper_eligible": true
+      "pool": "SANT / SOL",
+      "pool_address": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
+      "price_usd": 0.002121856580620524,
+      "risk_score": 86,
+      "paper_eligible": false
     },
     {
       "type": "new_scout",
-      "pool": "RACCT / SOL",
-      "pool_address": "HG4WsTzZGcKhVi6SRMAJvzrgPYH9RxDUFBhyFkSt7fnX",
-      "price_usd": 0.00012611049057867975,
-      "risk_score": 66,
-      "paper_eligible": true
+      "pool": "JESUS / SOL",
+      "pool_address": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
+      "price_usd": 0.00044990917847191635,
+      "risk_score": 81,
+      "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "Ladder / SOL",
-      "pool_address": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF",
+      "pool": "JOB / SOL",
+      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
       "now": "WATCH",
       "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "jellyjelly / SOL",
-      "pool_address": "3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
-      "price_usd": 0.02350400940007523,
-      "risk_score": 40,
-      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
