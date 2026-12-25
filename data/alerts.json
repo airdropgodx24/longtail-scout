@@ -1,29 +1,44 @@
 {
-  "generated_at": "2026-12-25T16:16:37Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-25T19:14:21Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
-      "type": "new_scout",
-      "pool": "SANT / SOL",
-      "pool_address": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
-      "price_usd": 0.002121856580620524,
-      "risk_score": 86,
-      "paper_eligible": false
+      "type": "scout_dropped",
+      "pool": "STAMP / SOL",
+      "pool_address": "A9o3GM22HHXydbpJa1XKkXqMHnSH2qFScK1ut3LJTSTS",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "JESUS / SOL",
-      "pool_address": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
-      "price_usd": 0.00044990917847191635,
-      "risk_score": 81,
+      "pool": "HELP / SOL",
+      "pool_address": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
+      "price_usd": 0.002014066699379653,
+      "risk_score": 11,
       "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "JOB / SOL",
-      "pool_address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "pool": "ZECT / ZEC",
+      "pool_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
       "now": "WATCH",
       "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "price_usd": 0.001775491075724929,
+      "risk_score": 94,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "three / SOL",
+      "pool_address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
+      "price_usd": 0.0006397320360729281,
+      "risk_score": 100,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
