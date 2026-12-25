@@ -1,53 +1,37 @@
 {
-  "generated_at": "2026-12-24T22:14:27Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-25T01:14:16Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "ZECT / ZEC",
-      "pool_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
-      "price_usd": 0.00021203495819504292,
-      "risk_score": 82,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "GOAT / SOL",
-      "pool_address": "6Kmx8Uvr8TjGP9J75QrWSRBTUAJmPQry3Re8CzsPwien",
-      "price_usd": 0.00012188755069681808,
-      "risk_score": 68,
-      "paper_eligible": true
+      "pool": "JESUS / SOL",
+      "pool_address": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
+      "price_usd": 7.458794028346275e-05,
+      "risk_score": 79,
+      "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "GPRO / GPRO",
-      "pool_address": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
+      "pool": "QSOLC / SOL",
+      "pool_address": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "Qavvi / SOL",
-      "pool_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
-      "price_usd": 0.0005715769790149977,
-      "risk_score": 95,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "CLANKER / SOL",
-      "pool_address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
-      "price_usd": 0.000124630075695176,
-      "risk_score": 36,
+      "pool": "LEAR / OPENAI",
+      "pool_address": "99YtSibApvg7ENYBAZHKJ2MZizDdkQJLEcD1ETUbRNsC",
+      "price_usd": 0.0002971052305248792,
+      "risk_score": 78,
       "paper_eligible": false
     },
     {
       "type": "new_scout",
-      "pool": "KM / SOL",
-      "pool_address": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X",
-      "price_usd": 0.0002530269894669446,
-      "risk_score": 90,
-      "paper_eligible": true
+      "pool": "ZOGE / ZEC",
+      "pool_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+      "price_usd": 0.0014935972180884051,
+      "risk_score": 54,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
