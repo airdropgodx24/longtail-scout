@@ -1,22 +1,20 @@
 {
-  "generated_at": "2026-12-25T04:14:42Z",
+  "generated_at": "2026-12-25T07:14:25Z",
   "previous_scan_pools": 59,
   "alerts": [
     {
-      "type": "new_scout",
-      "pool": "CLANKER / SOL",
-      "pool_address": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe",
-      "price_usd": 0.00016265720099829174,
-      "risk_score": 41,
-      "paper_eligible": false
+      "type": "scout_dropped",
+      "pool": "Qavvi / SOL",
+      "pool_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
-      "type": "new_scout",
-      "pool": "Imagine / SOL",
-      "pool_address": "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1",
-      "price_usd": 0.0017208741071998088,
-      "risk_score": 70,
-      "paper_eligible": false
+      "type": "scout_dropped",
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
