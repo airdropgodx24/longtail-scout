@@ -1,20 +1,45 @@
 {
-  "generated_at": "2026-12-25T07:14:25Z",
-  "previous_scan_pools": 59,
+  "generated_at": "2026-12-25T10:14:14Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
+      "type": "new_scout",
+      "pool": "2099 / SOL",
+      "pool_address": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
+      "price_usd": 0.0001958895928700687,
+      "risk_score": 92,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "JELLYT / SOL",
+      "pool_address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+      "price_usd": 0.0004977740717768152,
+      "risk_score": 90,
+      "paper_eligible": true
+    },
+    {
       "type": "scout_dropped",
-      "pool": "Qavvi / SOL",
-      "pool_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+      "pool": "PAIR / SOL",
+      "pool_address": "DLmcggCMbDhkTk7SgQBbvnXMwNboFDXVdWhazzSXNG67",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
-      "type": "scout_dropped",
-      "pool": "SOLC / SOL",
-      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "Qavvi / SOL",
+      "pool_address": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj",
+      "price_usd": 0.0003783786887126631,
+      "risk_score": 96,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "three / SOL",
+      "pool_address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
+      "price_usd": 0.0007337136958327862,
+      "risk_score": 100,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
