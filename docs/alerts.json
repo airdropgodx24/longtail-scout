@@ -1,25 +1,41 @@
 {
-  "generated_at": "2026-12-26T01:14:45Z",
-  "previous_scan_pools": 54,
+  "generated_at": "2026-12-26T04:14:22Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
+      "type": "new_scout",
+      "pool": "ZECARD / SOL",
+      "pool_address": "2xk2wpHMSFhe6fhVVHDRf9im5HcUKyRX6vSxWF6HmKpE",
+      "price_usd": 0.0002123981349965022,
+      "risk_score": 77,
+      "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "GOAT / SOL",
+      "pool_address": "4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP",
+      "price_usd": 0.00018636165979077793,
+      "risk_score": 76,
+      "paper_eligible": true
+    },
+    {
       "type": "scout_dropped",
-      "pool": "ZECT / ZEC",
-      "pool_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+      "pool": "SANT / SOL",
+      "pool_address": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "scout_dropped",
-      "pool": "SOLC / SOL",
-      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "pool": "JESUS / SOL",
+      "pool_address": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "scout_dropped",
-      "pool": "KM / SOL",
-      "pool_address": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X",
+      "pool": "2099 / SOL",
+      "pool_address": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
       "now": "WATCH",
       "reason": "only one factor passes"
     }
