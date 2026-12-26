@@ -1,29 +1,27 @@
 {
-  "generated_at": "2026-12-25T22:17:04Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-26T01:14:45Z",
+  "previous_scan_pools": 54,
   "alerts": [
     {
-      "type": "new_scout",
-      "pool": "TAPP / SOL",
-      "pool_address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-      "price_usd": 0.0007153723243346446,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
       "type": "scout_dropped",
-      "pool": "JESUS / SOL",
-      "pool_address": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
+      "pool": "ZECT / ZEC",
+      "pool_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
-      "type": "new_scout",
-      "pool": "ZECT / ZEC",
-      "pool_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
-      "price_usd": 0.00025614999689675845,
-      "risk_score": 100,
-      "paper_eligible": true
+      "type": "scout_dropped",
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "KM / SOL",
+      "pool_address": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
