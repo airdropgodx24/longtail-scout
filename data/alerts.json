@@ -1,36 +1,38 @@
 {
-  "generated_at": "2026-12-26T10:14:52Z",
-  "previous_scan_pools": 58,
+  "generated_at": "2026-12-26T13:15:02Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "FMM / SOL",
-      "pool_address": "H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP",
-      "price_usd": 5.705684187834397e-05,
-      "risk_score": 84,
+      "pool": "Freenet / SOL",
+      "pool_address": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
+      "price_usd": 0.00024700617949616606,
+      "risk_score": 88,
       "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "REPL / SOL",
-      "pool_address": "Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT",
-      "price_usd": 4.4423256124293674e-05,
-      "risk_score": 34,
+      "pool": "FlyTrader / SOL",
+      "pool_address": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
+      "price_usd": 0.00017065315002053535,
+      "risk_score": 92,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "CATE / SOL",
+      "pool_address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "price_usd": 0.01767887248829487,
+      "risk_score": 85,
       "paper_eligible": false
     },
     {
-      "type": "scout_dropped",
-      "pool": "HELP / SOL",
-      "pool_address": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "JELLYT / SOL",
-      "pool_address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "$1 / SOL",
+      "pool_address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+      "price_usd": 0.0006912921612395954,
+      "risk_score": 90,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."

@@ -1,10 +1,10 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 116,
-  "invested_usd": 11600,
-  "value_usd": 8074.74,
-  "pnl_usd": -3525.26,
-  "pnl_pct": -30.39,
+  "settled_positions": 121,
+  "invested_usd": 12100,
+  "value_usd": 8266.83,
+  "pnl_usd": -3833.17,
+  "pnl_pct": -31.68,
   "open_tracked": 5,
   "positions": [
     {
@@ -934,6 +934,46 @@
       "return_pct": -22.92,
       "paper_in_usd": 100,
       "paper_out_usd": 77.08
+    },
+    {
+      "pool": "2099 / SOL",
+      "pool_address": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
+      "scouted_at": "2026-12-25T10:13:16Z",
+      "return_pct": -88.23,
+      "paper_in_usd": 100,
+      "paper_out_usd": 11.77
+    },
+    {
+      "pool": "JELLYT / SOL",
+      "pool_address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+      "scouted_at": "2026-12-25T10:13:45Z",
+      "return_pct": -49.34,
+      "paper_in_usd": 100,
+      "paper_out_usd": 50.66
+    },
+    {
+      "pool": "JESUS / SOL",
+      "pool_address": "6RNuG2Pzfr5qHA5JUzXBqLn5m2MdfKHdJLCdnrpGFKN",
+      "scouted_at": "2026-12-25T10:11:49Z",
+      "return_pct": -96.39,
+      "paper_in_usd": 100,
+      "paper_out_usd": 3.61
+    },
+    {
+      "pool": "ZECT / ZEC",
+      "pool_address": "BD78xDvYTnxaGBCyttGisNMY6pmz5kdMTuZvDLQiB5mF",
+      "scouted_at": "2026-12-25T10:12:04Z",
+      "return_pct": -84.15,
+      "paper_in_usd": 100,
+      "paper_out_usd": 15.85
+    },
+    {
+      "pool": "ZOGE / ZEC",
+      "pool_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+      "scouted_at": "2026-12-25T10:12:44Z",
+      "return_pct": 10.2,
+      "paper_in_usd": 100,
+      "paper_out_usd": 110.2
     }
   ]
 }
