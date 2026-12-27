@@ -1,36 +1,37 @@
 {
-  "generated_at": "2026-12-27T16:17:07Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-27T19:17:57Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
-      "type": "scout_dropped",
-      "pool": "ZOGE / ZEC",
-      "pool_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "DEXDATA / SOL",
-      "pool_address": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
       "type": "new_scout",
-      "pool": "pippin / SOL",
-      "pool_address": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
-      "price_usd": 0.012269993046473728,
-      "risk_score": 40,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "OpiumBird / SOL",
-      "pool_address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
-      "price_usd": 0.0009963577421456095,
-      "risk_score": 90,
+      "pool": "DEX / SOL",
+      "pool_address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
+      "price_usd": 3.309942327675769e-05,
+      "risk_score": 88,
       "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "Pilly / PUMP",
+      "pool_address": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D",
+      "price_usd": 0.0009693259649335412,
+      "risk_score": 100,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "PINO / SOL",
+      "pool_address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+      "price_usd": 0.0017876067163966095,
+      "risk_score": 94,
+      "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "$1 / SOL",
+      "pool_address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
