@@ -79,14 +79,14 @@
       <p class="tag">An agent that reads the Solana long tail and shows its work. Every token it flags carries the live numbers behind the call, checked against Solana itself.</p>
       <p class="tag" style="margin-top:10px; font-weight:700; color:#14f195;">Not financial advice. No trades placed. The agent publishes what it sees; every decision stays with you.</p>
     </div>
-    <div class="live-pill"><span class="pill">LIVE SCAN</span><span class="when">run 2026-12-27 04:14:48 UTC</span></div>
+    <div class="live-pill"><span class="pill">LIVE SCAN</span><span class="when">run 2026-12-27 07:17:54 UTC</span></div>
   </div>
 </div>
 <div class="wrap">
 <section class="stats">
-  <div class="stat"><div class="n">14</div><div class="l">scouted this run</div></div>
-  <div class="stat"><div class="n">8</div><div class="l">watchlist only</div></div>
-  <div class="stat"><div class="n">38</div><div class="l">passed over</div></div>
+  <div class="stat"><div class="n">11</div><div class="l">scouted this run</div></div>
+  <div class="stat"><div class="n">12</div><div class="l">watchlist only</div></div>
+  <div class="stat"><div class="n">37</div><div class="l">passed over</div></div>
   <div class="stat"><div class="n">60</div><div class="l">pools scanned</div></div>
 </section>
 
@@ -109,7 +109,7 @@
   </div>
   <div class="panel">
     <h2>Published discipline</h2>
-    <p>60 pools scanned, 60 scored with receipts, 14 scouted. One factor alone never scouts. A token in freefall (down more than 30% in 24h) can only reach the watchlist, never a scout.</p>
+    <p>60 pools scanned, 60 scored with receipts, 11 scouted. One factor alone never scouts. A token in freefall (down more than 30% in 24h) can only reach the watchlist, never a scout.</p>
   </div>
 </section>
 
@@ -124,162 +124,54 @@
 <p class="howto-note"><strong>How to verify any call:</strong> each receipt links the pool on GeckoTerminal and the token on Solscan. The price, liquidity, volume, trader count and the mint-authority check were all recorded at the time shown; open the links and check them yourself. ledger.json holds the latest scan only; git history and data/settlement.json in the repo are the cross-run record. <strong>Honest limits:</strong> a SCOUT passed traction checks and had mint and freeze authority revoked when checked. Revoked authorities do not stop liquidity leaving — it is not a prediction that the price goes up, and the settled track record in the repo shows most SCOUTs fell. The calibration panel above says plainly what the momentum signal did and did not do over the last week.</p>
 </div></details>
 
-<h2 class="section">Scouted — 14 tokens</h2>
+<h2 class="section">Scouted — 11 tokens</h2>
 <p class="section-sub">Both factors passed. Newest pools first.</p>
 
   <article class="receipt is-fired">
     <div class="r-top"><span class="badge fired">SCOUT</span>
     <span class="r-status">traction and safety both pass</span></div>
-    <h3><a href="https://www.geckoterminal.com/solana/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg" target="_blank" rel="noopener">1SOL / SOL</a></h3>
-    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg" target="_blank" rel="noopener">7HYeEa8BZoKK…</a>
-    · pumpswap · age 5.74h · checked 2026-12-27T04:14:21Z
-    · <a href="https://solscan.io/token/77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump" target="_blank" rel="noopener">Solscan</a></p>
-    <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.00017518881</strong></div>
-      <div><span class="k">24h change</span><br><strong>-5.8%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$27.9k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.42M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$176.3k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>8770</strong></div>
-    </div>
-    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.158</p>
-    
-    <div class="trader">
-      <p class="r-safety"><strong>Risk score 78/100 — lower risk</strong>
-      · LP: LP burned (verified) · GT 52
-      · honeypot: unknown</p>
-      <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>6712</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>18.6%</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>2.1%</strong></div>
-        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>50.97x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>1.66x</strong></div>
-      </div>
-      <p class="r-safety"><strong>Paper plan:</strong> eligible
-      · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.71% / $500 3.47%<br>
-      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
-      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
-      <details><summary>Trader memo — flow, holders, risk deductions</summary>
-        <div class="r-detail">
-        <div class="table-wrap"><table class="pass">
-        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-11.7%</td><td>$9.9k</td><td>627 / 502</td><td>55.5%</td></tr><tr><td>m15</td><td>-20.9%</td><td>$20.1k</td><td>1409 / 1068</td><td>56.9%</td></tr><tr><td>h1</td><td>-69.1%</td><td>$98.4k</td><td>9477 / 4960</td><td>65.6%</td></tr><tr><td>h6</td><td>-5.8%</td><td>$1.42M</td><td>53854 / 27856</td><td>65.9%</td></tr><tr><td>h24</td><td>-5.8%</td><td>$1.42M</td><td>53854 / 27856</td><td>65.9%</td></tr></table></div>
-        <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
-        · creator onchain DdacY6GcC1TN
-        · developer 4MUizXRtKDg2</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 7HYeEa8BZo… 5.4% · LP</li><li>#2 A9bdSvhwAX… 2.1%</li><li>#3 FXPsBnQEBQ… 2.1%</li><li>#4 XGVewV3ghu… 2.1%</li><li>#5 RhXL38UcXV… 2.1%</li><li>#6 DXtCXi95s1… 2.1%</li><li>#7 6n2ufEwRaJ… 2.1%</li><li>#8 5oLGgMsgcd… 2.1%</li><li>#9 9RDxgzKss3… 2.1%</li><li>#10 6nyPKtRDvV… 2.1%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-4 liquidity under $50k</li><li>-10 down 69% in 1h</li><li>-8 pool under 6h old</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
-        </div>
-      </details>
-    </div>
-    <details><summary>Factor checks</summary>
-      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
-      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
-    </details>
-  </article>
-  <article class="receipt is-fired">
-    <div class="r-top"><span class="badge fired">SCOUT</span>
-    <span class="r-status">traction and safety both pass</span></div>
-    <h3><a href="https://www.geckoterminal.com/solana/pools/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF" target="_blank" rel="noopener">ZANT / SOL</a></h3>
-    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF" target="_blank" rel="noopener">4sef85vCU9NE…</a>
-    · pumpswap · age 9.92h · checked 2026-12-27T04:13:14Z
-    · <a href="https://solscan.io/token/dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump" target="_blank" rel="noopener">Solscan</a></p>
-    <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.00019359581</strong></div>
-      <div><span class="k">24h change</span><br><strong>+352.5%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$47.6k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.84M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$188.5k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>8398</strong></div>
-    </div>
-    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.2527</p>
-    
-    <div class="trader">
-      <p class="r-safety"><strong>Risk score 77/100 — lower risk</strong>
-      · LP: LP outstanding · GT 51
-      · honeypot: unknown</p>
-      <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>3220</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>8.2%</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>0.9%</strong></div>
-        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>38.63x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>1.11x</strong></div>
-      </div>
-      <p class="r-safety"><strong>Paper plan:</strong> not eligible
-      · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.42% / $500 2.06%<br>
-      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
-      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
-      <details><summary>Trader memo — flow, holders, risk deductions</summary>
-        <div class="r-detail">
-        <div class="table-wrap"><table class="pass">
-        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+1.0%</td><td>$2.5k</td><td>236 / 352</td><td>40.1%</td></tr><tr><td>m15</td><td>+7.5%</td><td>$6.6k</td><td>699 / 941</td><td>42.6%</td></tr><tr><td>h1</td><td>+8.5%</td><td>$85.5k</td><td>3356 / 3406</td><td>49.6%</td></tr><tr><td>h6</td><td>-61.8%</td><td>$865.9k</td><td>27577 / 19965</td><td>58.0%</td></tr><tr><td>h24</td><td>+352.5%</td><td>$1.84M</td><td>51354 / 33956</td><td>60.2%</td></tr></table></div>
-        <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
-        · creator onchain HvSkwPcbi3ja
-        · developer Ht62StajmJBs</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 4sef85vCU9… 13.6% · LP</li><li>#2 2zdgajqKwB… 0.9%</li><li>#3 DRJJf2Vxar… 0.9%</li><li>#4 CZxeB5YMTu… 0.9%</li><li>#5 HVfk4hRzsv… 0.9%</li><li>#6 Hd6YLN1Jso… 0.9%</li><li>#7 91DLFsX8PP… 0.9%</li><li>#8 EjG4k8PWZj… 0.9%</li><li>#9 CxnfHfhhaU… 0.9%</li><li>#10 6Qsmr7hPN1… 0.9%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-4 liquidity under $50k</li><li>-15 LP tokens outstanding, lock unverified</li><li>-4 pool under 24h old</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
-        </div>
-      </details>
-    </div>
-    <details><summary>Factor checks</summary>
-      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
-      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
-    </details>
-  </article>
-  <article class="receipt is-fired">
-    <div class="r-top"><span class="badge fired">SCOUT</span>
-    <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH" target="_blank" rel="noopener">DEX / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH" target="_blank" rel="noopener">2rx1YEp73JBU…</a>
-    · pumpswap · age 16.09h · checked 2026-12-27T04:12:30Z
+    · pumpswap · age 19.12h · checked 2026-12-27T07:14:14Z
     · <a href="https://solscan.io/token/EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$4.2051435e-05</strong></div>
-      <div><span class="k">24h change</span><br><strong>+65.3%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$13.5k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$960.7k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$42.0k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>4675</strong></div>
+      <div><span class="k">Price</span><br><strong>$7.2565444e-05</strong></div>
+      <div><span class="k">24h change</span><br><strong>+185.2%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$18.3k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.03M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$72.4k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>4901</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.3214</p>
+    · reserve/FDV 0.2531</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 84/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 47
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>725</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>18.0%</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>2.8%</strong></div>
+        <div><span class="k">Holders</span><br><strong>743</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>19.6%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>3.7%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>71.23x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.18x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>55.95x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.16x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> eligible
-      · size $67.44 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 1.46% / $500 6.9%<br>
+      · size $91.64 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 1.08% / $500 5.17%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.2%</td><td>$1.4k</td><td>21 / 17</td><td>55.3%</td></tr><tr><td>m15</td><td>+15.1%</td><td>$2.9k</td><td>46 / 38</td><td>54.8%</td></tr><tr><td>h1</td><td>+34.3%</td><td>$7.1k</td><td>123 / 107</td><td>53.5%</td></tr><tr><td>h6</td><td>-32.5%</td><td>$62.3k</td><td>945 / 752</td><td>55.7%</td></tr><tr><td>h24</td><td>+65.3%</td><td>$960.7k</td><td>17120 / 13535</td><td>55.8%</td></tr></table></div>
+        <tr><td>m5</td><td>+1.6%</td><td>$207</td><td>1 / 6</td><td>14.3%</td></tr><tr><td>m15</td><td>+6.4%</td><td>$909</td><td>9 / 17</td><td>34.6%</td></tr><tr><td>h1</td><td>+3.7%</td><td>$6.8k</td><td>96 / 66</td><td>59.3%</td></tr><tr><td>h6</td><td>+26.2%</td><td>$101.9k</td><td>1422 / 1098</td><td>56.4%</td></tr><tr><td>h24</td><td>+185.2%</td><td>$1.03M</td><td>17963 / 14180</td><td>55.9%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain Ahw2VeXeit46
         · developer 4goiKypbLAEb</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 2rx1YEp73J… 19.0% · LP</li><li>#2 44vNhaRyrT… 2.8%</li><li>#3 BmG51YpjaU… 2.8%</li><li>#4 HeVyvcQByj… 2.2%</li><li>#5 7jKgCQSwvb… 1.8%</li><li>#6 78vk3VChs1… 1.8%</li><li>#7 8JW7dLyszV… 1.7%</li><li>#8 3UA1wmR7vM… 1.7%</li><li>#9 DHRnWjjPEp… 1.6%</li><li>#10 DRpdgYKWm6… 1.6%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-4 725 holders</li><li>-8 liquidity under $25k</li><li>-4 pool under 24h old</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 2rx1YEp73J… 13.8% · LP</li><li>#2 AH75Bn6QHS… 3.7%</li><li>#3 44vNhaRyrT… 2.8%</li><li>#4 BmG51YpjaU… 2.8%</li><li>#5 5A2u7DxYoN… 1.8%</li><li>#6 78vk3VChs1… 1.8%</li><li>#7 8JW7dLyszV… 1.7%</li><li>#8 TopX4Zh2s7… 1.7%</li><li>#9 3UA1wmR7vM… 1.7%</li><li>#10 DHRnWjjPEp… 1.6%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-4 743 holders</li><li>-8 liquidity under $25k</li><li>-4 pool under 24h old</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
@@ -294,46 +186,46 @@
     <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx" target="_blank" rel="noopener">Freenet / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx" target="_blank" rel="noopener">3RU5s2zzUJ21…</a>
-    · pumpswap · age 19.4h · checked 2026-12-27T04:12:13Z
+    · pumpswap · age 22.43h · checked 2026-12-27T07:13:57Z
     · <a href="https://solscan.io/token/4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$5.684209e-05</strong></div>
-      <div><span class="k">24h change</span><br><strong>+129.6%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$17.6k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$2.90M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$55.7k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>10226</strong></div>
+      <div><span class="k">Price</span><br><strong>$4.4520913e-05</strong></div>
+      <div><span class="k">24h change</span><br><strong>+79.8%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$15.6k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$2.92M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$43.6k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>10307</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.3155</p>
+    · reserve/FDV 0.3573</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 88/100 — lower risk</strong>
+      <p class="r-safety"><strong>Risk score 83/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 49
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>1492</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>19.9%</strong></div>
+        <div><span class="k">Holders</span><br><strong>1432</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>18.3%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>4.8%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>164.67x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.04x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>187.07x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.05x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> eligible
-      · size $87.91 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 1.12% / $500 5.38%<br>
+      · size $77.97 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 1.27% / $500 6.03%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.4%</td><td>$71</td><td>3 / 2</td><td>60.0%</td></tr><tr><td>m15</td><td>-3.0%</td><td>$1.8k</td><td>48 / 24</td><td>66.7%</td></tr><tr><td>h1</td><td>-19.0%</td><td>$5.1k</td><td>133 / 97</td><td>57.8%</td></tr><tr><td>h6</td><td>-17.9%</td><td>$68.6k</td><td>1115 / 1044</td><td>51.6%</td></tr><tr><td>h24</td><td>+129.6%</td><td>$2.90M</td><td>45143 / 35056</td><td>56.3%</td></tr></table></div>
+        <tr><td>m5</td><td>-0.7%</td><td>$592</td><td>7 / 8</td><td>46.7%</td></tr><tr><td>m15</td><td>+1.2%</td><td>$2.5k</td><td>32 / 45</td><td>41.6%</td></tr><tr><td>h1</td><td>+5.4%</td><td>$6.1k</td><td>117 / 142</td><td>45.2%</td></tr><tr><td>h6</td><td>-32.2%</td><td>$36.7k</td><td>789 / 688</td><td>53.4%</td></tr><tr><td>h24</td><td>+79.8%</td><td>$2.92M</td><td>45623 / 35453</td><td>56.3%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain DCfxjpsWgxk3
         · developer 9LUgfzet43Zd</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 3RU5s2zzUJ… 16.3% · LP</li><li>#2 DFZYHaTZiR… 4.8%</li><li>#3 BmG51YpjaU… 2.1%</li><li>#4 AmpmyC9C7k… 2.1%</li><li>#5 3K5NFbxsij… 2.0%</li><li>#6 7KDdH4Lsio… 2.0%</li><li>#7 C5FuhpiezH… 1.9%</li><li>#8 FSUXyUKbTJ… 1.9% · Pool Authority</li><li>#9 BwRFwsE1bU… 1.9%</li><li>#10 EhSeHYLmrU… 1.4%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-8 liquidity under $25k</li><li>-4 pool under 24h old</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 3RU5s2zzUJ… 19.5% · LP</li><li>#2 DFZYHaTZiR… 4.8%</li><li>#3 BmG51YpjaU… 2.1%</li><li>#4 AmpmyC9C7k… 2.1%</li><li>#5 3K5NFbxsij… 2.0%</li><li>#6 7KDdH4Lsio… 2.0%</li><li>#7 C5FuhpiezH… 1.9%</li><li>#8 8xMHEC2GeC… 1.9% · LP</li><li>#9 BwRFwsE1bU… 1.9%</li><li>#10 5MUZM5nL2S… 1.6%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-8 liquidity under $25k</li><li>-5 1h flow slightly sell-heavy (45% buys)</li><li>-4 pool under 24h old</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
@@ -348,100 +240,46 @@
     <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz" target="_blank" rel="noopener">FlyTrader / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz" target="_blank" rel="noopener">AjZjdVYBcEAp…</a>
-    · pumpswap · age 22.75h · checked 2026-12-27T04:12:04Z
+    · pumpswap · age 25.78h · checked 2026-12-27T07:13:48Z
     · <a href="https://solscan.io/token/8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$5.9937611e-05</strong></div>
-      <div><span class="k">24h change</span><br><strong>+132.0%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$18.0k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.98M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$58.8k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>7680</strong></div>
+      <div><span class="k">Price</span><br><strong>$7.1396447e-05</strong></div>
+      <div><span class="k">24h change</span><br><strong>+36.2%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$19.7k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.28M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$70.1k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>5621</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.3063</p>
+    · reserve/FDV 0.2817</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 88/100 — lower risk</strong>
+      <p class="r-safety"><strong>Risk score 92/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 48
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>1532</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>11.9%</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>1.7%</strong></div>
+        <div><span class="k">Holders</span><br><strong>1558</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>13.2%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>1.9%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>110.08x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.21x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>64.7x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.2x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> eligible
-      · size $90.1 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 1.1% / $500 5.26%<br>
+      · size $98.71 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 1.0% / $500 4.82%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-4.3%</td><td>$600</td><td>7 / 12</td><td>36.8%</td></tr><tr><td>m15</td><td>-2.2%</td><td>$2.3k</td><td>44 / 29</td><td>60.3%</td></tr><tr><td>h1</td><td>-23.9%</td><td>$17.3k</td><td>213 / 157</td><td>57.6%</td></tr><tr><td>h6</td><td>-29.2%</td><td>$121.9k</td><td>1734 / 1502</td><td>53.6%</td></tr><tr><td>h24</td><td>+132.0%</td><td>$1.98M</td><td>28633 / 23628</td><td>54.8%</td></tr></table></div>
+        <tr><td>m5</td><td>-6.2%</td><td>$1.5k</td><td>20 / 11</td><td>64.5%</td></tr><tr><td>m15</td><td>-5.7%</td><td>$2.5k</td><td>45 / 20</td><td>69.2%</td></tr><tr><td>h1</td><td>-18.5%</td><td>$10.6k</td><td>185 / 110</td><td>62.7%</td></tr><tr><td>h6</td><td>+27.8%</td><td>$96.1k</td><td>1364 / 1144</td><td>54.4%</td></tr><tr><td>h24</td><td>+36.2%</td><td>$1.28M</td><td>17787 / 14059</td><td>55.9%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain HF8rouWNjGdY
         · developer J98XWJ7DMKGy</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 AjZjdVYBcE… 15.9% · LP</li><li>#2 7WFbxGGUL5… 1.7%</li><li>#3 EhSeHYLmrU… 1.6%</li><li>#4 BAtbys2bEr… 1.5%</li><li>#5 997fyebtdD… 1.3%</li><li>#6 CtdNdDrpFx… 1.2%</li><li>#7 3Dj1sQgDNn… 1.2%</li><li>#8 EMZ5hWE28N… 1.1%</li><li>#9 9CzwfwsCF2… 1.1%</li><li>#10 DxFSuzVrAB… 1.1%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-8 liquidity under $25k</li><li>-4 pool under 24h old</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
-        </div>
-      </details>
-    </div>
-    <details><summary>Factor checks</summary>
-      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
-      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
-    </details>
-  </article>
-  <article class="receipt is-fired">
-    <div class="r-top"><span class="badge fired">SCOUT</span>
-    <span class="r-status">traction and safety both pass</span></div>
-    <h3><a href="https://www.geckoterminal.com/solana/pools/H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP" target="_blank" rel="noopener">FMM / SOL</a></h3>
-    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP" target="_blank" rel="noopener">H6undvr8T4ZC…</a>
-    · pumpswap · age 23.47h · checked 2026-12-27T04:12:38Z
-    · <a href="https://solscan.io/token/CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump" target="_blank" rel="noopener">Solscan</a></p>
-    <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$2.1491127e-05</strong></div>
-      <div><span class="k">24h change</span><br><strong>-11.0%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$10.1k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.98M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$21.3k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>6850</strong></div>
-    </div>
-    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.4737</p>
-    
-    <div class="trader">
-      <p class="r-safety"><strong>Risk score 84/100 — lower risk</strong>
-      · LP: LP burned (verified) · GT 47
-      · honeypot: unknown</p>
-      <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>901</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>16.6%</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>2.5%</strong></div>
-        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>196.3x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.05x</strong></div>
-      </div>
-      <p class="r-safety"><strong>Paper plan:</strong> eligible
-      · size $50.43 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 1.94% / $500 9.02%<br>
-      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
-      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
-      <details><summary>Trader memo — flow, holders, risk deductions</summary>
-        <div class="r-detail">
-        <div class="table-wrap"><table class="pass">
-        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-1.6%</td><td>$30</td><td>2 / 3</td><td>40.0%</td></tr><tr><td>m15</td><td>-17.6%</td><td>$622</td><td>11 / 14</td><td>44.0%</td></tr><tr><td>h1</td><td>+18.9%</td><td>$4.2k</td><td>84 / 64</td><td>56.8%</td></tr><tr><td>h6</td><td>+19.3%</td><td>$16.5k</td><td>326 / 305</td><td>51.7%</td></tr><tr><td>h24</td><td>-11.0%</td><td>$1.98M</td><td>27854 / 22696</td><td>55.1%</td></tr></table></div>
-        <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
-        · creator onchain CDXwvVXTXTyp
-        · developer 6WPP2EgyGRro</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 H6undvr8T4… 25.9% · LP</li><li>#2 BGBC9kXrWu… 2.5%</li><li>#3 oMz84N37iF… 2.0%</li><li>#4 4JVung6swS… 1.9%</li><li>#5 7ZL843vZpR… 1.9%</li><li>#6 3jsLxxjDg3… 1.8%</li><li>#7 MoeTtArerZ… 1.8%</li><li>#8 EpnMWqvGQb… 1.7%</li><li>#9 HnqDKYxUvG… 1.5%</li><li>#10 H7cQKaSaPo… 1.4%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-4 901 holders</li><li>-8 liquidity under $25k</li><li>-4 pool under 24h old</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 AjZjdVYBcE… 13.6% · LP</li><li>#2 Cb1KRVoNKn… 1.9%</li><li>#3 7WFbxGGUL5… 1.7%</li><li>#4 ERcbmoDsdb… 1.7%</li><li>#5 EhSeHYLmrU… 1.6%</li><li>#6 BAtbys2bEr… 1.5%</li><li>#7 CtdNdDrpFx… 1.2%</li><li>#8 3Dj1sQgDNn… 1.2%</li><li>#9 EMZ5hWE28N… 1.1%</li><li>#10 9CzwfwsCF2… 1.1%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-8 liquidity under $25k</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
@@ -456,45 +294,45 @@
     <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC" target="_blank" rel="noopener">SOLC / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC" target="_blank" rel="noopener">3EEzxPgc5z3E…</a>
-    · pumpswap · age 147.75h · checked 2026-12-27T04:13:40Z
+    · pumpswap · age 150.79h · checked 2026-12-27T07:15:44Z
     · <a href="https://solscan.io/token/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0011741767</strong></div>
-      <div><span class="k">24h change</span><br><strong>-14.8%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$100.8k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$407.1k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$1.14M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>2213</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.0012248253</strong></div>
+      <div><span class="k">24h change</span><br><strong>-12.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$101.9k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$370.5k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$1.18M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>2069</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.0886</p>
+    · reserve/FDV 0.0864</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 94/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 58
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>10308</strong></div>
+        <div><span class="k">Holders</span><br><strong>10266</strong></div>
         <div><span class="k">Top-10 non-LP</span><br><strong>19.6%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>6.8%</strong></div>
-        <div><span class="k">Developer</span><br><strong>0.3%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>4.04x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.36x</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.4%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>3.64x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.34x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.2% / $500 0.98%<br>
+      · est. slippage $100 0.2% / $500 0.97%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.9%</td><td>$195</td><td>2 / 2</td><td>50.0%</td></tr><tr><td>m15</td><td>+1.0%</td><td>$876</td><td>13 / 6</td><td>68.4%</td></tr><tr><td>h1</td><td>+4.3%</td><td>$6.0k</td><td>105 / 42</td><td>71.4%</td></tr><tr><td>h6</td><td>-4.3%</td><td>$77.2k</td><td>1119 / 498</td><td>69.2%</td></tr><tr><td>h24</td><td>-14.8%</td><td>$407.1k</td><td>5879 / 2662</td><td>68.8%</td></tr></table></div>
+        <tr><td>m5</td><td>-0.4%</td><td>$24</td><td>7 / 5</td><td>58.3%</td></tr><tr><td>m15</td><td>+1.8%</td><td>$777</td><td>16 / 10</td><td>61.5%</td></tr><tr><td>h1</td><td>+6.2%</td><td>$5.3k</td><td>101 / 40</td><td>71.6%</td></tr><tr><td>h6</td><td>-3.0%</td><td>$57.6k</td><td>895 / 331</td><td>73.0%</td></tr><tr><td>h24</td><td>-12.0%</td><td>$370.5k</td><td>5422 / 2478</td><td>68.6%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain 6z2NnLQtoHfH
         · developer 2w3zDW2e1KjY</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 FJFXW75Mtu… 6.8%</li><li>#2 3EEzxPgc5z… 4.5% · LP</li><li>#3 BxSyCeHn7v… 3.0%</li><li>#4 3AS5FDRK3L… 2.1%</li><li>#5 DoDVVWc1V2… 2.0% · LP</li><li>#6 7Xdnv57bKn… 1.7%</li><li>#7 Ehit5gDYcR… 1.7%</li><li>#8 D6DBukvwHn… 1.6%</li><li>#9 BoAdPDLSFS… 1.3%</li><li>#10 D8Mcv9RcLJ… 1.2%</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 FJFXW75Mtu… 6.8%</li><li>#2 3EEzxPgc5z… 4.4% · LP</li><li>#3 BxSyCeHn7v… 3.0%</li><li>#4 3AS5FDRK3L… 2.1%</li><li>#5 DoDVVWc1V2… 1.8% · LP</li><li>#6 7Xdnv57bKn… 1.7%</li><li>#7 Ehit5gDYcR… 1.7%</li><li>#8 D6DBukvwHn… 1.7%</li><li>#9 BoAdPDLSFS… 1.3%</li><li>#10 D8Mcv9RcLJ… 1.2%</li></ul>
         <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 7%</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
@@ -508,102 +346,48 @@
   <article class="receipt is-fired">
     <div class="r-top"><span class="badge fired">SCOUT</span>
     <span class="r-status">traction and safety both pass</span></div>
-    <h3><a href="https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo" target="_blank" rel="noopener">TWO / SOL</a></h3>
-    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo" target="_blank" rel="noopener">HdngvFTYVLFE…</a>
-    · pumpswap · age 424.07h · checked 2026-12-27T04:14:41Z
-    · <a href="https://solscan.io/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump" target="_blank" rel="noopener">Solscan</a></p>
-    <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0012192135</strong></div>
-      <div><span class="k">24h change</span><br><strong>-8.6%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$110.0k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$95.8k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$1.17M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>608</strong></div>
-    </div>
-    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.0941</p>
-    
-    <div class="trader">
-      <p class="r-safety"><strong>Risk score 90/100 — lower risk</strong>
-      · LP: LP burned (verified) · GT 81
-      · honeypot: unknown</p>
-      <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>11546</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>17.6%</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>3.8%</strong></div>
-        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>0.87x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.21x</strong></div>
-      </div>
-      <p class="r-safety"><strong>Paper plan:</strong> not eligible
-      · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.18% / $500 0.9%<br>
-      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
-      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
-      <details><summary>Trader memo — flow, holders, risk deductions</summary>
-        <div class="r-detail">
-        <div class="table-wrap"><table class="pass">
-        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+0.0%</td><td>$4</td><td>0 / 1</td><td>0.0%</td></tr><tr><td>m15</td><td>-0.7%</td><td>$118</td><td>1 / 2</td><td>33.3%</td></tr><tr><td>h1</td><td>+0.1%</td><td>$837</td><td>6 / 11</td><td>35.3%</td></tr><tr><td>h6</td><td>-0.8%</td><td>$14.0k</td><td>130 / 111</td><td>53.9%</td></tr><tr><td>h24</td><td>-8.6%</td><td>$95.8k</td><td>979 / 575</td><td>63.0%</td></tr></table></div>
-        <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
-        · creator onchain 7WZcbQktBy45
-        · developer 2ukWGyTkmnE5</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 HdngvFTYVL… 4.7% · LP</li><li>#2 9BMzTpSo4U… 3.8%</li><li>#3 6K6BvEW131… 2.8%</li><li>#4 ABnCGv5BPr… 2.3%</li><li>#5 5hvWbBdyAw… 1.7%</li><li>#6 DYj6aHAvJT… 1.7%</li><li>#7 BiNNj1wQzJ… 1.4%</li><li>#8 2FzvoBDxMa… 1.3%</li><li>#9 D8UUqs1N5D… 1.3%</li><li>#10 ARL8jqAyxK… 1.3%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-10 sellers dominate 1h flow (35% buys)</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✗ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
-        </div>
-      </details>
-    </div>
-    <details><summary>Factor checks</summary>
-      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
-      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
-    </details>
-  </article>
-  <article class="receipt is-fired">
-    <div class="r-top"><span class="badge fired">SCOUT</span>
-    <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye" target="_blank" rel="noopener">ZOGE / ZEC</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye" target="_blank" rel="noopener">uQSejNKHSTUS…</a>
-    · raydium · age 461.72h · checked 2026-12-27T04:14:14Z
+    · raydium · age 464.78h · checked 2026-12-27T07:17:44Z
     · <a href="https://solscan.io/token/61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0018224702</strong></div>
-      <div><span class="k">24h change</span><br><strong>-2.0%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$93.7k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$98.5k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$1.82M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>2452</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.0017003444</strong></div>
+      <div><span class="k">24h change</span><br><strong>-3.6%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$91.1k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$97.9k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$1.70M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>2435</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.0515</p>
+    · reserve/FDV 0.0536</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 54/100 — high risk</strong>
       · LP: unverified · GT 29
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>16901</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>25.3%</strong></div>
+        <div><span class="k">Holders</span><br><strong>16904</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>25.4%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>5.4%</strong></div>
         <div><span class="k">Developer</span><br><strong>unverified</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>1.05x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>1.09x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>1.08x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.35x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.21% / $500 1.06%<br>
+      · est. slippage $100 0.22% / $500 1.09%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.3%</td><td>$98</td><td>0 / 30</td><td>0.0%</td></tr><tr><td>m15</td><td>-0.3%</td><td>$557</td><td>3 / 90</td><td>3.2%</td></tr><tr><td>h1</td><td>-0.2%</td><td>$4.5k</td><td>30 / 357</td><td>7.8%</td></tr><tr><td>h6</td><td>-8.7%</td><td>$29.3k</td><td>164 / 1958</td><td>7.7%</td></tr><tr><td>h24</td><td>-2.0%</td><td>$98.5k</td><td>590 / 8416</td><td>6.6%</td></tr></table></div>
+        <tr><td>m5</td><td>-0.7%</td><td>$45</td><td>0 / 30</td><td>0.0%</td></tr><tr><td>m15</td><td>-0.2%</td><td>$84</td><td>0 / 86</td><td>0.0%</td></tr><tr><td>h1</td><td>-5.2%</td><td>$1.4k</td><td>6 / 351</td><td>1.7%</td></tr><tr><td>h6</td><td>-6.4%</td><td>$16.7k</td><td>107 / 2107</td><td>4.8%</td></tr><tr><td>h24</td><td>-3.6%</td><td>$97.9k</td><td>580 / 8380</td><td>6.5%</td></tr></table></div>
         <p><strong>LP:</strong> layout of program CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C not decoded
         · creator onchain unverified
         · developer unverified</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 C9SSzunXc5… 5.4%</li><li>#2 4tkWTvQERp… 3.1%</li><li>#3 33NoWhc5rF… 2.6%</li><li>#4 GpMZbSM2Gg… 2.6%</li><li>#5 7uE4NJq8DX… 2.2%</li><li>#6 77u3Dvtgjn… 2.1%</li><li>#7 Gh4cZWEEtz… 1.9%</li><li>#8 12GMmgecW8… 1.8%</li><li>#9 5U9MKKVCBa… 1.8%</li><li>#10 7B6qiLQDPh… 1.7%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-10 top-10 non-LP holders 25%</li><li>-6 largest non-LP wallet 5%</li><li>-10 LP lock/burn unverified</li><li>-10 sellers dominate 1h flow (8% buys)</li><li>-10 GT score 29</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 C9SSzunXc5… 5.4%</li><li>#2 4tkWTvQERp… 3.1%</li><li>#3 GpMZbSM2Gg… 2.7%</li><li>#4 33NoWhc5rF… 2.6%</li><li>#5 7uE4NJq8DX… 2.2%</li><li>#6 77u3Dvtgjn… 2.1%</li><li>#7 Gh4cZWEEtz… 1.9%</li><li>#8 12GMmgecW8… 1.8%</li><li>#9 5U9MKKVCBa… 1.8%</li><li>#10 7B6qiLQDPh… 1.7%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-10 top-10 non-LP holders 25%</li><li>-6 largest non-LP wallet 5%</li><li>-10 LP lock/burn unverified</li><li>-10 sellers dominate 1h flow (2% buys)</li><li>-10 GT score 29</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✗ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
@@ -618,47 +402,47 @@
     <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ" target="_blank" rel="noopener">DEXDATA / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ" target="_blank" rel="noopener">6h2yPTQ4CaXc…</a>
-    · pumpswap · age 726.79h · checked 2026-12-27T04:12:47Z
+    · pumpswap · age 729.82h · checked 2026-12-27T07:14:23Z
     · <a href="https://solscan.io/token/63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.00015985698</strong></div>
-      <div><span class="k">24h change</span><br><strong>+178.1%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$32.1k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$441.0k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$146.9k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>1747</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.00017153978</strong></div>
+      <div><span class="k">24h change</span><br><strong>+122.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$33.5k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$446.5k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$157.6k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1764</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.2183</p>
+    · reserve/FDV 0.2128</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 90/100 — lower risk</strong>
+      <p class="r-safety"><strong>Risk score 80/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 55
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>1342</strong></div>
+        <div><span class="k">Holders</span><br><strong>1284</strong></div>
         <div><span class="k">Top-10 non-LP</span><br><strong>23.7%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>3.9%</strong></div>
         <div><span class="k">Developer</span><br><strong>3.9%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>13.75x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.19x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>13.32x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.14x</strong></div>
       </div>
-      <p class="r-safety"><strong>Paper plan:</strong> eligible
+      <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.62% / $500 3.02%<br>
+      · est. slippage $100 0.59% / $500 2.9%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-1.5%</td><td>$156</td><td>1 / 12</td><td>7.7%</td></tr><tr><td>m15</td><td>+2.6%</td><td>$1.6k</td><td>19 / 33</td><td>36.5%</td></tr><tr><td>h1</td><td>-3.7%</td><td>$3.5k</td><td>85 / 77</td><td>52.5%</td></tr><tr><td>h6</td><td>+0.8%</td><td>$44.8k</td><td>740 / 759</td><td>49.4%</td></tr><tr><td>h24</td><td>+178.1%</td><td>$441.0k</td><td>6283 / 5963</td><td>51.3%</td></tr></table></div>
+        <tr><td>m5</td><td>+0.2%</td><td>$186</td><td>1 / 2</td><td>33.3%</td></tr><tr><td>m15</td><td>-0.0%</td><td>$223</td><td>2 / 7</td><td>22.2%</td></tr><tr><td>h1</td><td>+9.1%</td><td>$2.6k</td><td>39 / 95</td><td>29.1%</td></tr><tr><td>h6</td><td>-6.9%</td><td>$27.3k</td><td>522 / 513</td><td>50.4%</td></tr><tr><td>h24</td><td>+122.5%</td><td>$446.5k</td><td>6381 / 6085</td><td>51.2%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain 2JSwQNXtZsyP
         · developer 9oq3KMv87qzr</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 6h2yPTQ4Ca… 11.2% · LP</li><li>#2 9oq3KMv87q… 3.9%</li><li>#3 C2tikVchZF… 3.8%</li><li>#4 95pcxg9Yh1… 3.0%</li><li>#5 CE44oKS3wp… 2.5%</li><li>#6 2aKJam4z1f… 2.2%</li><li>#7 7zyowp3jJH… 2.2%</li><li>#8 6DThxJ9iQi… 2.2%</li><li>#9 HZXdwRRw27… 2.0%</li><li>#10 QpxChTYyyH… 2.0%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-6 developer holds 4%</li><li>-4 liquidity under $50k</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 6h2yPTQ4Ca… 10.8% · LP</li><li>#2 9oq3KMv87q… 3.9%</li><li>#3 C2tikVchZF… 3.8%</li><li>#4 95pcxg9Yh1… 3.0%</li><li>#5 CE44oKS3wp… 2.5%</li><li>#6 2aKJam4z1f… 2.2%</li><li>#7 7zyowp3jJH… 2.2%</li><li>#8 6DThxJ9iQi… 2.2%</li><li>#9 HZXdwRRw27… 2.0%</li><li>#10 QpxChTYyyH… 2.0%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-6 developer holds 4%</li><li>-4 liquidity under $50k</li><li>-10 sellers dominate 1h flow (29% buys)</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✗ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
     </div>
@@ -672,45 +456,45 @@
     <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr" target="_blank" rel="noopener">CLAUDIA / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr" target="_blank" rel="noopener">Fe7bpDYCs74G…</a>
-    · pumpswap · age 1946.47h · checked 2026-12-27T04:12:55Z
+    · pumpswap · age 1949.5h · checked 2026-12-27T07:14:32Z
     · <a href="https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0076541835</strong></div>
-      <div><span class="k">24h change</span><br><strong>-8.7%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$424.1k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$268.9k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$7.23M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>1090</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.0077611826</strong></div>
+      <div><span class="k">24h change</span><br><strong>-5.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$428.0k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$308.0k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$7.34M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1190</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.0586</p>
+    · reserve/FDV 0.0583</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 85/100 — lower risk</strong>
-      · LP: LP outstanding · GT 83
+      · LP: LP outstanding · GT 86
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>19603</strong></div>
+        <div><span class="k">Holders</span><br><strong>19627</strong></div>
         <div><span class="k">Top-10 non-LP</span><br><strong>17.8%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>4.2%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>0.63x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>1.1x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>0.72x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.6x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.05% / $500 0.24%<br>
+      · est. slippage $100 0.05% / $500 0.23%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+0.6%</td><td>$556</td><td>5 / 3</td><td>62.5%</td></tr><tr><td>m15</td><td>+1.2%</td><td>$618</td><td>8 / 6</td><td>57.1%</td></tr><tr><td>h1</td><td>+1.1%</td><td>$12.4k</td><td>41 / 42</td><td>49.4%</td></tr><tr><td>h6</td><td>+1.1%</td><td>$68.4k</td><td>299 / 308</td><td>49.3%</td></tr><tr><td>h24</td><td>-8.7%</td><td>$268.9k</td><td>1912 / 1198</td><td>61.5%</td></tr></table></div>
+        <tr><td>m5</td><td>+0.1%</td><td>$213</td><td>2 / 2</td><td>50.0%</td></tr><tr><td>m15</td><td>+0.5%</td><td>$811</td><td>11 / 7</td><td>61.1%</td></tr><tr><td>h1</td><td>-0.9%</td><td>$7.7k</td><td>61 / 44</td><td>58.1%</td></tr><tr><td>h6</td><td>+2.0%</td><td>$104.7k</td><td>524 / 443</td><td>54.2%</td></tr><tr><td>h24</td><td>-5.5%</td><td>$308.0k</td><td>1961 / 1362</td><td>59.0%</td></tr></table></div>
         <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
         · creator onchain Bzt2zTXANAoc
         · developer bwamJzztZsep</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 BxSyCeHn7v… 4.2%</li><li>#2 Fe7bpDYCs7… 3.0% · LP</li><li>#3 4GELppbfre… 2.4%</li><li>#4 49KBrKBiG9… 2.3%</li><li>#5 EjhX8RakDR… 1.9%</li><li>#6 3zufTvMinx… 1.9%</li><li>#7 9ab9J1hMmk… 1.5%</li><li>#8 2QefNUdC4y… 1.3%</li><li>#9 2t9tZGQJ7G… 1.2%</li><li>#10 9DZf9EKgJG… 1.1%</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 BxSyCeHn7v… 4.2%</li><li>#2 Fe7bpDYCs7… 2.9% · LP</li><li>#3 4GELppbfre… 2.4%</li><li>#4 49KBrKBiG9… 2.3%</li><li>#5 EjhX8RakDR… 1.9%</li><li>#6 3zufTvMinx… 1.9%</li><li>#7 9ab9J1hMmk… 1.5%</li><li>#8 2QefNUdC4y… 1.3%</li><li>#9 2t9tZGQJ7G… 1.2%</li><li>#10 9DZf9EKgJG… 1.1%</li></ul>
         <p><strong>Risk deductions</strong></p><ul><li>-15 LP tokens outstanding, lock unverified</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
         </div>
@@ -724,32 +508,86 @@
   <article class="receipt is-fired">
     <div class="r-top"><span class="badge fired">SCOUT</span>
     <span class="r-status">traction and safety both pass</span></div>
-    <h3><a href="https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3" target="_blank" rel="noopener">CATE / SOL</a></h3>
-    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3" target="_blank" rel="noopener">HMzvsEEmtzHh…</a>
-    · pumpswap · age 3683.68h · checked 2026-12-27T04:13:49Z
-    · <a href="https://solscan.io/token/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump" target="_blank" rel="noopener">Solscan</a></p>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM" target="_blank" rel="noopener">486 / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM" target="_blank" rel="noopener">Gkh1tQPmvUBy…</a>
+    · pumpswap · age 2010.51h · checked 2026-12-27T07:15:04Z
+    · <a href="https://solscan.io/token/9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0176</strong></div>
-      <div><span class="k">24h change</span><br><strong>-0.5%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$1.21M</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$89.1k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$16.96M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>567</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.00035531692</strong></div>
+      <div><span class="k">24h change</span><br><strong>+375.4%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$44.5k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$173.9k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$345.9k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>799</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.0713</p>
+    · reserve/FDV 0.1286</p>
+    
+    <div class="trader">
+      <p class="r-safety"><strong>Risk score 92/100 — lower risk</strong>
+      · LP: LP burned (verified) · GT 66
+      · honeypot: unknown</p>
+      <div class="r-grid">
+        <div><span class="k">Holders</span><br><strong>718</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>22.8%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>4.5%</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>3.91x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>2.54x</strong></div>
+      </div>
+      <p class="r-safety"><strong>Paper plan:</strong> eligible
+      · size $100.0 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 0.45% / $500 2.2%<br>
+      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
+      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
+      <details><summary>Trader memo — flow, holders, risk deductions</summary>
+        <div class="r-detail">
+        <div class="table-wrap"><table class="pass">
+        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
+        <tr><td>m5</td><td>+4.1%</td><td>$593</td><td>12 / 1</td><td>92.3%</td></tr><tr><td>m15</td><td>+2.3%</td><td>$2.2k</td><td>43 / 10</td><td>81.1%</td></tr><tr><td>h1</td><td>+8.7%</td><td>$18.4k</td><td>151 / 138</td><td>52.2%</td></tr><tr><td>h6</td><td>+50.1%</td><td>$92.6k</td><td>862 / 568</td><td>60.3%</td></tr><tr><td>h24</td><td>+375.4%</td><td>$173.9k</td><td>1548 / 1058</td><td>59.4%</td></tr></table></div>
+        <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
+        · creator onchain p35BhT8KBvrw
+        · developer 9hA2jKBhH4HY</p>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 Gkh1tQPmvU… 6.8% · LP</li><li>#2 BjEdBnXG5M… 4.5%</li><li>#3 CZrgZfPDj9… 3.4%</li><li>#4 RmHdhBGn3F… 3.0%</li><li>#5 gLHd2bjAhE… 2.3%</li><li>#6 4gXdAWsYwG… 2.2%</li><li>#7 36tBMvURo2… 1.9%</li><li>#8 8vU6qUkFWS… 1.9%</li><li>#9 E77buTwVgt… 1.8%</li><li>#10 EvJiBkwK2s… 1.8%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-4 718 holders</li><li>-4 liquidity under $50k</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        </div>
+      </details>
+    </div>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-fired">
+    <div class="r-top"><span class="badge fired">SCOUT</span>
+    <span class="r-status">traction and safety both pass</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3" target="_blank" rel="noopener">CATE / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3" target="_blank" rel="noopener">HMzvsEEmtzHh…</a>
+    · pumpswap · age 3686.75h · checked 2026-12-27T07:17:35Z
+    · <a href="https://solscan.io/token/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.0174</strong></div>
+      <div><span class="k">24h change</span><br><strong>-3.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$1.21M</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$79.9k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$16.81M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>554</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0719</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 85/100 — lower risk</strong>
       · LP: LP outstanding · GT 92
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>142242</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>14.2%</strong></div>
+        <div><span class="k">Holders</span><br><strong>142239</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>15.3%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>2.9%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
         <div><span class="k">Vol / liquidity</span><br><strong>0.07x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.25x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.72x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
@@ -760,11 +598,11 @@
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.0%</td><td>$32</td><td>2 / 1</td><td>66.7%</td></tr><tr><td>m15</td><td>+0.7%</td><td>$248</td><td>11 / 3</td><td>78.6%</td></tr><tr><td>h1</td><td>+0.6%</td><td>$938</td><td>17 / 17</td><td>50.0%</td></tr><tr><td>h6</td><td>+1.8%</td><td>$24.6k</td><td>269 / 208</td><td>56.4%</td></tr><tr><td>h24</td><td>-0.5%</td><td>$89.1k</td><td>53730 / 472</td><td>99.1%</td></tr></table></div>
+        <tr><td>m5</td><td>+0.0%</td><td>$50</td><td>3 / 0</td><td>100.0%</td></tr><tr><td>m15</td><td>+0.4%</td><td>$1.6k</td><td>9 / 3</td><td>75.0%</td></tr><tr><td>h1</td><td>+0.3%</td><td>$2.4k</td><td>16 / 11</td><td>59.3%</td></tr><tr><td>h6</td><td>-0.2%</td><td>$19.8k</td><td>228 / 202</td><td>53.0%</td></tr><tr><td>h24</td><td>-3.0%</td><td>$79.9k</td><td>23214 / 464</td><td>98.0%</td></tr></table></div>
         <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
         · creator onchain 7UFZ5Dbbk6U2
         · developer D9gQ6RhKEpno</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 HMzvsEEmtz… 3.6% · LP</li><li>#2 HDixbrzwwL… 2.9% · &quot;PoorGoat_&quot; on Fomo</li><li>#3 2M2vLX34LX… 2.5%</li><li>#4 9y4poQCnxV… 1.8%</li><li>#5 2xUbYAVq1o… 1.5%</li><li>#6 F9u8GMbcCB… 1.2%</li><li>#7 EVqxB3F6iU… 1.2%</li><li>#8 3DpX6paJJn… 1.2%</li><li>#9 3Yfh7KG8PH… 1.0%</li><li>#10 8mNan2EaGG… 1.0%</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 HMzvsEEmtz… 3.6% · LP</li><li>#2 HDixbrzwwL… 2.9% · &quot;PoorGoat_&quot; on Fomo</li><li>#3 2M2vLX34LX… 2.5%</li><li>#4 9y4poQCnxV… 1.8%</li><li>#5 8mNan2EaGG… 1.6%</li><li>#6 BoUMHGeCzm… 1.6%</li><li>#7 2xUbYAVq1o… 1.5%</li><li>#8 F9u8GMbcCB… 1.2%</li><li>#9 EVqxB3F6iU… 1.2%</li><li>#10 3DpX6paJJn… 1.2%</li></ul>
         <p><strong>Risk deductions</strong></p><ul><li>-15 LP tokens outstanding, lock unverified</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
         </div>
@@ -780,45 +618,45 @@
     <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1" target="_blank" rel="noopener">AgenC / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1" target="_blank" rel="noopener">BUMh6YebpBvA…</a>
-    · pumpswap · age 5764.14h · checked 2026-12-27T04:13:57Z
+    · pumpswap · age 5767.19h · checked 2026-12-27T07:17:03Z
     · <a href="https://solscan.io/token/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0019501172</strong></div>
-      <div><span class="k">24h change</span><br><strong>-6.3%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$184.6k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$210.1k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$1.95M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>1492</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.0019158626</strong></div>
+      <div><span class="k">24h change</span><br><strong>-9.8%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$182.4k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$187.6k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$1.91M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1368</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.0948</p>
+    · reserve/FDV 0.0953</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 38/100 — extreme risk</strong>
       · LP: LP burned (verified) · GT 80
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>10669</strong></div>
+        <div><span class="k">Holders</span><br><strong>10631</strong></div>
         <div><span class="k">Top-10 non-LP</span><br><strong>54.1%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>30.0%</strong></div>
         <div><span class="k">Developer</span><br><strong>6.7%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>1.14x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.58x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>1.03x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.44x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.11% / $500 0.54%<br>
+      · est. slippage $100 0.11% / $500 0.55%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+0.1%</td><td>$379</td><td>5 / 4</td><td>55.6%</td></tr><tr><td>m15</td><td>+1.5%</td><td>$1.4k</td><td>13 / 14</td><td>48.1%</td></tr><tr><td>h1</td><td>+3.3%</td><td>$5.1k</td><td>75 / 39</td><td>65.8%</td></tr><tr><td>h6</td><td>+4.2%</td><td>$66.4k</td><td>1339 / 636</td><td>67.8%</td></tr><tr><td>h24</td><td>-6.3%</td><td>$210.1k</td><td>4226 / 1360</td><td>75.7%</td></tr></table></div>
+        <tr><td>m5</td><td>+0.2%</td><td>$322</td><td>8 / 1</td><td>88.9%</td></tr><tr><td>m15</td><td>-0.4%</td><td>$1.7k</td><td>54 / 7</td><td>88.5%</td></tr><tr><td>h1</td><td>-0.7%</td><td>$3.5k</td><td>110 / 22</td><td>83.3%</td></tr><tr><td>h6</td><td>+1.4%</td><td>$27.8k</td><td>538 / 227</td><td>70.3%</td></tr><tr><td>h24</td><td>-9.8%</td><td>$187.6k</td><td>3826 / 1249</td><td>75.4%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain 9qQRSoRiSTw8
         · developer FtVq2huUhU33</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 9SY5i5pMdz… 30.0%</li><li>#2 91xzmUMKQT… 7.0%</li><li>#3 FtVq2huUhU… 6.7%</li><li>#4 B3cLCGSucG… 4.9%</li><li>#5 BUMh6YebpB… 4.7% · LP</li><li>#6 DyXg3Xp6Bo… 1.9%</li><li>#7 CbWmRY4cH6… 1.6%</li><li>#8 9WAuHHeF46… 1.5% · LP</li><li>#9 EdPEW7CGdk… 1.1%</li><li>#10 D5Jr75gdBL… 1.0%</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 9SY5i5pMdz… 30.0%</li><li>#2 91xzmUMKQT… 7.0%</li><li>#3 FtVq2huUhU… 6.7%</li><li>#4 B3cLCGSucG… 4.9%</li><li>#5 BUMh6YebpB… 4.8% · LP</li><li>#6 DyXg3Xp6Bo… 1.9%</li><li>#7 CbWmRY4cH6… 1.6%</li><li>#8 9WAuHHeF46… 1.5% · LP</li><li>#9 EdPEW7CGdk… 1.1%</li><li>#10 D5Jr75gdBL… 1.0%</li></ul>
         <p><strong>Risk deductions</strong></p><ul><li>-30 top-10 non-LP holders 54%</li><li>-20 largest non-LP wallet 30%</li><li>-12 developer holds 7%</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
@@ -834,30 +672,30 @@
     <span class="r-status">traction and safety both pass</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez" target="_blank" rel="noopener">$1 / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez" target="_blank" rel="noopener">HzLxx6SoViXo…</a>
-    · raydium · age 18303.46h · checked 2026-12-27T04:11:58Z
+    · raydium · age 18306.49h · checked 2026-12-27T07:13:41Z
     · <a href="https://solscan.io/token/GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0017402227</strong></div>
-      <div><span class="k">24h change</span><br><strong>+147.1%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$396.5k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.49M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$1.75M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>4928</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.0017385202</strong></div>
+      <div><span class="k">24h change</span><br><strong>+187.1%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$396.2k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.53M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$1.73M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>5227</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.2264</p>
+    · reserve/FDV 0.2291</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 90/100 — lower risk</strong>
       · LP: unverified · GT 84
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>72845</strong></div>
+        <div><span class="k">Holders</span><br><strong>73015</strong></div>
         <div><span class="k">Top-10 non-LP</span><br><strong>18.2%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>4.0%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>3.76x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>2.1x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>3.87x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.31x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
@@ -868,11 +706,11 @@
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+0.6%</td><td>$11.0k</td><td>52 / 51</td><td>50.5%</td></tr><tr><td>m15</td><td>+10.1%</td><td>$35.0k</td><td>144 / 170</td><td>45.9%</td></tr><tr><td>h1</td><td>-11.7%</td><td>$130.4k</td><td>863 / 583</td><td>59.7%</td></tr><tr><td>h6</td><td>+15.3%</td><td>$493.4k</td><td>4276 / 3444</td><td>55.4%</td></tr><tr><td>h24</td><td>+147.1%</td><td>$1.49M</td><td>13090 / 10301</td><td>56.0%</td></tr></table></div>
+        <tr><td>m5</td><td>-0.5%</td><td>$696</td><td>23 / 13</td><td>63.9%</td></tr><tr><td>m15</td><td>-2.0%</td><td>$4.6k</td><td>64 / 41</td><td>61.0%</td></tr><tr><td>h1</td><td>-2.3%</td><td>$19.9k</td><td>295 / 232</td><td>56.0%</td></tr><tr><td>h6</td><td>+31.3%</td><td>$365.9k</td><td>3287 / 2739</td><td>54.5%</td></tr><tr><td>h24</td><td>+187.1%</td><td>$1.53M</td><td>13657 / 10801</td><td>55.8%</td></tr></table></div>
         <p><strong>LP:</strong> layout of program 675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8 not decoded
         · creator onchain unverified
         · developer 5L2Ym7pwtU4n</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 5Q544fKrFo… 11.8% · LP</li><li>#2 5B61YtGfEi… 4.0%</li><li>#3 Et6DgJN3jr… 2.5%</li><li>#4 ESEUSmP59c… 2.3%</li><li>#5 7hNjWwXFHQ… 2.1%</li><li>#6 BmDYcavQw3… 1.8%</li><li>#7 5ZdfcTDB2o… 1.6%</li><li>#8 3shyp3qiQM… 1.4%</li><li>#9 GcjXmDZeUu… 1.3%</li><li>#10 7VNEK6NUYg… 1.2%</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 5Q544fKrFo… 11.3% · LP</li><li>#2 5B61YtGfEi… 4.0%</li><li>#3 Et6DgJN3jr… 2.5%</li><li>#4 ESEUSmP59c… 2.3%</li><li>#5 7hNjWwXFHQ… 2.1%</li><li>#6 BmDYcavQw3… 1.8%</li><li>#7 5ZdfcTDB2o… 1.6%</li><li>#8 3shyp3qiQM… 1.4%</li><li>#9 GcjXmDZeUu… 1.3%</li><li>#10 7VNEK6NUYg… 1.2%</li></ul>
         <p><strong>Risk deductions</strong></p><ul><li>-10 LP lock/burn unverified</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✓ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
@@ -884,55 +722,55 @@
     </details>
   </article>
 
-<h2 class="section">Watchlist — 8 tokens</h2>
+<h2 class="section">Watchlist — 12 tokens</h2>
 <p class="section-sub">One factor passed. The reason each one stopped short is on its card.</p>
 
   <article class="receipt is-watch">
     <div class="r-top"><span class="badge watch">WATCH</span>
     <span class="r-status">only one factor passes</span></div>
-    <h3><a href="https://www.geckoterminal.com/solana/pools/GQKjkm5Q9M2nsLDxRmMp5uQKT7bvEsF68AEDxKrDsP3m" target="_blank" rel="noopener">Banner / SOL</a></h3>
-    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/GQKjkm5Q9M2nsLDxRmMp5uQKT7bvEsF68AEDxKrDsP3m" target="_blank" rel="noopener">GQKjkm5Q9M2n…</a>
-    · meteora-damm-v2 · age 0.02h · checked 2026-12-27T04:11:03Z
-    · <a href="https://solscan.io/token/GnnhKJdAeKgrEegqwKDZ5trutvjQVbDGH5L9Zbmriy3M" target="_blank" rel="noopener">Solscan</a></p>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/3kj2cWVpiSxXuhxXcT5WJ3ZQNNBHhFmNQEW3NR1cF2LK" target="_blank" rel="noopener">HOMIE / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3kj2cWVpiSxXuhxXcT5WJ3ZQNNBHhFmNQEW3NR1cF2LK" target="_blank" rel="noopener">3kj2cWVpiSxX…</a>
+    · pumpswap · age 0.02h · checked 2026-12-27T07:11:24Z
+    · <a href="https://solscan.io/token/DAfQitYjcA6gJbYpR7mifEYHDBWZ9jW4cjaiLUMneXHJ" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$1.3562224e-05</strong></div>
-      <div><span class="k">24h change</span><br><strong>+7.5%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$25.1k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$11.1k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$13.5k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>45</strong></div>
+      <div><span class="k">Price</span><br><strong>$3.7435504e-05</strong></div>
+      <div><span class="k">24h change</span><br><strong>+28.1%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$13.8k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$7.1k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$41.5k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>47</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 1.8611</p>
+    · reserve/FDV 0.3329</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 53/100 — high risk</strong>
-      · LP: unverified · GT 5
+      <p class="r-safety"><strong>Risk score 44/100 — high risk</strong>
+      · LP: LP outstanding · GT 25
       · honeypot: unknown</p>
       <div class="r-grid">
         <div><span class="k">Holders</span><br><strong>unverified</strong></div>
         <div><span class="k">Top-10 non-LP</span><br><strong>unverified</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>unverified</strong></div>
-        <div><span class="k">Developer</span><br><strong>unverified</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>0.44x</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>0.51x</strong></div>
         <div><span class="k">Volume velocity</span><br><strong>24.0x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
-      · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.79% / $500 3.83%<br>
+      · size $69.13 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 1.43% / $500 6.74%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+7.5%</td><td>$11.1k</td><td>49 / 21</td><td>70.0%</td></tr><tr><td>m15</td><td>+7.5%</td><td>$11.1k</td><td>49 / 21</td><td>70.0%</td></tr><tr><td>h1</td><td>+7.5%</td><td>$11.1k</td><td>49 / 21</td><td>70.0%</td></tr><tr><td>h6</td><td>+7.5%</td><td>$11.1k</td><td>49 / 21</td><td>70.0%</td></tr><tr><td>h24</td><td>+7.5%</td><td>$11.1k</td><td>49 / 21</td><td>70.0%</td></tr></table></div>
-        <p><strong>LP:</strong> layout of program cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG not decoded
-        · creator onchain unverified
-        · developer unverified</p>
+        <tr><td>m5</td><td>+28.1%</td><td>$7.1k</td><td>45 / 44</td><td>50.6%</td></tr><tr><td>m15</td><td>+28.1%</td><td>$7.1k</td><td>45 / 44</td><td>50.6%</td></tr><tr><td>h1</td><td>+28.1%</td><td>$7.1k</td><td>45 / 44</td><td>50.6%</td></tr><tr><td>h6</td><td>+28.1%</td><td>$7.1k</td><td>45 / 44</td><td>50.6%</td></tr><tr><td>h24</td><td>+28.1%</td><td>$7.1k</td><td>45 / 44</td><td>50.6%</td></tr></table></div>
+        <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
+        · creator onchain 2K6VunwDAqeY
+        · developer 2K6VunwDAqeY</p>
         <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>unverified</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-15 holder data unverified</li><li>-4 liquidity under $50k</li><li>-10 LP lock/burn unverified</li><li>-10 GT score 5</li><li>-8 pool under 6h old</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-15 holder data unverified</li><li>-8 liquidity under $25k</li><li>-15 LP tokens outstanding, lock unverified</li><li>-10 GT score 25</li><li>-8 pool under 6h old</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
         </div>
       </details>
     </div>
@@ -944,55 +782,217 @@
   <article class="receipt is-watch">
     <div class="r-top"><span class="badge watch">WATCH</span>
     <span class="r-status">only one factor passes</span></div>
-    <h3><a href="https://www.geckoterminal.com/solana/pools/DfvCcKF9F1U1DSogUG5XXdaa4krxFnfHrRy2Gh5Rb63B" target="_blank" rel="noopener">Pyon / SOL</a></h3>
-    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/DfvCcKF9F1U1DSogUG5XXdaa4krxFnfHrRy2Gh5Rb63B" target="_blank" rel="noopener">DfvCcKF9F1U1…</a>
-    · meteora-dbc · age 0.03h · checked 2026-12-27T04:11:42Z
-    · <a href="https://solscan.io/token/CQPLZs3jdgg2L54dqtZADgcP5cfUXhzdABWKyvd93jBi" target="_blank" rel="noopener">Solscan</a></p>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/9BbFEHdTTKgGSsvfDg31ATwAWnkHnikxCpL5AifE1QrK" target="_blank" rel="noopener">GTFS / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/9BbFEHdTTKgGSsvfDg31ATwAWnkHnikxCpL5AifE1QrK" target="_blank" rel="noopener">9BbFEHdTTKgG…</a>
+    · pumpswap · age 0.05h · checked 2026-12-27T07:12:42Z
+    · <a href="https://solscan.io/token/Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$2.409251e-05</strong></div>
-      <div><span class="k">24h change</span><br><strong>+1.8%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$23.7k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.1k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$24.2k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>20</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.2744</strong></div>
+      <div><span class="k">24h change</span><br><strong>-0.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$362.3k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$258.6k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$274.43M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>28</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.9788</p>
+    · reserve/FDV 0.0013</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 49/100 — high risk</strong>
-      · LP: unverified · GT 25
+      <p class="r-safety"><strong>Risk score 77/100 — lower risk</strong>
+      · LP: LP outstanding · GT 52
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>unverified</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>unverified</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>unverified</strong></div>
-        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>0.05x</strong></div>
+        <div><span class="k">Holders</span><br><strong>3116</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>0.3%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>0.0%</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.1%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>0.71x</strong></div>
         <div><span class="k">Volume velocity</span><br><strong>24.0x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.84% / $500 4.04%<br>
+      · est. slippage $100 0.06% / $500 0.28%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+1.8%</td><td>$1.1k</td><td>16 / 12</td><td>57.1%</td></tr><tr><td>m15</td><td>+1.8%</td><td>$1.1k</td><td>16 / 12</td><td>57.1%</td></tr><tr><td>h1</td><td>+1.8%</td><td>$1.1k</td><td>16 / 12</td><td>57.1%</td></tr><tr><td>h6</td><td>+1.8%</td><td>$1.1k</td><td>16 / 12</td><td>57.1%</td></tr><tr><td>h24</td><td>+1.8%</td><td>$1.1k</td><td>16 / 12</td><td>57.1%</td></tr></table></div>
-        <p><strong>LP:</strong> layout of program dbcij3LWUppWqq96dh6gJWwBifmcGfLSB5D4DuSMaqN not decoded
-        · creator onchain unverified
-        · developer HsvB2JBeGX7N</p>
+        <tr><td>m5</td><td>-0.5%</td><td>$258.6k</td><td>100 / 97</td><td>50.8%</td></tr><tr><td>m15</td><td>-0.5%</td><td>$258.6k</td><td>100 / 97</td><td>50.8%</td></tr><tr><td>h1</td><td>-0.5%</td><td>$258.6k</td><td>100 / 97</td><td>50.8%</td></tr><tr><td>h6</td><td>-0.5%</td><td>$258.6k</td><td>100 / 97</td><td>50.8%</td></tr><tr><td>h24</td><td>-0.5%</td><td>$258.6k</td><td>100 / 97</td><td>50.8%</td></tr></table></div>
+        <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
+        · creator onchain 3e58ifUxqQZB
+        · developer 3e58ifUxqQZB</p>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 GxypakpnWJ… 0.2% · LP</li><li>#2 AUdwKkZxZ2… 0.1% · LP</li><li>#3 2WqHQgGHb1… 0.0%</li><li>#4 3jZvYQPzTK… 0.0%</li><li>#5 4znZrsyujD… 0.0%</li><li>#6 23nVeYVh77… 0.0%</li><li>#7 HthmmXGGNb… 0.0%</li><li>#8 HmQv7n2VyQ… 0.0%</li><li>#9 Cc4xS97Gap… 0.0%</li><li>#10 u9mWvYqaYC… 0.0%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-15 LP tokens outstanding, lock unverified</li><li>-8 pool under 6h old</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
+        </div>
+      </details>
+    </div>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✗ pool_age&gt;=1h</li><li>✗ fdv&lt;=50M</li><li>✗ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/FzGBawNFJMTsBFzmpaXxg6RRHevNUeu7X4KSZzmA4V9o" target="_blank" rel="noopener">FOMO / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/FzGBawNFJMTsBFzmpaXxg6RRHevNUeu7X4KSZzmA4V9o" target="_blank" rel="noopener">FzGBawNFJMTs…</a>
+    · pumpswap · age 0.05h · checked 2026-12-27T07:12:51Z
+    · <a href="https://solscan.io/token/4WGrCWALUwb1ziYKabkmNqyVhCPTAHMRjc1WJpFdXf6i" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$4.3792317e-05</strong></div>
+      <div><span class="k">24h change</span><br><strong>+37.6%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$13.4k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$14.0k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$43.8k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>89</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.305</p>
+    
+    <div class="trader">
+      <p class="r-safety"><strong>Risk score 44/100 — high risk</strong>
+      · LP: LP outstanding · GT 29
+      · honeypot: unknown</p>
+      <div class="r-grid">
+        <div><span class="k">Holders</span><br><strong>unverified</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>unverified</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>unverified</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>1.05x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>24.0x</strong></div>
+      </div>
+      <p class="r-safety"><strong>Paper plan:</strong> not eligible
+      · size $66.76 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 1.48% / $500 6.97%<br>
+      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
+      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
+      <details><summary>Trader memo — flow, holders, risk deductions</summary>
+        <div class="r-detail">
+        <div class="table-wrap"><table class="pass">
+        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
+        <tr><td>m5</td><td>+37.6%</td><td>$14.0k</td><td>99 / 38</td><td>72.3%</td></tr><tr><td>m15</td><td>+37.6%</td><td>$14.0k</td><td>99 / 38</td><td>72.3%</td></tr><tr><td>h1</td><td>+37.6%</td><td>$14.0k</td><td>99 / 38</td><td>72.3%</td></tr><tr><td>h6</td><td>+37.6%</td><td>$14.0k</td><td>99 / 38</td><td>72.3%</td></tr><tr><td>h24</td><td>+37.6%</td><td>$14.0k</td><td>99 / 38</td><td>72.3%</td></tr></table></div>
+        <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
+        · creator onchain 2P1qe1Lb9M64
+        · developer 2P1qe1Lb9M64</p>
         <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>unverified</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-15 holder data unverified</li><li>-8 liquidity under $25k</li><li>-10 LP lock/burn unverified</li><li>-10 GT score 25</li><li>-8 pool under 6h old</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-15 holder data unverified</li><li>-8 liquidity under $25k</li><li>-15 LP tokens outstanding, lock unverified</li><li>-10 GT score 29</li><li>-8 pool under 6h old</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✗ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
         </div>
       </details>
     </div>
     <details><summary>Factor checks</summary>
       <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
       <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✗ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3" target="_blank" rel="noopener">Cryptokoin / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3" target="_blank" rel="noopener">3j2NNJMHBATz…</a>
+    · pumpswap · age 7.74h · checked 2026-12-27T07:16:12Z
+    · <a href="https://solscan.io/token/DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$9.8980623e-06</strong></div>
+      <div><span class="k">24h change</span><br><strong>-61.4%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$6.1k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.19M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$9.9k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>4645</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.6153</p>
+    
+    <div class="trader">
+      <p class="r-safety"><strong>Risk score 77/100 — lower risk</strong>
+      · LP: LP burned (verified) · GT 43
+      · honeypot: unknown</p>
+      <div class="r-grid">
+        <div><span class="k">Holders</span><br><strong>698</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>19.3%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>3.5%</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>195.86x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.06x</strong></div>
+      </div>
+      <p class="r-safety"><strong>Paper plan:</strong> not eligible
+      · size $30.45 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 3.18% / $500 14.1%<br>
+      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
+      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
+      <details><summary>Trader memo — flow, holders, risk deductions</summary>
+        <div class="r-detail">
+        <div class="table-wrap"><table class="pass">
+        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
+        <tr><td>m5</td><td>-1.6%</td><td>$50</td><td>2 / 8</td><td>20.0%</td></tr><tr><td>m15</td><td>+3.6%</td><td>$527</td><td>24 / 22</td><td>52.2%</td></tr><tr><td>h1</td><td>-17.9%</td><td>$2.8k</td><td>132 / 97</td><td>57.6%</td></tr><tr><td>h6</td><td>-59.6%</td><td>$53.2k</td><td>1405 / 1124</td><td>55.6%</td></tr><tr><td>h24</td><td>-61.4%</td><td>$1.19M</td><td>19402 / 15386</td><td>55.8%</td></tr></table></div>
+        <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
+        · creator onchain FRofXNPxGExn
+        · developer GNt6SkLaMQN4</p>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 3j2NNJMHBA… 36.4% · LP</li><li>#2 EnYKxA5QH5… 3.5%</li><li>#3 DRKW4uBf76… 2.5%</li><li>#4 DdM1tyCdoE… 2.3%</li><li>#5 9MDujULGXo… 2.2%</li><li>#6 CXnf4Tt7qF… 2.0%</li><li>#7 Cr85FwiuLb… 1.8%</li><li>#8 D5toXLMPn4… 1.7%</li><li>#9 AMjgyqf9eV… 1.6%</li><li>#10 ENChbc44T6… 1.6%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-4 698 holders</li><li>-15 liquidity under $10k</li><li>-4 pool under 24h old</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        </div>
+      </details>
+    </div>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✗ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg" target="_blank" rel="noopener">1SOL / SOL</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg" target="_blank" rel="noopener">7HYeEa8BZoKK…</a>
+    · pumpswap · age 8.79h · checked 2026-12-27T07:16:55Z
+    · <a href="https://solscan.io/token/77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$1.9593673e-06</strong></div>
+      <div><span class="k">24h change</span><br><strong>-99.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$2.0k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.50M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$2.0k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>9015</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 1.0204</p>
+    
+    <div class="trader">
+      <p class="r-safety"><strong>Risk score 47/100 — high risk</strong>
+      · LP: LP burned (verified) · GT 46
+      · honeypot: unknown</p>
+      <div class="r-grid">
+        <div><span class="k">Holders</span><br><strong>112</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>20.7%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>9.8%</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>751.54x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.43x</strong></div>
+      </div>
+      <p class="r-safety"><strong>Paper plan:</strong> not eligible
+      · size $9.95 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 9.13% / $500 33.44%<br>
+      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
+      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
+      <details><summary>Trader memo — flow, holders, risk deductions</summary>
+        <div class="r-detail">
+        <div class="table-wrap"><table class="pass">
+        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
+        <tr><td>m5</td><td>+0.0%</td><td>$0</td><td>0 / 0</td><td>unverified</td></tr><tr><td>m15</td><td>-2.8%</td><td>$47</td><td>7 / 4</td><td>63.6%</td></tr><tr><td>h1</td><td>-96.5%</td><td>$27.0k</td><td>2402 / 6939</td><td>25.7%</td></tr><tr><td>h6</td><td>-99.9%</td><td>$356.0k</td><td>30958 / 19814</td><td>61.0%</td></tr><tr><td>h24</td><td>-99.0%</td><td>$1.50M</td><td>61195 / 37089</td><td>62.3%</td></tr></table></div>
+        <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
+        · creator onchain DdacY6GcC1TN
+        · developer 4MUizXRtKDg2</p>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 7HYeEa8BZo… 78.6% · LP</li><li>#2 5wh5HbExn6… 9.8%</li><li>#3 4ubdacqved… 5.0%</li><li>#4 997fyebtdD… 1.2%</li><li>#5 C6bbdJZx1s… 1.0%</li><li>#6 DXchjnWf8Z… 1.0%</li><li>#7 BGzLYcFcUZ… 1.0%</li><li>#8 2ChuUt7Krs… 0.8%</li><li>#9 C2mrmmsk4e… 0.7%</li><li>#10 7GoWvEM8gt… 0.3%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 10%</li><li>-8 112 holders</li><li>-15 liquidity under $10k</li><li>-10 sellers dominate 1h flow (26% buys)</li><li>-10 down 96% in 1h</li><li>-4 pool under 24h old</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✗ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        </div>
+      </details>
+    </div>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✗ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✗ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✓ reserve/fdv&gt;=0.05</li></ul></div>
     </details>
   </article>
   <article class="receipt is-watch">
@@ -1000,47 +1000,47 @@
     <span class="r-status">only one factor passes</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ" target="_blank" rel="noopener">BLASTED / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/E6eoUTtQqCmokUg7wh7yXjaTCRBovhdUg8YhsM2cFidQ" target="_blank" rel="noopener">E6eoUTtQqCmo…</a>
-    · pumpswap · age 10.88h · checked 2026-12-27T04:14:33Z
+    · pumpswap · age 13.9h · checked 2026-12-27T07:16:03Z
     · <a href="https://solscan.io/token/9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$8.6645894e-06</strong></div>
-      <div><span class="k">24h change</span><br><strong>-62.7%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$5.7k</strong></div>
+      <div><span class="k">Price</span><br><strong>$7.3802343e-06</strong></div>
+      <div><span class="k">24h change</span><br><strong>-68.2%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$5.1k</strong></div>
       <div><span class="k">24h volume</span><br><strong>$1.24M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$8.7k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>5468</strong></div>
+      <div><span class="k">FDV</span><br><strong>$7.4k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>5481</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.6597</p>
+    · reserve/FDV 0.6919</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 71/100 — lower risk</strong>
-      · LP: LP burned (verified) · GT 43
+      <p class="r-safety"><strong>Risk score 66/100 — moderate risk</strong>
+      · LP: LP burned (verified) · GT 41
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>786</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>22.4%</strong></div>
+        <div><span class="k">Holders</span><br><strong>729</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>24.3%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>6.5%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>217.15x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.02x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>243.48x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.01x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
-      · size $28.58 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 3.38% / $500 14.89%<br>
+      · size $25.53 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 3.77% / $500 16.38%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.4%</td><td>$56</td><td>3 / 2</td><td>60.0%</td></tr><tr><td>m15</td><td>-2.1%</td><td>$306</td><td>11 / 13</td><td>45.8%</td></tr><tr><td>h1</td><td>-19.1%</td><td>$1.2k</td><td>59 / 51</td><td>53.6%</td></tr><tr><td>h6</td><td>-56.3%</td><td>$14.9k</td><td>444 / 484</td><td>47.8%</td></tr><tr><td>h24</td><td>-62.7%</td><td>$1.24M</td><td>22180 / 17826</td><td>55.4%</td></tr></table></div>
+        <tr><td>m5</td><td>+1.2%</td><td>$26</td><td>3 / 1</td><td>75.0%</td></tr><tr><td>m15</td><td>+0.7%</td><td>$92</td><td>8 / 5</td><td>61.5%</td></tr><tr><td>h1</td><td>-21.0%</td><td>$743</td><td>28 / 38</td><td>42.4%</td></tr><tr><td>h6</td><td>-49.8%</td><td>$8.3k</td><td>289 / 305</td><td>48.7%</td></tr><tr><td>h24</td><td>-68.2%</td><td>$1.24M</td><td>22248 / 17937</td><td>55.4%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain 7StjFRA1rgqq
         · developer 4c76LGGfqXcy</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 E6eoUTtQqC… 38.5% · LP</li><li>#2 AXnGbapTvE… 6.5%</li><li>#3 9warYewrMM… 4.3%</li><li>#4 5FQxBJNf3z… 2.2%</li><li>#5 AANzP1kkg2… 2.0%</li><li>#6 F633YjMYHH… 1.9%</li><li>#7 BNyVKizMyn… 1.6%</li><li>#8 2jPiAnCtXd… 1.6%</li><li>#9 GH5pDyzaAB… 1.3%</li><li>#10 CSpNoVpMuC… 1.0%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 6%</li><li>-4 786 holders</li><li>-15 liquidity under $10k</li><li>-4 pool under 24h old</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 E6eoUTtQqC… 42.2% · LP</li><li>#2 AXnGbapTvE… 6.5%</li><li>#3 9warYewrMM… 4.3%</li><li>#4 BMMvwdb1Qn… 2.8%</li><li>#5 2jPiAnCtXd… 2.4%</li><li>#6 5FQxBJNf3z… 2.2%</li><li>#7 AANzP1kkg2… 2.0%</li><li>#8 F633YjMYHH… 1.9%</li><li>#9 BNyVKizMyn… 1.2%</li><li>#10 mP4tnNkwAt… 1.1%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 6%</li><li>-4 729 holders</li><li>-15 liquidity under $10k</li><li>-5 1h flow slightly sell-heavy (42% buys)</li><li>-4 pool under 24h old</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✗ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
     </div>
@@ -1054,47 +1054,47 @@
     <span class="r-status">only one factor passes</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/BgoaAPMKgnhQTPprGnbzkUpQPTuTUDFJzTRYJ7mQM9XY" target="_blank" rel="noopener">unpaid / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/BgoaAPMKgnhQTPprGnbzkUpQPTuTUDFJzTRYJ7mQM9XY" target="_blank" rel="noopener">BgoaAPMKgnhQ…</a>
-    · pumpswap · age 17.76h · checked 2026-12-27T04:14:05Z
+    · pumpswap · age 20.8h · checked 2026-12-27T07:16:21Z
     · <a href="https://solscan.io/token/JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$4.6592999e-06</strong></div>
+      <div><span class="k">Price</span><br><strong>$4.6594829e-06</strong></div>
       <div><span class="k">24h change</span><br><strong>-82.1%</strong></div>
       <div><span class="k">Liquidity</span><br><strong>$3.8k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$809.4k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$811.2k</strong></div>
       <div><span class="k">FDV</span><br><strong>$4.6k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>3972</strong></div>
+      <div><span class="k">24h traders</span><br><strong>3982</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.8284</p>
+    · reserve/FDV 0.8319</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 67/100 — moderate risk</strong>
+      <p class="r-safety"><strong>Risk score 77/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 41
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>533</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>22.4%</strong></div>
-        <div><span class="k">Largest wallet</span><br><strong>5.0%</strong></div>
+        <div><span class="k">Holders</span><br><strong>524</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>21.0%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>4.6%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>212.52x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>212.06x</strong></div>
         <div><span class="k">Volume velocity</span><br><strong>0.01x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
-      · size $19.04 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 4.99% / $500 20.8%<br>
+      · size $19.13 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 4.97% / $500 20.72%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-2.1%</td><td>$21</td><td>2 / 3</td><td>40.0%</td></tr><tr><td>m15</td><td>-6.0%</td><td>$337</td><td>9 / 14</td><td>39.1%</td></tr><tr><td>h1</td><td>+4.6%</td><td>$365</td><td>9 / 19</td><td>32.1%</td></tr><tr><td>h6</td><td>-60.7%</td><td>$5.4k</td><td>129 / 190</td><td>40.4%</td></tr><tr><td>h24</td><td>-82.1%</td><td>$809.4k</td><td>15688 / 12134</td><td>56.4%</td></tr></table></div>
+        <tr><td>m5</td><td>-1.4%</td><td>$21</td><td>2 / 2</td><td>50.0%</td></tr><tr><td>m15</td><td>-0.8%</td><td>$62</td><td>5 / 3</td><td>62.5%</td></tr><tr><td>h1</td><td>+4.4%</td><td>$244</td><td>17 / 17</td><td>50.0%</td></tr><tr><td>h6</td><td>-28.0%</td><td>$3.2k</td><td>114 / 122</td><td>48.3%</td></tr><tr><td>h24</td><td>-82.1%</td><td>$811.2k</td><td>15762 / 12194</td><td>56.4%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain B3D7QKTnfUXF
         · developer 2YssyotmVoXA</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 BgoaAPMKgn… 52.5% · LP</li><li>#2 DjVibudNUQ… 5.0%</li><li>#3 BmG51YpjaU… 3.6%</li><li>#4 AKfjA7dEpb… 3.5%</li><li>#5 4CH9b2Xznc… 3.4%</li><li>#6 2RwxveSbfj… 1.9%</li><li>#7 7hu3ocGN8n… 1.8%</li><li>#8 A9G8F1ugof… 1.3%</li><li>#9 5vibEHMF6R… 1.1%</li><li>#10 9heMW5u5vB… 0.7%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-4 533 holders</li><li>-15 liquidity under $10k</li><li>-10 sellers dominate 1h flow (32% buys)</li><li>-4 pool under 24h old</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✗ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 BgoaAPMKgn… 52.2% · LP</li><li>#2 4CH9b2Xznc… 4.6%</li><li>#3 BmG51YpjaU… 3.6%</li><li>#4 AKfjA7dEpb… 3.5%</li><li>#5 7hu3ocGN8n… 2.0%</li><li>#6 2RwxveSbfj… 1.9%</li><li>#7 7CLzVtmwaU… 1.6%</li><li>#8 BNLsRnJaM8… 1.4%</li><li>#9 A9G8F1ugof… 1.3%</li><li>#10 7BZycHpGYB… 1.1%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-4 524 holders</li><li>-15 liquidity under $10k</li><li>-4 pool under 24h old</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
     </div>
@@ -1108,45 +1108,45 @@
     <span class="r-status">only one factor passes</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN" target="_blank" rel="noopener">TAPP / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN" target="_blank" rel="noopener">HQoce93Wzqiv…</a>
-    · pumpswap · age 35.55h · checked 2026-12-27T04:12:21Z
+    · pumpswap · age 38.58h · checked 2026-12-27T07:14:05Z
     · <a href="https://solscan.io/token/2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.00050161747</strong></div>
-      <div><span class="k">24h change</span><br><strong>-49.9%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$56.6k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.38M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$477.3k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>6113</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.00043363491</strong></div>
+      <div><span class="k">24h change</span><br><strong>-39.8%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$52.7k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.29M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$418.2k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>5816</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.1187</p>
+    · reserve/FDV 0.1261</p>
     
     <div class="trader">
       <p class="r-safety"><strong>Risk score 100/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 55
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>5221</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>18.4%</strong></div>
+        <div><span class="k">Holders</span><br><strong>5140</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>18.7%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>3.8%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>24.41x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.51x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>24.46x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.31x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.35% / $500 1.73%<br>
+      · est. slippage $100 0.38% / $500 1.86%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+2.1%</td><td>$1.8k</td><td>34 / 22</td><td>60.7%</td></tr><tr><td>m15</td><td>-3.7%</td><td>$8.4k</td><td>126 / 66</td><td>65.6%</td></tr><tr><td>h1</td><td>-10.1%</td><td>$29.2k</td><td>458 / 256</td><td>64.1%</td></tr><tr><td>h6</td><td>-34.9%</td><td>$283.2k</td><td>3623 / 2395</td><td>60.2%</td></tr><tr><td>h24</td><td>-49.9%</td><td>$1.38M</td><td>16675 / 11602</td><td>59.0%</td></tr></table></div>
+        <tr><td>m5</td><td>-1.8%</td><td>$1.2k</td><td>7 / 12</td><td>36.8%</td></tr><tr><td>m15</td><td>+7.5%</td><td>$3.5k</td><td>33 / 58</td><td>36.3%</td></tr><tr><td>h1</td><td>+4.3%</td><td>$16.7k</td><td>171 / 172</td><td>49.9%</td></tr><tr><td>h6</td><td>-7.8%</td><td>$221.9k</td><td>2673 / 1843</td><td>59.2%</td></tr><tr><td>h24</td><td>-39.8%</td><td>$1.29M</td><td>15186 / 10935</td><td>58.1%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain DE7DMgiTDEJ4
         · developer TAPP3drfAyoC</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 HQoce93Wzq… 6.1% · LP</li><li>#2 F4uuEdiXtw… 3.8%</li><li>#3 EcmJWzJ87e… 3.5%</li><li>#4 7DeX2UA4fM… 3.0% · LP</li><li>#5 7dbdCXajsm… 2.4%</li><li>#6 CTrmT7PTR7… 2.2%</li><li>#7 Dbcv7YWwLX… 1.9%</li><li>#8 Ec7aLv3Zn3… 1.8%</li><li>#9 2bDHXpziQe… 1.5%</li><li>#10 1233Usuifv… 1.3%</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 HQoce93Wzq… 6.5% · LP</li><li>#2 F4uuEdiXtw… 3.8%</li><li>#3 EcmJWzJ87e… 3.5%</li><li>#4 7DeX2UA4fM… 3.4% · LP</li><li>#5 7dbdCXajsm… 2.4%</li><li>#6 CTrmT7PTR7… 2.2%</li><li>#7 FSUXyUKbTJ… 2.0% · Pool Authority</li><li>#8 Dbcv7YWwLX… 1.9%</li><li>#9 2bDHXpziQe… 1.6%</li><li>#10 1233Usuifv… 1.3%</li></ul>
         <p><strong>Risk deductions</strong></p><ul><li>none</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
@@ -1162,46 +1162,46 @@
     <span class="r-status">only one factor passes</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv" target="_blank" rel="noopener">JELLYT / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv" target="_blank" rel="noopener">AgxsVbL9y1CE…</a>
-    · pumpswap · age 49.07h · checked 2026-12-27T04:13:23Z
+    · pumpswap · age 52.1h · checked 2026-12-27T07:15:18Z
     · <a href="https://solscan.io/token/FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.00019495245</strong></div>
-      <div><span class="k">24h change</span><br><strong>-30.8%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$36.4k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$499.7k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$189.5k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>3065</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.00017824881</strong></div>
+      <div><span class="k">24h change</span><br><strong>-34.6%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$34.6k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$415.8k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$170.8k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>2631</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.1919</p>
+    · reserve/FDV 0.2025</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 85/100 — lower risk</strong>
+      <p class="r-safety"><strong>Risk score 90/100 — lower risk</strong>
       · LP: LP burned (verified) · GT 49
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>3029</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>17.3%</strong></div>
+        <div><span class="k">Holders</span><br><strong>3008</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>17.2%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>6.6%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>13.74x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.33x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>12.02x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.44x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.55% / $500 2.68%<br>
+      · est. slippage $100 0.57% / $500 2.81%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.3%</td><td>$264</td><td>4 / 3</td><td>57.1%</td></tr><tr><td>m15</td><td>+0.7%</td><td>$611</td><td>8 / 13</td><td>38.1%</td></tr><tr><td>h1</td><td>+8.8%</td><td>$6.9k</td><td>66 / 79</td><td>45.5%</td></tr><tr><td>h6</td><td>+5.0%</td><td>$68.7k</td><td>926 / 899</td><td>50.7%</td></tr><tr><td>h24</td><td>-30.8%</td><td>$499.7k</td><td>5774 / 5219</td><td>52.5%</td></tr></table></div>
+        <tr><td>m5</td><td>-3.7%</td><td>$639</td><td>9 / 4</td><td>69.2%</td></tr><tr><td>m15</td><td>-7.7%</td><td>$1.3k</td><td>17 / 11</td><td>60.7%</td></tr><tr><td>h1</td><td>+4.5%</td><td>$7.6k</td><td>113 / 85</td><td>57.1%</td></tr><tr><td>h6</td><td>-0.1%</td><td>$50.1k</td><td>784 / 585</td><td>57.3%</td></tr><tr><td>h24</td><td>-34.6%</td><td>$415.8k</td><td>4941 / 4442</td><td>52.7%</td></tr></table></div>
         <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain 8Jd2xsStjKgz
         · developer DG51AwMtgXij</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 AgxsVbL9y1… 9.9% · LP</li><li>#2 BRSoAg2hiL… 6.6%</li><li>#3 2J9ojyfcVc… 3.6% · LP</li><li>#4 EFAmoHKE5Y… 2.1%</li><li>#5 BA36AnwpTf… 1.6%</li><li>#6 Gy8xCgDuZY… 1.5%</li><li>#7 Cd71RcEFGV… 1.4%</li><li>#8 3RWhbR2fRe… 1.4%</li><li>#9 2D6xLttMsW… 1.3%</li><li>#10 FSUXyUKbTJ… 1.3% · Pool Authority</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 7%</li><li>-4 liquidity under $50k</li><li>-5 1h flow slightly sell-heavy (46% buys)</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 AgxsVbL9y1… 9.8% · LP</li><li>#2 BRSoAg2hiL… 6.6%</li><li>#3 2J9ojyfcVc… 3.5% · LP</li><li>#4 EFAmoHKE5Y… 2.1%</li><li>#5 BA36AnwpTf… 1.6%</li><li>#6 Gy8xCgDuZY… 1.5%</li><li>#7 Cd71RcEFGV… 1.4%</li><li>#8 3RWhbR2fRe… 1.4%</li><li>#9 2D6xLttMsW… 1.3%</li><li>#10 FSUXyUKbTJ… 1.3% · Pool Authority</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 7%</li><li>-4 liquidity under $50k</li></ul>
         <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
@@ -1216,47 +1216,47 @@
     <span class="r-status">only one factor passes</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8" target="_blank" rel="noopener">JOB / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8" target="_blank" rel="noopener">HAUVBmNthCFm…</a>
-    · pumpswap · age 1448.99h · checked 2026-12-27T04:13:05Z
+    · pumpswap · age 1452.02h · checked 2026-12-27T07:14:45Z
     · <a href="https://solscan.io/token/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0002230969</strong></div>
-      <div><span class="k">24h change</span><br><strong>-39.1%</strong></div>
-      <div><span class="k">Liquidity</span><br><strong>$69.0k</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$1.05M</strong></div>
-      <div><span class="k">FDV</span><br><strong>$217.2k</strong></div>
-      <div><span class="k">24h traders</span><br><strong>743</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.00023518479</strong></div>
+      <div><span class="k">24h change</span><br><strong>-34.0%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$70.1k</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$1.03M</strong></div>
+      <div><span class="k">FDV</span><br><strong>$229.0k</strong></div>
+      <div><span class="k">24h traders</span><br><strong>741</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.3177</p>
+    · reserve/FDV 0.3063</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 85/100 — lower risk</strong>
-      · LP: LP outstanding · GT 45
+      <p class="r-safety"><strong>Risk score 100/100 — lower risk</strong>
+      · LP: LP burned (verified) · GT 45
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>3194</strong></div>
-        <div><span class="k">Top-10 non-LP</span><br><strong>8.3%</strong></div>
+        <div><span class="k">Holders</span><br><strong>3187</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>8.6%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>1.0%</strong></div>
         <div><span class="k">Developer</span><br><strong>1.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>15.25x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.73x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>14.62x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>1.43x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
-      · est. slippage $100 0.29% / $500 1.43%<br>
+      · est. slippage $100 0.28% / $500 1.41%<br>
       Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
       Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
       <details><summary>Trader memo — flow, holders, risk deductions</summary>
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>+3.1%</td><td>$3.2k</td><td>41 / 35</td><td>53.9%</td></tr><tr><td>m15</td><td>-1.1%</td><td>$6.4k</td><td>97 / 131</td><td>42.5%</td></tr><tr><td>h1</td><td>+0.3%</td><td>$32.0k</td><td>442 / 478</td><td>48.0%</td></tr><tr><td>h6</td><td>-6.8%</td><td>$266.3k</td><td>3118 / 3153</td><td>49.7%</td></tr><tr><td>h24</td><td>-39.1%</td><td>$1.05M</td><td>12811 / 13200</td><td>49.3%</td></tr></table></div>
-        <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
+        <tr><td>m5</td><td>+0.9%</td><td>$1.6k</td><td>39 / 43</td><td>47.6%</td></tr><tr><td>m15</td><td>+1.0%</td><td>$10.8k</td><td>149 / 116</td><td>56.2%</td></tr><tr><td>h1</td><td>+3.0%</td><td>$60.9k</td><td>605 / 600</td><td>50.2%</td></tr><tr><td>h6</td><td>-6.3%</td><td>$296.9k</td><td>3179 / 3250</td><td>49.4%</td></tr><tr><td>h24</td><td>-34.0%</td><td>$1.03M</td><td>12741 / 13109</td><td>49.3%</td></tr></table></div>
+        <p><strong>LP:</strong> LP mint supply is 0 on Solana mainnet
         · creator onchain 7yFieKXjpnBv
         · developer BjRpXg6AFH2M</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 HAUVBmNthC… 16.5% · LP</li><li>#2 BjRpXg6AFH… 1.0%</li><li>#3 AFd8J5ZMvH… 1.0%</li><li>#4 5FbcveHjjn… 1.0%</li><li>#5 52xusPktoL… 1.0%</li><li>#6 481TtQGmm2… 1.0%</li><li>#7 7hsrgfQ3Zj… 0.8%</li><li>#8 GZz672TJTM… 0.8%</li><li>#9 653xJK1Uoq… 0.8%</li><li>#10 6wq9ToARSo… 0.7%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-15 LP tokens outstanding, lock unverified</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 HAUVBmNthC… 15.5% · LP</li><li>#2 BjRpXg6AFH… 1.0%</li><li>#3 AFd8J5ZMvH… 1.0%</li><li>#4 2o6Xd6b2vL… 1.0%</li><li>#5 5FbcveHjjn… 1.0%</li><li>#6 52xusPktoL… 1.0%</li><li>#7 481TtQGmm2… 1.0%</li><li>#8 7hsrgfQ3Zj… 0.8%</li><li>#9 GZz672TJTM… 0.8%</li><li>#10 653xJK1Uoq… 0.8%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>none</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
         </div>
       </details>
     </div>
@@ -1270,30 +1270,30 @@
     <span class="r-status">only one factor passes</span></div>
     <h3><a href="https://www.geckoterminal.com/solana/pools/5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy" target="_blank" rel="noopener">neet / SOL</a></h3>
     <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy" target="_blank" rel="noopener">5wNu5QhdpRGr…</a>
-    · pumpswap · age 5764.2h · checked 2026-12-27T04:13:32Z
+    · pumpswap · age 5767.23h · checked 2026-12-27T07:15:35Z
     · <a href="https://solscan.io/token/Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump" target="_blank" rel="noopener">Solscan</a></p>
     <div class="r-grid">
-      <div><span class="k">Price</span><br><strong>$0.0350</strong></div>
-      <div><span class="k">24h change</span><br><strong>+11.1%</strong></div>
+      <div><span class="k">Price</span><br><strong>$0.0346</strong></div>
+      <div><span class="k">24h change</span><br><strong>-7.6%</strong></div>
       <div><span class="k">Liquidity</span><br><strong>$1.50M</strong></div>
-      <div><span class="k">24h volume</span><br><strong>$751.0k</strong></div>
-      <div><span class="k">FDV</span><br><strong>$34.97M</strong></div>
-      <div><span class="k">24h traders</span><br><strong>1366</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$485.6k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$34.63M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>1204</strong></div>
     </div>
     <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
-    · reserve/FDV 0.0429</p>
+    · reserve/FDV 0.0433</p>
     
     <div class="trader">
-      <p class="r-safety"><strong>Risk score 74/100 — lower risk</strong>
-      · LP: LP outstanding · GT 89
+      <p class="r-safety"><strong>Risk score 69/100 — moderate risk</strong>
+      · LP: LP outstanding · GT 86
       · honeypot: unknown</p>
       <div class="r-grid">
-        <div><span class="k">Holders</span><br><strong>37405</strong></div>
+        <div><span class="k">Holders</span><br><strong>37413</strong></div>
         <div><span class="k">Top-10 non-LP</span><br><strong>16.7%</strong></div>
         <div><span class="k">Largest wallet</span><br><strong>5.8%</strong></div>
         <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
-        <div><span class="k">Vol / liquidity</span><br><strong>0.5x</strong></div>
-        <div><span class="k">Volume velocity</span><br><strong>0.31x</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>0.32x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.07x</strong></div>
       </div>
       <p class="r-safety"><strong>Paper plan:</strong> not eligible
       · size $100.0 (min($100, 0.5% of pool liquidity))
@@ -1304,13 +1304,13 @@
         <div class="r-detail">
         <div class="table-wrap"><table class="pass">
         <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
-        <tr><td>m5</td><td>-0.2%</td><td>$3.3k</td><td>17 / 26</td><td>39.5%</td></tr><tr><td>m15</td><td>+0.2%</td><td>$5.4k</td><td>43 / 40</td><td>51.8%</td></tr><tr><td>h1</td><td>+0.2%</td><td>$9.7k</td><td>63 / 72</td><td>46.7%</td></tr><tr><td>h6</td><td>-3.0%</td><td>$69.7k</td><td>345 / 277</td><td>55.5%</td></tr><tr><td>h24</td><td>+11.1%</td><td>$751.0k</td><td>2573 / 2001</td><td>56.3%</td></tr></table></div>
+        <tr><td>m5</td><td>-0.2%</td><td>$29</td><td>1 / 2</td><td>33.3%</td></tr><tr><td>m15</td><td>-0.2%</td><td>$33</td><td>2 / 3</td><td>40.0%</td></tr><tr><td>h1</td><td>-0.1%</td><td>$1.4k</td><td>11 / 25</td><td>30.6%</td></tr><tr><td>h6</td><td>-0.3%</td><td>$32.1k</td><td>225 / 240</td><td>48.4%</td></tr><tr><td>h24</td><td>-7.6%</td><td>$485.6k</td><td>2291 / 1343</td><td>63.0%</td></tr></table></div>
         <p><strong>LP:</strong> LP tokens exist; no lock verified by this agent
         · creator onchain AKtuXo9dg2uD
         · developer ESoMiyuJ1ksL</p>
-        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 Ge4p7K2p55… 5.8%</li><li>#2 Au1GUWfcad… 2.5%</li><li>#3 5wNu5QhdpR… 2.1% · LP</li><li>#4 BuqfibGhYr… 1.6%</li><li>#5 AH39BneW9U… 1.5%</li><li>#6 AoqwQGSKkq… 1.2%</li><li>#7 8fR8rFuNvK… 1.0%</li><li>#8 4vZ66F2Rv7… 1.0%</li><li>#9 DBgdDW1kD8… 1.0%</li><li>#10 H6K1Nu1tbE… 1.0%</li></ul>
-        <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 6%</li><li>-15 LP tokens outstanding, lock unverified</li><li>-5 1h flow slightly sell-heavy (47% buys)</li></ul>
-        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 Ge4p7K2p55… 5.8%</li><li>#2 Au1GUWfcad… 2.5%</li><li>#3 5wNu5QhdpR… 2.2% · LP</li><li>#4 BuqfibGhYr… 1.6%</li><li>#5 AH39BneW9U… 1.5%</li><li>#6 AoqwQGSKkq… 1.2%</li><li>#7 8fR8rFuNvK… 1.0%</li><li>#8 4vZ66F2Rv7… 1.0%</li><li>#9 DBgdDW1kD8… 1.0%</li><li>#10 H6K1Nu1tbE… 1.0%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-6 largest non-LP wallet 6%</li><li>-15 LP tokens outstanding, lock unverified</li><li>-10 sellers dominate 1h flow (31% buys)</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✓ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✗ 1h buy share &gt;= 45%</li><li>✗ LP not outstanding</li></ul>
         </div>
       </details>
     </div>
@@ -1319,18 +1319,72 @@
       <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✓ fdv&lt;=50M</li><li>✗ reserve/fdv&gt;=0.05</li></ul></div>
     </details>
   </article>
+  <article class="receipt is-watch">
+    <div class="r-top"><span class="badge watch">WATCH</span>
+    <span class="r-status">only one factor passes</span></div>
+    <h3><a href="https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9" target="_blank" rel="noopener">TRUMP / USDC</a></h3>
+    <p class="r-meta">Pool <a href="https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9" target="_blank" rel="noopener">3C5YE97HADPD…</a>
+    · meteora · age 16992.38h · checked 2026-12-27T07:16:42Z
+    · <a href="https://solscan.io/token/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN" target="_blank" rel="noopener">Solscan</a></p>
+    <div class="r-grid">
+      <div><span class="k">Price</span><br><strong>$0.7594</strong></div>
+      <div><span class="k">24h change</span><br><strong>+0.5%</strong></div>
+      <div><span class="k">Liquidity</span><br><strong>$3.19M</strong></div>
+      <div><span class="k">24h volume</span><br><strong>$496.0k</strong></div>
+      <div><span class="k">FDV</span><br><strong>$759.38M</strong></div>
+      <div><span class="k">24h traders</span><br><strong>562</strong></div>
+    </div>
+    <p class="r-safety"><strong>Safety:</strong> verified onchain — mint and freeze authority revoked
+    · reserve/FDV 0.0042</p>
+    
+    <div class="trader">
+      <p class="r-safety"><strong>Risk score 40/100 — high risk</strong>
+      · LP: unverified · GT 84
+      · honeypot: unknown</p>
+      <div class="r-grid">
+        <div><span class="k">Holders</span><br><strong>692880</strong></div>
+        <div><span class="k">Top-10 non-LP</span><br><strong>86.9%</strong></div>
+        <div><span class="k">Largest wallet</span><br><strong>63.1%</strong></div>
+        <div><span class="k">Developer</span><br><strong>0.0%</strong></div>
+        <div><span class="k">Vol / liquidity</span><br><strong>0.16x</strong></div>
+        <div><span class="k">Volume velocity</span><br><strong>0.76x</strong></div>
+      </div>
+      <p class="r-safety"><strong>Paper plan:</strong> not eligible
+      · size $100.0 (min($100, 0.5% of pool liquidity))
+      · est. slippage $100 0.01% / $500 0.03%<br>
+      Invalidation: -25% from reference, or liquidity down 30%, or 1h buy share under 40%. Scale out: sell half at +50%, rest at +100% (paper).
+      Time stop: 24h, then settle whatever the price is. Simulation only — no trade placed.</p>
+      <details><summary>Trader memo — flow, holders, risk deductions</summary>
+        <div class="r-detail">
+        <div class="table-wrap"><table class="pass">
+        <tr><th>Window</th><th>Price</th><th>Volume</th><th>Buys / sells</th><th>Buy share</th></tr>
+        <tr><td>m5</td><td>+0.0%</td><td>$868</td><td>0 / 3</td><td>0.0%</td></tr><tr><td>m15</td><td>+0.2%</td><td>$6.9k</td><td>21 / 7</td><td>75.0%</td></tr><tr><td>h1</td><td>+0.6%</td><td>$15.6k</td><td>47 / 18</td><td>72.3%</td></tr><tr><td>h6</td><td>+1.6%</td><td>$133.3k</td><td>285 / 99</td><td>74.2%</td></tr><tr><td>h24</td><td>+0.5%</td><td>$496.0k</td><td>1326 / 862</td><td>60.6%</td></tr></table></div>
+        <p><strong>LP:</strong> layout of program LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo not decoded
+        · creator onchain unverified
+        · developer GH7uSB9XoiqC</p>
+        <p><strong>Top holders (CoinGecko, LP labelled)</strong></p><ul><li>#1 2RH6rUTPBJ… 63.1%</li><li>#2 2JEPvvG1kA… 7.2%</li><li>#3 9WzDXwBbmk… 5.7% · Wallet 3</li><li>#4 8N2ssXZGJb… 3.4%</li><li>#5 51yZyDSnec… 3.3%</li><li>#6 CBEADkb8TZ… 1.4%</li><li>#7 8Mm46Csqxi… 0.9%</li><li>#8 3gd3dqgtJ4… 0.6%</li><li>#9 3S7zwPM8Ay… 0.6%</li><li>#10 3B7XAQrLoE… 0.5%</li></ul>
+        <p><strong>Risk deductions</strong></p><ul><li>-30 top-10 non-LP holders 87%</li><li>-20 largest non-LP wallet 63%</li><li>-10 LP lock/burn unverified</li></ul>
+        <p><strong>Paper entry checks</strong></p><ul><li>✗ verdict is SCOUT</li><li>✗ risk score &gt;= 55</li><li>✓ not chasing (15m move &lt;= +35%)</li><li>✓ 1h buy share &gt;= 45%</li><li>✓ LP not outstanding</li></ul>
+        </div>
+      </details>
+    </div>
+    <details><summary>Factor checks</summary>
+      <div class="r-detail"><p><strong>Factor A — traction</strong></p><ul><li>✓ reserve_usd&gt;=5000</li><li>✓ volume_h24&gt;=1000</li><li>✓ traders_h24&gt;=20</li><li>✓ chg_h24&gt;=-30%</li></ul>
+      <p><strong>Factor B — safety</strong></p><ul><li>✓ mint_authority_revoked</li><li>✓ freeze_authority_revoked</li><li>✓ pool_age&gt;=1h</li><li>✗ fdv&lt;=50M</li><li>✗ reserve/fdv&gt;=0.05</li></ul></div>
+    </details>
+  </article>
 
-<details class="fold"><summary>Passed over — 38 tokens</summary><div class="fold-body">
+<details class="fold"><summary>Passed over — 37 tokens</summary><div class="fold-body">
 <p class="section-sub">Neither factor passed, or a safety red flag. Shown so the filter is auditable, not just its hits.</p>
 <div class="table-wrap"><table class="pass">
 <tr><th>Pool</th><th>Price</th><th>Liquidity</th><th>24h</th><th>Why it passed</th></tr>
-<tr><td><a href="https://www.geckoterminal.com/solana/pools/955KHzv31bRpdDYFuTTeEfKf56DGdpzpFYKbgECzgdGc" target="_blank" rel="noopener">SPOON / SOL</a></td><td>$2.2363528e-06</td><td>$1.4k</td><td>+32.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/5XAhGNp25GL7uTBh2K2Nm4s4hutHQbvxnMgRyzs3EDWb" target="_blank" rel="noopener">wind / SOL</a></td><td>$1.8148906e-06</td><td>$1.8k</td><td>+7.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/HJmspXUjvpqN6pNGi3JJyThmnyqcMbx3s47XzcAPeQTL" target="_blank" rel="noopener">GrenCAT / SOL</a></td><td>$3.4851878e-06</td><td>$2.9k</td><td>+25.2%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/GE1VQfJqe4U2RSJ9EiBxBvZAvXHyZvCgGAmxajddg7Bd" target="_blank" rel="noopener">wApe / SOL</a></td><td>$7.5927753e-09</td><td>$17</td><td>+53.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/E3ZajGBYwuRCf29N6oCZosj5L7XJCL2fhNvJpKC1B9LR" target="_blank" rel="noopener">YARPO / SOL</a></td><td>$1.2094844e-06</td><td>$979</td><td>-26.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BCQY4nv4pHa7wa4mpjxNb8MbrZn4CZVUuEgMf6svD9SS" target="_blank" rel="noopener">SHIBE / SOL</a></td><td>$5.7985416e-06</td><td>$5.6k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/FVzivkBEYGb3tZhaT6NCuUZ8xazUQ8D8dieYAE3P1kz4" target="_blank" rel="noopener">SURFER / SOL</a></td><td>$5.5878474e-07</td><td>$1.5k</td><td>-49.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BChWN8pfFdBYJAzKpSNyaWpWbRuhV2ZHRnR5HxTeutD2" target="_blank" rel="noopener">NOVALUE / PEPE++</a></td><td>$1.1874725e-06</td><td>$1.0k</td><td>-8.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/Am8HGHEWr9B6SQbZypVAGQEq3g9eWYD1jXRsrizcBvVv" target="_blank" rel="noopener">SPOON / SOL</a></td><td>$1.3530691e-06</td><td>$1.1k</td><td>-20.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/7ZzKXaUsqfyW8ZE6RKaBRcSTGq5K8FJFwDWpgvL7SkGz" target="_blank" rel="noopener">BANGBANG / SOL</a></td><td>$2.9777273e-06</td><td>$2.4k</td><td>-19.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/GtjuTkXnq8CUwwJyKustrHhau3kmjtFM194NYHTu2Bpy" target="_blank" rel="noopener">TPLW / SOL</a></td><td>$1.8894198e-06</td><td>$1.9k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/H9j13yFQ362kYtc1Drrcd5BpUPjgHzzzobfW3xYmErYx" target="_blank" rel="noopener">SOCIAL / SOL</a></td><td>$1.9773007e-07</td><td>$201</td><td>+8.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/A5J7Kc64MdaYEwWb9qQtSxJxGkGT5rAH5oz9B8nKSUK6" target="_blank" rel="noopener">qlg / SOL</a></td><td>$7.1786323e-07</td><td>$493</td><td>-63.2%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/39JmpAx57HZdzUb5GuqvC9A72qxPKB8tbq1kNE89BuuZ" target="_blank" rel="noopener">NOVALUE / PEPE++</a></td><td>$1.3235164e-06</td><td>$1.0k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/267QEQxCsyhMEdnBRAc6qax9nh3S7TMctbsMFZQUgZTp" target="_blank" rel="noopener">SCRVAN / SOL</a></td><td>$2.0137641e-06</td><td>$1.6k</td><td>+17.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/CTaYor8jp5ygFVvyJv8pSuyem6zJFqEPfppT67WmgBEs" target="_blank" rel="noopener">$BWIZ / SOL</a></td><td>$1.694249e-06</td><td>$1.3k</td><td>-0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BrzNYF1kQUUDiD8Nh6Gd8GPJsf7UXkCdw75vjmhowFLx" target="_blank" rel="noopener">TTT / SOL</a></td><td>$1.6470331e-06</td><td>$967</td><td>-6.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4czEvTuY27nY8gakwVnZVA239nmqmpKEJf18EWBvj7ca" target="_blank" rel="noopener">NOVALUE / PEPE++</a></td><td>$1.2912462e-06</td><td>$1.1k</td><td>-0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/Dt9afHR7HWrYkWspNK3zXBmkQekRSdV6rDULAr3A3PbV" target="_blank" rel="noopener">HEYMAMA / SOL</a></td><td>$1.6762121e-06</td><td>$1.3k</td><td>-1.2%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BWU9g8j6ZRFYyggNTBuVfXgrvTdUmRsDfdxDxuQ5H8dF" target="_blank" rel="noopener">SOCIAL / SOL</a></td><td>$1.6805599e-06</td><td>$1.4k</td><td>-12.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/GfbTTStSLEupmB7gSSjQHpMarqW5K2yV3CbkBDK8JepP" target="_blank" rel="noopener">att / SOL</a></td><td>$4.5880735e-06</td><td>$3.4k</td><td>+150.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4gaeFDo1FeYsJeYJE1DX2u13oeiJWqE9moo9YoE2m3gj" target="_blank" rel="noopener">DEEPZ / ZEC</a></td><td>$5.2182685e-06</td><td>$4.1k</td><td>+76.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/ByJCKhQa6D63Bd3z7RGHAWCUdSTiix1i9pAicbrtqgs" target="_blank" rel="noopener">NOVALUE / PEPE++</a></td><td>$1.3286393e-06</td><td>$1.0k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6W19Z685ZwPxpvMfZ6DY7QT2ivmc7XqAhJwGuaeF6SKS" target="_blank" rel="noopener">[invalid] / SOL</a></td><td>$1.7401567e-06</td><td>$1.4k</td><td>-10.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9KcH8oW2izf8TH71gJV1d54scyJkZn8ALEFsAA38d7eq" target="_blank" rel="noopener">NOVALUE / Hedwig</a></td><td>$1.0527755e-06</td><td>$840</td><td>-10.2%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/Dk3VuKh19oepn6bibHPbvc91im5ckonKBnt8YnVvp8y5" target="_blank" rel="noopener">SELTH495 / SOL</a></td><td>$2.4067642e-06</td><td>$1.7k</td><td>+28.5%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/7B2LBuzwdJZYSY9sXn4sFB9T3fjHT8BusYctK58gBgri" target="_blank" rel="noopener">SPOON / SOL</a></td><td>$1.95027e-06</td><td>$1.5k</td><td>+27.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/AHULzac6GTpjMoLsk1E5AjkCrkRPSBH8Tis52GaovTPa" target="_blank" rel="noopener">CARTEL / SOL</a></td><td>$1.6956061e-06</td><td>$1.8k</td><td>+3.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/585wqWCccedWDwhGEBG8gGkZBr6HPkMstaiY8tKbYxn" target="_blank" rel="noopener">FROGUL / SOL</a></td><td>$8.9358241e-07</td><td>$1.4k</td><td>-16.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/B85bRFYyAVkUEpuYDMEiag8xgyNMaMVNYkwtHNBCL7ZS" target="_blank" rel="noopener">mibozoly / SOL</a></td><td>$1.2666751e-06</td><td>$1.0k</td><td>-24.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BBHZjLvNs2BS7GyCYeyEqNuGtp11EryHoLEs2eRzhNdE" target="_blank" rel="noopener">asumbdumb / SOL</a></td><td>$2.2351896e-06</td><td>$1.8k</td><td>+32.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/G4bPgHHexFfEtk9F4CTFAxqmKA4CycLqSoy3b5M5ksmf" target="_blank" rel="noopener">USMS / SOL</a></td><td>$6.2142058e-07</td><td>$496</td><td>-63.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9VcvpLgqQnNshefLFtaWetfr6Qj2mMWEMY2yU4DcZmhJ" target="_blank" rel="noopener">ROUNDY / SOL</a></td><td>$1.7577752e-06</td><td>$1.3k</td><td>+3.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/AfY37PmZeutUKUNmyqddvb4txcFnrF8oXiHQLVeZCE7F" target="_blank" rel="noopener">SOCIAL / SOL</a></td><td>$1.7295005e-06</td><td>$1.4k</td><td>-62.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6C4UdVr72dcwN3KzMobiJke4kd2k6n1BMdh9wptiYheW" target="_blank" rel="noopener">SPOON / SOL</a></td><td>$2.5150417e-06</td><td>$2.0k</td><td>+48.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4GnP8G9c7uMukSY3oz88TQo5tGn9ChUnYLhigED37gC9" target="_blank" rel="noopener">OTTER / SOL</a></td><td>$1.7561147e-06</td><td>$1.1k</td><td>-2.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6htGzb6mQeNVCgN5BYYYtEXcXLisJ4ftbdGV3ikxqUSy" target="_blank" rel="noopener">ROBOT / SOL</a></td><td>$1.0287375e-07</td><td>$182</td><td>-86.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4iFHtKssDoX8ztK5qhv4H22jJcbJbTddeNSnNLNA4vKi" target="_blank" rel="noopener">Buffett / SOL</a></td><td>$1.6944693e-06</td><td>$1.3k</td><td>+0.9%</td><td>neither factor passes</td></tr>
+<tr><td><a href="https://www.geckoterminal.com/solana/pools/45rFT7iCahh7D3HTByCjzoyKvJsfUnDdhu9owrHgZiYt" target="_blank" rel="noopener">LUNC / FORK</a></td><td>$3.8206046e-05</td><td>$1</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BvquNqHfgJ3a7UUCpraz7exAQCmTv7MZRXkuVhpd2hFg" target="_blank" rel="noopener">ROYALMUS / SOL</a></td><td>$2.6713247e-06</td><td>$1.4k</td><td>+24.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/3fURUaSWomQL1FqK8ZNTjmFqK1Sn84dfjTpZko6N7pvM" target="_blank" rel="noopener">量子狗 / SOL</a></td><td>$2.7090535e-13</td><td>$0</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4KfaMRPAvfaNGNVLa3EQHs79UeDGd3Z4WDSCh3zPmFqu" target="_blank" rel="noopener">量子狗 / SOL</a></td><td>$1.9680425e-06</td><td>$0</td><td>+21.2%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/CjHsJkeCfwAQwp3L4t6TVPim3nWo1jHPbb2iwzr5wYBb" target="_blank" rel="noopener">LUME / PUMP</a></td><td>$3.123476e-06</td><td>$2.5k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/6wvbcqXhCYuPKmqBCgLLzMvosgmVjbrabrYwBHYm8PMU" target="_blank" rel="noopener">量子狗 / SOL</a></td><td>$1.7726632e-06</td><td>$66.9k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/vmkDUQNxJpSSH35Z2rLDQCbAYRRrz9PJXjXijYH1UJE" target="_blank" rel="noopener">dogbaton / SOL</a></td><td>$3.1786478e-06</td><td>$2.0k</td><td>+53.2%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/5VFcDct7EHEJH9Fu8Qu7YDf2QhAcvwD8tcA9tSyWTvZ4" target="_blank" rel="noopener">CRANE / SOL</a></td><td>$4.2953094e-06</td><td>$2.0k</td><td>+111.5%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/tA2KCymxTddmz1qM2nkkjQrCcVqTdkCY2bkkuxkWWBZ" target="_blank" rel="noopener">WISHLIST / SOL</a></td><td>$1.2613535e-06</td><td>$597</td><td>-16.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/61ePjNSmJvS1yXDLZgD22NbVkJzGyRb9LsWScP5xZvur" target="_blank" rel="noopener">trench / SOL</a></td><td>$1.3314771e-06</td><td>$1.1k</td><td>-24.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4iwagBkZn2R4BDpXnqzwcCuP75oTiyCGjRqjujTmooCs" target="_blank" rel="noopener">IF / SOL</a></td><td>$2.5828849e-05</td><td>$1.9k</td><td>+12.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8ZWMp3hDCxJYFqFjNDfbVTnc3E3W4dHbQJvfgJqP9u9T" target="_blank" rel="noopener">HOMIE / SOL</a></td><td>$4.3536099e-05</td><td>$0</td><td>+2159.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/3xNf29hiqrBDt7EMccRY9fgqZUbYtsN2j1RVBH6AzkBu" target="_blank" rel="noopener">ZOMBIE / SOL</a></td><td>$2.6759055e-06</td><td>$2.1k</td><td>+61.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8gFQuMBLBmX3SHLjUv7bNgYNwzJmrfQi9iWPS4kEU6gK" target="_blank" rel="noopener">UGLIЕS / SOL</a></td><td>$2.7139502e-11</td><td>$0</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/CLYFHMyB3fvfANTt1y6W98hTmxQMC9HSPLcMfm7qWvUr" target="_blank" rel="noopener">UGLIЕS / SOL</a></td><td>$3.5325607e-05</td><td>$0</td><td>+426.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9C4zFuLrJ3fxKTuJ8Lkt9v7AiB8PWAiPdEX7CmQ11R6c" target="_blank" rel="noopener">UGLIЕS / SOL</a></td><td>$1.4138547e-07</td><td>$0</td><td>+391.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/8VMJopcKeBxUQxogpkDb3wzmuT9JjtfMSHwPZ2NxDng3" target="_blank" rel="noopener">BLUE / SOL</a></td><td>$6.1910911e-07</td><td>$550</td><td>-51.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/EgxvQgGf23ibswny8n3uNy1hBnbewRhiKK7wwuG3rFJU" target="_blank" rel="noopener">Goonbot / SOL</a></td><td>$1.7064212e-06</td><td>$1.4k</td><td>-23.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/DAzQknxy9A6rR9ZV6j8M93L9XsMDsqrAUBYkHSiTrLqm" target="_blank" rel="noopener">GD / SOL</a></td><td>$9.0406888e-07</td><td>$1.6k</td><td>-55.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/2ZuGfPmaGnXj2cgbiJRFTb3WqZRCiUHKqBrGjQGSkm7Z" target="_blank" rel="noopener">COW / SOL</a></td><td>$5.2938565e-07</td><td>$572</td><td>-66.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BU88z4VNgdxyzMBtGVQBT7wpCEBEk5N3pA4bvNcCCqEF" target="_blank" rel="noopener">puff / SOL</a></td><td>$1.5485593e-06</td><td>$1.5k</td><td>+31.9%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/129GK93A3DraUnrqJy3HUGZqfpk7YF7sj2UjH2e2MNmn" target="_blank" rel="noopener">HAPPYSHA / SOL</a></td><td>$4.6060726e-08</td><td>$66</td><td>-97.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/9J1XCXMYRwBXVfrxvJkJaXASMBbzKift4ar1GHzqgzk2" target="_blank" rel="noopener">CattyPink / SOL</a></td><td>$2.5344179e-06</td><td>$3.1k</td><td>+50.3%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/498ryQ8mmCSq8ENSkXSDuR7Qb2oWyXFq7Aph14xAz8gy" target="_blank" rel="noopener">GNB / SOL</a></td><td>$4.3213448e-08</td><td>$36</td><td>-97.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/CWaDmaCqApXxtXKWrmoagzg1uGWLSu2JME1SWEFDTyY" target="_blank" rel="noopener">HM / SOL</a></td><td>$1.7211786e-06</td><td>$1.5k</td><td>-20.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/G1syfvM7dyypDp6myLU3bY7CVyQbJVcdd1mTM3zkjMkw" target="_blank" rel="noopener">PRAWN / SOL</a></td><td>$2.1509675e-06</td><td>$1.6k</td><td>+27.5%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/7bEXEVCFQWZTsjxm9qZm3h5tvuT99R4DBKMv1LUS5m8t" target="_blank" rel="noopener">FOMO / SOL</a></td><td>$2.7143049e-11</td><td>$0</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/Bk9WVCZiq1C8e1KLm8agtL6Ga3Y9GaFm2VvHrgtCFMaR" target="_blank" rel="noopener">FOMO / SOL</a></td><td>$4.4206085e-05</td><td>$1</td><td>+2164.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BVsPFiUnFTQddHVDSweVMoMbdSYPFpTsiDNMrrRLrS9s" target="_blank" rel="noopener">cwoin / SOL</a></td><td>$1.6842119e-06</td><td>$1.3k</td><td>-30.8%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/EjXZ5KKNdv2XN1qs9fCZLcVaYanwAeAui2fiTmQJ4X6" target="_blank" rel="noopener">potter / SOL</a></td><td>$1.1194877e-06</td><td>$913</td><td>+1.4%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/4GhavVfEAL3WXDENa82k453ncHVTCivzVUgLkzpEaHCN" target="_blank" rel="noopener">dogbaton / SOL</a></td><td>$9.3002965e-08</td><td>$308</td><td>-94.6%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/FmSDyHLhS6GB3jnL6jaMPC8W41fefh54mDqbw1swQUe1" target="_blank" rel="noopener">ՍՏᎠТ / USDT</a></td><td>$1.0106</td><td>$9</td><td>+21.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/BgVW9DKfjpBmZRQAD7heagC984PTKYba5E5qzK2cr5Xb" target="_blank" rel="noopener">ELIZABETH / SOL</a></td><td>$2.3069582e-07</td><td>$113</td><td>-89.7%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/AWW6vQKtCnMvLqpTgy3pLCUxMe6xHbSTuh8oULyQTG4q" target="_blank" rel="noopener">FEET / SOL</a></td><td>$1.0791374e-06</td><td>$819</td><td>-36.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/F3MPPWBhFQ1fHLWcSa6iufieuVv1vtaTEmjGvz7VcJWc" target="_blank" rel="noopener">BEAT / SOL</a></td><td>$2.4169952e-05</td><td>$15.5k</td><td>+599.1%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/DTjR8Z7houAH9UwotQ8PwMWNZLD5HsQUg1px9BFnomji" target="_blank" rel="noopener">HCAT / SOL</a></td><td>$1.6877573e-06</td><td>$1.3k</td><td>+0.0%</td><td>neither factor passes</td></tr><tr><td><a href="https://www.geckoterminal.com/solana/pools/5ogY1MF1jtpPZtuzMx9Wr8tkjRySScQVYqKEJshdVbsD" target="_blank" rel="noopener">babygroot / SOL</a></td><td>$1.7098612e-06</td><td>$1.4k</td><td>+0.0%</td><td>neither factor passes</td></tr>
 </table></div>
 </div></details>
 
 <footer>
 <p><strong>Data from CoinGecko API.</strong> Pool and price data: CoinGecko Pro API (onchain endpoints, network solana). Safety checks: Solana mainnet public RPC (getAccountInfo). Raw receipts: <a href="ledger.json">ledger.json</a> · calibration: <a href="calibration.json">calibration.json</a> · settlement: <a href="settlement.json">settlement.json</a> · source: <a href="https://github.com/airdropgodx24/longtail-scout">github.com/airdropgodx24/longtail-scout</a>.</p>
-<p>Built 7–15 Dec 2026 for the CoinGecko Long Tail hackathon (AI Agents track, Superteam Earn) by Edmund Abua. Run finished 2026-12-27 04:14:48 UTC. This page rebuilds every time the agent runs; the numbers above are the last run, not a live feed.</p>
+<p>Built 7–15 Dec 2026 for the CoinGecko Long Tail hackathon (AI Agents track, Superteam Earn) by Edmund Abua. Run finished 2026-12-27 07:17:54 UTC. This page rebuilds every time the agent runs; the numbers above are the last run, not a live feed.</p>
 </footer>
 </div>
 </body>
