@@ -1,28 +1,36 @@
 {
-  "generated_at": "2026-12-27T13:15:34Z",
-  "previous_scan_pools": 49,
+  "generated_at": "2026-12-27T16:17:07Z",
+  "previous_scan_pools": 56,
   "alerts": [
     {
       "type": "scout_dropped",
-      "pool": "DEX / SOL",
-      "pool_address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
+      "pool": "ZOGE / ZEC",
+      "pool_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "scout_dropped",
-      "pool": "JELLYT / SOL",
-      "pool_address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
+      "pool": "DEXDATA / SOL",
+      "pool_address": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "ZOGE / ZEC",
-      "pool_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
-      "price_usd": 0.0017114926716573257,
-      "risk_score": 54,
+      "pool": "pippin / SOL",
+      "pool_address": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
+      "price_usd": 0.012269993046473728,
+      "risk_score": 40,
       "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "OpiumBird / SOL",
+      "pool_address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
+      "price_usd": 0.0009963577421456095,
+      "risk_score": 90,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
