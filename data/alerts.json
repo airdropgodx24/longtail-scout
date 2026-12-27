@@ -1,21 +1,44 @@
 {
-  "generated_at": "2026-12-26T22:14:48Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-27T01:15:05Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
+      "type": "new_scout",
+      "pool": "ZANT / SOL",
+      "pool_address": "4sef85vCU9NE7NUF6UfbeuudwvLrGs6kUYXbpsb4Q3WF",
+      "price_usd": 0.00038481306973876805,
+      "risk_score": 71,
+      "paper_eligible": false
+    },
+    {
       "type": "scout_dropped",
-      "pool": "SOLC / SOL",
-      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "pool": "Scanny / SOL",
+      "pool_address": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "TAPP / SOL",
+      "pool_address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "DEXDATA / SOL",
-      "pool_address": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
-      "price_usd": 0.00016095212200136595,
-      "risk_score": 90,
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "price_usd": 0.0012455008462366741,
+      "risk_score": 94,
       "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "ZOGE / ZEC",
+      "pool_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+      "price_usd": 0.0018154910983020885,
+      "risk_score": 54,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
