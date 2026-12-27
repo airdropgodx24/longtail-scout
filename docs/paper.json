@@ -1,10 +1,10 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 121,
-  "invested_usd": 12100,
-  "value_usd": 8266.83,
-  "pnl_usd": -3833.17,
-  "pnl_pct": -31.68,
+  "settled_positions": 126,
+  "invested_usd": 12600,
+  "value_usd": 8486.73,
+  "pnl_usd": -4113.27,
+  "pnl_pct": -32.65,
   "open_tracked": 5,
   "positions": [
     {
@@ -974,6 +974,46 @@
       "return_pct": 10.2,
       "paper_in_usd": 100,
       "paper_out_usd": 110.2
+    },
+    {
+      "pool": "FMM / SOL",
+      "pool_address": "H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP",
+      "scouted_at": "2026-12-26T10:13:40Z",
+      "return_pct": -80.79,
+      "paper_in_usd": 100,
+      "paper_out_usd": 19.21
+    },
+    {
+      "pool": "Scanny / SOL",
+      "pool_address": "4ZYNT5Z7hDuauhiEvA7UH4ENk6aXXcLGDm9grd92Mysq",
+      "scouted_at": "2026-12-26T10:13:58Z",
+      "return_pct": 19.93,
+      "paper_in_usd": 100,
+      "paper_out_usd": 119.93
+    },
+    {
+      "pool": "GOAT / SOL",
+      "pool_address": "4vYMspirbk2BwbLPMQnJi5GaHQwX4gqBbWCLDfC9pZPP",
+      "scouted_at": "2026-12-26T10:13:31Z",
+      "return_pct": -74.23,
+      "paper_in_usd": 100,
+      "paper_out_usd": 25.77
+    },
+    {
+      "pool": "TAPP / SOL",
+      "pool_address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+      "scouted_at": "2026-12-26T10:12:23Z",
+      "return_pct": -55.7,
+      "paper_in_usd": 100,
+      "paper_out_usd": 44.3
+    },
+    {
+      "pool": "REPL / SOL",
+      "pool_address": "Dc22Q39oAoWKeWcBLmm3NzaQUmJFzL1S24Nihzy98iaT",
+      "scouted_at": "2026-12-26T10:14:40Z",
+      "return_pct": -89.31,
+      "paper_in_usd": 100,
+      "paper_out_usd": 10.69
     }
   ]
 }

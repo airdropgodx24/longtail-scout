@@ -1,44 +1,28 @@
 {
-  "generated_at": "2026-12-27T10:14:24Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-27T13:15:34Z",
+  "previous_scan_pools": 49,
   "alerts": [
     {
-      "type": "new_scout",
-      "pool": "Hedwig / SOL",
-      "pool_address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
-      "price_usd": 0.00020122705488567308,
-      "risk_score": 92,
-      "paper_eligible": true
-    },
-    {
       "type": "scout_dropped",
-      "pool": "Freenet / SOL",
-      "pool_address": "3RU5s2zzUJ21oZ7JPqnJajcVUfkhcV6Tb7tiEvRWFyAx",
+      "pool": "DEX / SOL",
+      "pool_address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
       "type": "scout_dropped",
-      "pool": "FlyTrader / SOL",
-      "pool_address": "AjZjdVYBcEApSRwWNpDP9Qwa68KWcmjd21kDTk1BoQPz",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
       "pool": "JELLYT / SOL",
       "pool_address": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv",
-      "price_usd": 0.00018625365311732083,
-      "risk_score": 90,
-      "paper_eligible": true
+      "now": "WATCH",
+      "reason": "only one factor passes"
     },
     {
       "type": "new_scout",
-      "pool": "TWO / SOL",
-      "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-      "price_usd": 0.0010247772664397615,
-      "risk_score": 100,
-      "paper_eligible": true
+      "pool": "ZOGE / ZEC",
+      "pool_address": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye",
+      "price_usd": 0.0017114926716573257,
+      "risk_score": 54,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
