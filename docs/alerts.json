@@ -1,26 +1,49 @@
 {
-  "generated_at": "2026-12-28T16:15:06Z",
-  "previous_scan_pools": 59,
+  "generated_at": "2026-12-28T19:17:50Z",
+  "previous_scan_pools": 54,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "MEOWZILLA / SOL",
-      "pool_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
-      "price_usd": 0.0015537615725545605,
-      "risk_score": 96,
+      "pool": "Max / SOL",
+      "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+      "price_usd": 0.00025229546038281237,
+      "risk_score": 92,
       "paper_eligible": true
     },
     {
       "type": "scout_dropped",
-      "pool": "TESTNET / SOL",
-      "pool_address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
+      "pool": "MEOWZILLA / SOL",
+      "pool_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
       "now": "WATCH",
       "reason": "only one factor passes"
     },
     {
+      "type": "new_scout",
+      "pool": "TAPP / SOL",
+      "pool_address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
+      "price_usd": 0.00021798313121218594,
+      "risk_score": 96,
+      "paper_eligible": false
+    },
+    {
       "type": "scout_dropped",
-      "pool": "OpiumBird / SOL",
-      "pool_address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
+      "pool": "486 / SOL",
+      "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "baton / PUMP",
+      "pool_address": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
+      "price_usd": 0.004856620585209677,
+      "risk_score": 100,
+      "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "LOOKSMAX / SOL",
+      "pool_address": "AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8",
       "now": "WATCH",
       "reason": "only one factor passes"
     }
