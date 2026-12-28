@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-28T10:14:51Z",
-  "previous_scan_pools": 58,
+  "generated_at": "2026-12-28T13:14:58Z",
+  "previous_scan_pools": 56,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "RUSHMINE / SOL",
-      "pool_address": "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV",
-      "price_usd": 0.000493732492435774,
+      "pool": "486 / SOL",
+      "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+      "price_usd": 0.0002985545390499481,
       "risk_score": 92,
       "paper_eligible": true
     },
     {
-      "type": "scout_dropped",
-      "pool": "486 / SOL",
-      "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "Punch / SOL",
+      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "price_usd": 0.0006813465296051803,
+      "risk_score": 75,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."

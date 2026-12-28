@@ -1,11 +1,11 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 126,
-  "invested_usd": 12600,
-  "value_usd": 8486.73,
-  "pnl_usd": -4113.27,
-  "pnl_pct": -32.65,
-  "open_tracked": 5,
+  "settled_positions": 131,
+  "invested_usd": 13100,
+  "value_usd": 8788.15,
+  "pnl_usd": -4311.85,
+  "pnl_pct": -32.91,
+  "open_tracked": 11,
   "positions": [
     {
       "pool": "SANTAHAT / SOL",
@@ -1014,6 +1014,46 @@
       "return_pct": -89.31,
       "paper_in_usd": 100,
       "paper_out_usd": 10.69
+    },
+    {
+      "pool": "Hedwig / SOL",
+      "pool_address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
+      "scouted_at": "2026-12-27T10:14:09Z",
+      "return_pct": -44.49,
+      "paper_in_usd": 100,
+      "paper_out_usd": 55.51
+    },
+    {
+      "pool": "DEX / SOL",
+      "pool_address": "2rx1YEp73JBUaCctVqn7piaLDkppPUCsWmDyM1raPhXH",
+      "scouted_at": "2026-12-27T10:11:53Z",
+      "return_pct": -58.28,
+      "paper_in_usd": 100,
+      "paper_out_usd": 41.72
+    },
+    {
+      "pool": "DEXDATA / SOL",
+      "pool_address": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
+      "scouted_at": "2026-12-27T10:12:19Z",
+      "return_pct": -22.32,
+      "paper_in_usd": 100,
+      "paper_out_usd": 77.68
+    },
+    {
+      "pool": "486 / SOL",
+      "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
+      "scouted_at": "2026-12-27T10:12:37Z",
+      "return_pct": -34.56,
+      "paper_in_usd": 100,
+      "paper_out_usd": 65.44
+    },
+    {
+      "pool": "$1 / SOL",
+      "pool_address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+      "scouted_at": "2026-12-27T10:11:36Z",
+      "return_pct": -38.93,
+      "paper_in_usd": 100,
+      "paper_out_usd": 61.07
     }
   ]
 }
