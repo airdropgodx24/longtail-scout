@@ -1,51 +1,30 @@
 {
-  "generated_at": "2026-12-28T19:17:50Z",
-  "previous_scan_pools": 54,
+  "generated_at": "2026-12-28T22:17:58Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "Max / SOL",
-      "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
-      "price_usd": 0.00025229546038281237,
-      "risk_score": 92,
+      "pool": "Trumpler / SOL",
+      "pool_address": "7GuSoRcrL5Td7iZKkyaGCj9hUvACQB3cVEEJYtB8Yb6Y",
+      "price_usd": 2.550819637684637e-05,
+      "risk_score": 88,
       "paper_eligible": true
     },
     {
-      "type": "scout_dropped",
-      "pool": "MEOWZILLA / SOL",
-      "pool_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
-      "now": "WATCH",
-      "reason": "only one factor passes"
+      "type": "new_scout",
+      "pool": "CTO / SOL",
+      "pool_address": "RcMGqbehv6xUJ5dwmHDKFKGzbxRpvCTQ8egRja26AFp",
+      "price_usd": 5.493119937906927e-05,
+      "risk_score": 82,
+      "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "TAPP / SOL",
-      "pool_address": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN",
-      "price_usd": 0.00021798313121218594,
-      "risk_score": 96,
-      "paper_eligible": false
-    },
-    {
-      "type": "scout_dropped",
       "pool": "486 / SOL",
       "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "baton / PUMP",
-      "pool_address": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu",
-      "price_usd": 0.004856620585209677,
-      "risk_score": 100,
+      "price_usd": 0.00027918593106687295,
+      "risk_score": 92,
       "paper_eligible": true
-    },
-    {
-      "type": "scout_dropped",
-      "pool": "LOOKSMAX / SOL",
-      "pool_address": "AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8",
-      "now": "WATCH",
-      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
