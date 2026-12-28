@@ -1,35 +1,19 @@
 {
-  "generated_at": "2026-12-28T07:14:28Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-28T10:14:51Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "2027 / SOL",
-      "pool_address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
-      "price_usd": 0.0008645365048153607,
-      "risk_score": 82,
-      "paper_eligible": false
-    },
-    {
-      "type": "new_scout",
-      "pool": "CLAVICULAR / SOL",
-      "pool_address": "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm",
-      "price_usd": 0.0014908171266687052,
-      "risk_score": 96,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "BONNIE / SOL",
-      "pool_address": "HLX3Vjxy2qK9r172QDkHGoLDR1N1tDFDUo4YAryPDsMM",
-      "price_usd": 0.0015112419512603706,
-      "risk_score": 96,
+      "pool": "RUSHMINE / SOL",
+      "pool_address": "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV",
+      "price_usd": 0.000493732492435774,
+      "risk_score": 92,
       "paper_eligible": true
     },
     {
       "type": "scout_dropped",
-      "pool": "Hedwig / SOL",
-      "pool_address": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q",
+      "pool": "486 / SOL",
+      "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
       "now": "WATCH",
       "reason": "only one factor passes"
     }
