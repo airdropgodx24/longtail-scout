@@ -1,22 +1,28 @@
 {
-  "generated_at": "2026-12-28T13:14:58Z",
-  "previous_scan_pools": 56,
+  "generated_at": "2026-12-28T16:15:06Z",
+  "previous_scan_pools": 59,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "486 / SOL",
-      "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
-      "price_usd": 0.0002985545390499481,
-      "risk_score": 92,
+      "pool": "MEOWZILLA / SOL",
+      "pool_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
+      "price_usd": 0.0015537615725545605,
+      "risk_score": 96,
       "paper_eligible": true
     },
     {
-      "type": "new_scout",
-      "pool": "Punch / SOL",
-      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-      "price_usd": 0.0006813465296051803,
-      "risk_score": 75,
-      "paper_eligible": false
+      "type": "scout_dropped",
+      "pool": "TESTNET / SOL",
+      "pool_address": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "OpiumBird / SOL",
+      "pool_address": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
