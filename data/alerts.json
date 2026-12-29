@@ -1,30 +1,14 @@
 {
-  "generated_at": "2026-12-28T22:17:58Z",
-  "previous_scan_pools": 57,
+  "generated_at": "2026-12-29T01:14:43Z",
+  "previous_scan_pools": 60,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "Trumpler / SOL",
-      "pool_address": "7GuSoRcrL5Td7iZKkyaGCj9hUvACQB3cVEEJYtB8Yb6Y",
-      "price_usd": 2.550819637684637e-05,
-      "risk_score": 88,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "CTO / SOL",
-      "pool_address": "RcMGqbehv6xUJ5dwmHDKFKGzbxRpvCTQ8egRja26AFp",
-      "price_usd": 5.493119937906927e-05,
-      "risk_score": 82,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "486 / SOL",
-      "pool_address": "Gkh1tQPmvUBy3ZswpSpBbpTkTrfkH4TkYKaAbqw944KM",
-      "price_usd": 0.00027918593106687295,
-      "risk_score": 92,
-      "paper_eligible": true
+      "pool": "$1 / SOL",
+      "pool_address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+      "price_usd": 0.0007942123492913465,
+      "risk_score": 80,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
