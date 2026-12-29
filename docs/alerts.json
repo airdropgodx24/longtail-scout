@@ -1,37 +1,29 @@
 {
-  "generated_at": "2026-12-29T16:14:56Z",
-  "previous_scan_pools": 55,
+  "generated_at": "2026-12-29T19:14:26Z",
+  "previous_scan_pools": 59,
   "alerts": [
     {
+      "type": "new_scout",
+      "pool": "PRIME / SOL",
+      "pool_address": "F5unn2bLmvsvYVCtgT9Qbnw2fDam1rZ1cTYHawkLN95P",
+      "price_usd": 2.318928516718273e-05,
+      "risk_score": 13,
+      "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "FUDEL / SOL",
+      "pool_address": "tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q",
+      "price_usd": 2.9323368197148775e-05,
+      "risk_score": 78,
+      "paper_eligible": true
+    },
+    {
       "type": "scout_dropped",
-      "pool": "GPRO / GPRO",
-      "pool_address": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
+      "pool": "PCT / SOL",
+      "pool_address": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp",
       "now": "WATCH",
       "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "OBLIT / SOL",
-      "pool_address": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa",
-      "price_usd": 0.00024466836036036267,
-      "risk_score": 96,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "SOLC / SOL",
-      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "price_usd": 0.0008446614041155916,
-      "risk_score": 94,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "TWO / SOL",
-      "pool_address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
-      "price_usd": 0.0005113550780811721,
-      "risk_score": 100,
-      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
