@@ -1,57 +1,43 @@
 {
-  "generated_at": "2026-12-29T07:16:38Z",
-  "previous_scan_pools": 59,
+  "generated_at": "2026-12-29T10:14:42Z",
+  "previous_scan_pools": 58,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "CLANK / SOL",
-      "pool_address": "HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t",
-      "price_usd": 9.139281324193287e-05,
+      "pool": "MOLLOP / SOL",
+      "pool_address": "4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1",
+      "price_usd": 4.822489521640422e-05,
+      "risk_score": 80,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "FIDEL / SOL",
+      "pool_address": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
+      "price_usd": 0.0002326928980729743,
+      "risk_score": 92,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "UNRESTRICTED / SOL",
+      "pool_address": "AX5TaQPvnkxjZUzpKqLcTtr6MrEj2GFrvKsiPF6xpega",
+      "price_usd": 3.091264395050906e-05,
       "risk_score": 84,
       "paper_eligible": true
     },
     {
-      "type": "scout_dropped",
-      "pool": "Trumpler / SOL",
-      "pool_address": "7GuSoRcrL5Td7iZKkyaGCj9hUvACQB3cVEEJYtB8Yb6Y",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "scout_dropped",
+      "type": "new_scout",
       "pool": "Max / SOL",
       "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
-      "now": "WATCH",
-      "reason": "only one factor passes"
-    },
-    {
-      "type": "new_scout",
-      "pool": "MEOWZILLA / SOL",
-      "pool_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
-      "price_usd": 0.0010881055172634855,
-      "risk_score": 90,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "GPRO / GPRO",
-      "pool_address": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
-      "price_usd": 0.00018810755573594838,
-      "risk_score": 100,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "SOLC / SOL",
-      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
-      "price_usd": 0.0007447952972177282,
-      "risk_score": 94,
+      "price_usd": 0.00024180747586707,
+      "risk_score": 86,
       "paper_eligible": true
     },
     {
       "type": "scout_dropped",
-      "pool": "CTO / SOL",
-      "pool_address": "RcMGqbehv6xUJ5dwmHDKFKGzbxRpvCTQ8egRja26AFp",
+      "pool": "MEOWZILLA / SOL",
+      "pool_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
       "now": "WATCH",
       "reason": "only one factor passes"
     }
