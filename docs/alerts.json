@@ -1,14 +1,59 @@
 {
-  "generated_at": "2026-12-29T01:14:43Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-29T07:16:38Z",
+  "previous_scan_pools": 59,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "$1 / SOL",
-      "pool_address": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
-      "price_usd": 0.0007942123492913465,
-      "risk_score": 80,
-      "paper_eligible": false
+      "pool": "CLANK / SOL",
+      "pool_address": "HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t",
+      "price_usd": 9.139281324193287e-05,
+      "risk_score": 84,
+      "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "Trumpler / SOL",
+      "pool_address": "7GuSoRcrL5Td7iZKkyaGCj9hUvACQB3cVEEJYtB8Yb6Y",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "Max / SOL",
+      "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+      "now": "WATCH",
+      "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "MEOWZILLA / SOL",
+      "pool_address": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF",
+      "price_usd": 0.0010881055172634855,
+      "risk_score": 90,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "GPRO / GPRO",
+      "pool_address": "BEt3geFDooqNvWJqpHF9pFz3V8VUoLHPHKd4gSPYd4W3",
+      "price_usd": 0.00018810755573594838,
+      "risk_score": 100,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "SOLC / SOL",
+      "pool_address": "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC",
+      "price_usd": 0.0007447952972177282,
+      "risk_score": 94,
+      "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "CTO / SOL",
+      "pool_address": "RcMGqbehv6xUJ5dwmHDKFKGzbxRpvCTQ8egRja26AFp",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
