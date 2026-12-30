@@ -1,11 +1,11 @@
 {
   "rule": "$100 paper into every SCOUT, held to 24h+ settlement; no stops back-simulated (path between prices unknown); fees, slippage and MEV excluded, so real results would be worse",
-  "settled_positions": 142,
-  "invested_usd": 14200,
-  "value_usd": 9899.14,
-  "pnl_usd": -4300.86,
-  "pnl_pct": -30.29,
-  "open_tracked": 5,
+  "settled_positions": 147,
+  "invested_usd": 14700,
+  "value_usd": 11618.1,
+  "pnl_usd": -3081.9,
+  "pnl_pct": -20.97,
+  "open_tracked": 7,
   "positions": [
     {
       "pool": "SANTAHAT / SOL",
@@ -1142,6 +1142,46 @@
       "return_pct": 20.24,
       "paper_in_usd": 100,
       "paper_out_usd": 120.24
+    },
+    {
+      "pool": "MOLLOP / SOL",
+      "pool_address": "4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1",
+      "scouted_at": "2026-12-29T10:14:26Z",
+      "return_pct": 466.6,
+      "paper_in_usd": 100,
+      "paper_out_usd": 566.6
+    },
+    {
+      "pool": "FIDEL / SOL",
+      "pool_address": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
+      "scouted_at": "2026-12-29T10:13:33Z",
+      "return_pct": -60.78,
+      "paper_in_usd": 100,
+      "paper_out_usd": 39.22
+    },
+    {
+      "pool": "CLANK / SOL",
+      "pool_address": "HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t",
+      "scouted_at": "2026-12-29T10:13:14Z",
+      "return_pct": -65.54,
+      "paper_in_usd": 100,
+      "paper_out_usd": 34.46
+    },
+    {
+      "pool": "UNRESTRICTED / SOL",
+      "pool_address": "AX5TaQPvnkxjZUzpKqLcTtr6MrEj2GFrvKsiPF6xpega",
+      "scouted_at": "2026-12-29T10:13:43Z",
+      "return_pct": -60.8,
+      "paper_in_usd": 100,
+      "paper_out_usd": 39.2
+    },
+    {
+      "pool": "Max / SOL",
+      "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+      "scouted_at": "2026-12-29T10:14:35Z",
+      "return_pct": 939.48,
+      "paper_in_usd": 100,
+      "paper_out_usd": 1039.48
     }
   ]
 }

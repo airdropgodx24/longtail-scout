@@ -1,6 +1,6 @@
 {
   "agent": "Longtail Scout 24h re-check",
-  "updated_at": "2026-12-29T12:01:33Z",
+  "updated_at": "2026-12-30T12:01:23Z",
   "tracked": [
     {
       "pool_address": "AYzvYWV6Q2pHWs18JRAesCZUzxRp6JVg8WavWbVmk1Gs",
@@ -1287,7 +1287,7 @@
       "scouted_price_usd": 4.822489521640422e-05,
       "scouted_at": "2026-12-29T10:14:26Z",
       "run_finished_at": "2026-12-29T10:14:42Z",
-      "status": "pending"
+      "status": "settled"
     },
     {
       "pool_address": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
@@ -1296,7 +1296,7 @@
       "scouted_price_usd": 0.0002326928980729743,
       "scouted_at": "2026-12-29T10:13:33Z",
       "run_finished_at": "2026-12-29T10:14:42Z",
-      "status": "pending"
+      "status": "settled"
     },
     {
       "pool_address": "HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t",
@@ -1305,7 +1305,7 @@
       "scouted_price_usd": 9.343484114669413e-05,
       "scouted_at": "2026-12-29T10:13:14Z",
       "run_finished_at": "2026-12-29T10:14:42Z",
-      "status": "pending"
+      "status": "settled"
     },
     {
       "pool_address": "AX5TaQPvnkxjZUzpKqLcTtr6MrEj2GFrvKsiPF6xpega",
@@ -1314,7 +1314,7 @@
       "scouted_price_usd": 3.091264395050906e-05,
       "scouted_at": "2026-12-29T10:13:43Z",
       "run_finished_at": "2026-12-29T10:14:42Z",
-      "status": "pending"
+      "status": "settled"
     },
     {
       "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
@@ -1323,6 +1323,69 @@
       "scouted_price_usd": 0.00024180747586707,
       "scouted_at": "2026-12-29T10:14:35Z",
       "run_finished_at": "2026-12-29T10:14:42Z",
+      "status": "settled"
+    },
+    {
+      "pool_address": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8",
+      "pool_name": "AINN / SOL",
+      "base_mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+      "scouted_price_usd": 0.0009815280353954073,
+      "scouted_at": "2026-12-30T11:20:45Z",
+      "run_finished_at": "2026-12-30T11:23:13Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "AiFMhg7V2VBpWm5GgSv5PKgEYjHzqnydw9PnRuBiaAvC",
+      "pool_name": "AI / MSFTx",
+      "base_mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "scouted_price_usd": 6.627779916780552e-05,
+      "scouted_at": "2026-12-30T11:23:05Z",
+      "run_finished_at": "2026-12-30T11:23:13Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
+      "pool_name": "Claudinator / SOL",
+      "base_mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
+      "scouted_price_usd": 0.00041864979576133394,
+      "scouted_at": "2026-12-30T11:22:28Z",
+      "run_finished_at": "2026-12-30T11:23:13Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "Ef4HBgtDnGue39yoLJg1CBm2TzFJcJPs615CELRtrqKE",
+      "pool_name": "2028 / SOL",
+      "base_mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+      "scouted_price_usd": 0.00011620942383091066,
+      "scouted_at": "2026-12-30T11:21:18Z",
+      "run_finished_at": "2026-12-30T11:23:13Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "F5unn2bLmvsvYVCtgT9Qbnw2fDam1rZ1cTYHawkLN95P",
+      "pool_name": "PRIME / SOL",
+      "base_mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
+      "scouted_price_usd": 2.5031432034438408e-05,
+      "scouted_at": "2026-12-30T11:19:39Z",
+      "run_finished_at": "2026-12-30T11:23:13Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ",
+      "pool_name": "QUANT / SOL",
+      "base_mint": "BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump",
+      "scouted_price_usd": 0.00027476033731974,
+      "scouted_at": "2026-12-30T11:20:09Z",
+      "run_finished_at": "2026-12-30T11:23:13Z",
+      "status": "pending"
+    },
+    {
+      "pool_address": "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1",
+      "pool_name": "Imagine / SOL",
+      "base_mint": "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump",
+      "scouted_price_usd": 0.0017796777541505334,
+      "scouted_at": "2026-12-30T11:22:52Z",
+      "run_finished_at": "2026-12-30T11:23:13Z",
       "status": "pending"
     }
   ],
@@ -2745,6 +2808,56 @@
       "scouted_price_usd": 0.026001787092539624,
       "price_usd_now": 0.031264469507068376,
       "return_pct": 20.24,
+      "note": null
+    },
+    {
+      "pool_address": "4iTWi67fjbkFhqeYBFfCH5rgxyNc8c48YEzQM9ADk9C1",
+      "pool_name": "MOLLOP / SOL",
+      "scouted_at": "2026-12-29T10:14:26Z",
+      "rechecked_at": "2026-12-30T12:01:15Z",
+      "scouted_price_usd": 4.822489521640422e-05,
+      "price_usd_now": 0.00027324341739606503,
+      "return_pct": 466.6,
+      "note": null
+    },
+    {
+      "pool_address": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79",
+      "pool_name": "FIDEL / SOL",
+      "scouted_at": "2026-12-29T10:13:33Z",
+      "rechecked_at": "2026-12-30T12:01:17Z",
+      "scouted_price_usd": 0.0002326928980729743,
+      "price_usd_now": 9.125487679647732e-05,
+      "return_pct": -60.78,
+      "note": null
+    },
+    {
+      "pool_address": "HB7WWiPqbT2nXjmZKZm8p1HMyZjPBCCFFCQPn88Dcn2t",
+      "pool_name": "CLANK / SOL",
+      "scouted_at": "2026-12-29T10:13:14Z",
+      "rechecked_at": "2026-12-30T12:01:19Z",
+      "scouted_price_usd": 9.343484114669413e-05,
+      "price_usd_now": 3.219946515526645e-05,
+      "return_pct": -65.54,
+      "note": null
+    },
+    {
+      "pool_address": "AX5TaQPvnkxjZUzpKqLcTtr6MrEj2GFrvKsiPF6xpega",
+      "pool_name": "UNRESTRICTED / SOL",
+      "scouted_at": "2026-12-29T10:13:43Z",
+      "rechecked_at": "2026-12-30T12:01:21Z",
+      "scouted_price_usd": 3.091264395050906e-05,
+      "price_usd_now": 1.2118005829289318e-05,
+      "return_pct": -60.8,
+      "note": null
+    },
+    {
+      "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+      "pool_name": "Max / SOL",
+      "scouted_at": "2026-12-29T10:14:35Z",
+      "rechecked_at": "2026-12-30T12:01:23Z",
+      "scouted_price_usd": 0.00024180747586707,
+      "price_usd_now": 0.0025135435590521813,
+      "return_pct": 939.48,
       "note": null
     }
   ]
