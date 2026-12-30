@@ -1,22 +1,29 @@
 {
-  "generated_at": "2026-12-30T01:14:49Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-30T04:16:41Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "HOGWARTS / SOL",
-      "pool_address": "CfunZa8LNqcCNqjm3xJKqmQiQ9qBujwGV3JgWt4wmYLe",
-      "price_usd": 0.00017671917809064438,
-      "risk_score": 85,
-      "paper_eligible": false
+      "pool": "Max / SOL",
+      "pool_address": "ArFbfr7Yg9XMEZWRYJzRnSdhBWCrczLfiXxx5VHi2CPm",
+      "price_usd": 0.0015136338193056495,
+      "risk_score": 96,
+      "paper_eligible": true
     },
     {
       "type": "new_scout",
-      "pool": "WHOSRIGHT / SOL",
-      "pool_address": "FhUSiJj4uSE9egkEWk7VQAvxi2F5JKD4EkkRjSbkWRqn",
-      "price_usd": 0.00015968977811087,
-      "risk_score": 96,
+      "pool": "2027 / SOL",
+      "pool_address": "G9sHS1uvujR2vHWG16NHARpmv1hsXmCF9F2JN2ZDBGDE",
+      "price_usd": 0.00014033772998555007,
+      "risk_score": 88,
       "paper_eligible": true
+    },
+    {
+      "type": "scout_dropped",
+      "pool": "FUDEL / SOL",
+      "pool_address": "tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q",
+      "now": "WATCH",
+      "reason": "only one factor passes"
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
