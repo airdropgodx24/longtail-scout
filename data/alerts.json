@@ -1,13 +1,37 @@
 {
-  "generated_at": "2026-12-30T17:22:44Z",
-  "previous_scan_pools": 60,
+  "generated_at": "2026-12-30T23:18:16Z",
+  "previous_scan_pools": 57,
   "alerts": [
     {
+      "type": "new_scout",
+      "pool": "MM / SOL",
+      "pool_address": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
+      "price_usd": 0.0002574857906602907,
+      "risk_score": 77,
+      "paper_eligible": true
+    },
+    {
       "type": "scout_dropped",
-      "pool": "Claudinator / SOL",
-      "pool_address": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
+      "pool": "AI / MSFTx",
+      "pool_address": "AiFMhg7V2VBpWm5GgSv5PKgEYjHzqnydw9PnRuBiaAvC",
       "now": "WATCH",
       "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "three / SOL",
+      "pool_address": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z",
+      "price_usd": 0.0012866500615833578,
+      "risk_score": 80,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "Punch / SOL",
+      "pool_address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "price_usd": 0.0009283264391489681,
+      "risk_score": 85,
+      "paper_eligible": false
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
