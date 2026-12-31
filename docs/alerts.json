@@ -1,37 +1,45 @@
 {
-  "generated_at": "2026-12-31T11:19:13Z",
+  "generated_at": "2026-12-31T17:18:45Z",
   "previous_scan_pools": 57,
   "alerts": [
     {
       "type": "new_scout",
-      "pool": "faucet / SOL",
-      "pool_address": "DLQ3S9Mt8LWdmbrPHaAn8Ke9sdfXj1T5tQc6Yfw9oPg2",
-      "price_usd": 0.0007876110753435141,
-      "risk_score": 77,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "YUTO / SOL",
-      "pool_address": "5JG3Yg3C2Jk6SURP14Zti4QnBAuPhvPcQjMtok5YeU5W",
-      "price_usd": 3.6878159850289996e-05,
-      "risk_score": 78,
-      "paper_eligible": true
-    },
-    {
-      "type": "new_scout",
-      "pool": "SOCK / SOL",
-      "pool_address": "HyMgQzmmG4TwUY59CXMPsdiPFsXbyeQHsrStH2bV5tx9",
-      "price_usd": 5.522380325270994e-05,
+      "pool": "SAM / SOL",
+      "pool_address": "C2RqLk5rsfWT9Wj5vrmmUS5NcFFaEedT1dTTtEQh3JWP",
+      "price_usd": 0.000363800939223199,
       "risk_score": 88,
-      "paper_eligible": true
+      "paper_eligible": false
     },
     {
       "type": "scout_dropped",
-      "pool": "Max / SOL",
-      "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+      "pool": "MM / SOL",
+      "pool_address": "BFbCEFmwkbJEwqM5aYCEpZFwX9kdtJ4zaGfsZ3jr9DnH",
       "now": "WATCH",
       "reason": "only one factor passes"
+    },
+    {
+      "type": "new_scout",
+      "pool": "SIR / SOL",
+      "pool_address": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p",
+      "price_usd": 0.0005243953316477161,
+      "risk_score": 81,
+      "paper_eligible": false
+    },
+    {
+      "type": "new_scout",
+      "pool": "2027 / SOL",
+      "pool_address": "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN",
+      "price_usd": 0.0006980796910875205,
+      "risk_score": 100,
+      "paper_eligible": true
+    },
+    {
+      "type": "new_scout",
+      "pool": "Max / SOL",
+      "pool_address": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ",
+      "price_usd": 0.0033266228788343603,
+      "risk_score": 100,
+      "paper_eligible": true
     }
   ],
   "note": "Diff against the previous ledger on disk. Paper only, not financial advice."
